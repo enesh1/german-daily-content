@@ -1,1048 +1,172 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "level": "original",
   "facts": [
     {
-      "de": "Das menschliche Gehirn macht beim Erwachsenen nur etwa zwei Prozent der Körpermasse aus, verbraucht aber rund 20 Prozent des Grundumsatzes.",
-      "tr": "İnsan beyni yetişkinlerde vücut kütlesinin yalnızca yaklaşık yüzde ikisini oluşturur, ancak bazal enerji harcamasının yaklaşık yüzde 20'sini kullanır.",
-      "source_url": "https://de.wikipedia.org/wiki/Gehirn"
+      "de": "Die Zugspitze ist mit 2.962 Metern der höchste Berg Deutschlands, und die Grenze zu Österreich verläuft über ihren Westgipfel.",
+      "tr": "Zugspitze 2.962 metreyle Almanya'nın en yüksek dağıdır ve Avusturya sınırı batı zirvesinin üzerinden geçer.",
+      "source_url": "https://de.wikipedia.org/wiki/Zugspitze"
     },
     {
-      "de": "Der Bodensee grenzt an drei Länder: Deutschland, Österreich und die Schweiz.",
-      "tr": "Bodensee üç ülkeyle sınır oluşturur: Almanya, Avusturya ve İsviçre.",
-      "source_url": "https://de.wikipedia.org/wiki/Bodensee"
+      "de": "Das Licht der Sonne braucht rund acht Minuten und 19 Sekunden, bis es die Erde erreicht.",
+      "tr": "Güneş ışığının Dünya'ya ulaşması yaklaşık sekiz dakika 19 saniye sürer.",
+      "source_url": "https://de.wikipedia.org/wiki/Astronomische_Einheit"
     },
     {
-      "de": "1928 führte die Türkei das lateinische Alphabet ein und löste damit die arabische Schrift ab.",
-      "tr": "Türkiye 1928'de Latin alfabesini kabul etti ve böylece Arap yazısının yerini aldı.",
-      "source_url": "https://de.wikipedia.org/wiki/Türkische_Sprache"
+      "de": "Den ersten Kindergarten der Welt gründete Friedrich Fröbel 1840 in Bad Blankenburg in Thüringen.",
+      "tr": "Dünyanın ilk anaokulunu Friedrich Fröbel 1840'ta Thüringen'deki Bad Blankenburg'da kurdu.",
+      "source_url": "https://de.wikipedia.org/wiki/Kindergarten"
     }
   ],
   "idiom": {
-    "de": "Wie Pech und Schwefel zusammenhalten.",
-    "meaning_tr": "Her durumda birbirine sıkı sıkıya bağlı olmak, ayrılmaz olmak.",
-    "literal_tr": "Zift ve kükürt gibi birbirine yapışık kalmak.",
-    "equivalent_tr": "Etle tırnak gibi olmak.",
-    "example_de": "Die beiden halten seit der Schulzeit wie Pech und Schwefel zusammen.",
-    "example_tr": "İkisi okul zamanından beri etle tırnak gibi."
+    "de": "Der Apfel fällt nicht weit vom Stamm.",
+    "meaning_tr": "Çocuklar genellikle anne babalarına karakter ya da yetenek bakımından benzer.",
+    "literal_tr": "Elma gövdesinden uzağa düşmez.",
+    "equivalent_tr": "Armut dibine düşer.",
+    "example_de": "Seine Tochter spielt auch schon Gitarre – der Apfel fällt eben nicht weit vom Stamm.",
+    "example_tr": "Kızı da şimdiden gitar çalıyor – elma ağacından uzağa düşmez."
   },
   "reading": [
     {
       "type": "ana",
-      "text_de": "Wer in Vorlesungen mitschreibt, tippt oft fast jedes Wort ins Notebook. Das wirkt gründlich, doch Studien deuten an, dass handschriftliche Notizen besser im Gedächtnis bleiben. Der Grund ist, dass man von Hand nicht alles festhalten kann und deshalb auswählen und umformulieren muss. Das Tippen verleitet dagegen dazu, Sätze mechanisch zu übernehmen, ohne sie zu durchdenken. Eine Garantie für besseres Lernen ist die Handschrift allerdings nicht, denn auch dort kann man gedankenlos abschreiben.",
+      "text_de": "Viele Unternehmen holen ihre Beschäftigten wieder ins Büro, weil spontane Gespräche am Kaffeeautomaten neue Ideen hervorbringen sollen. Eine Umfrage unter Entwicklerteams zeigt jedoch, dass konzentrierte Aufgaben zu Hause oft schneller erledigt werden. Offenbar kommt es weniger auf den Ort als auf die Art der Arbeit an. Wer viel abstimmen muss, profitiert vom Büro, wer Ruhe braucht, vom Wohnzimmer.",
       "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
       "options": [
-        "Handschriftliche Notizen sind dem Tippen beim Lernen grundsätzlich überlegen.",
-        "Tippen ist in Vorlesungen sinnvoll, weil man dabei mehr Inhalt festhalten kann.",
-        "Die Handschrift fördert das Behalten eher, weil sie zum Auswählen zwingt, garantiert aber keinen Erfolg.",
-        "Wer mitschreibt, lernt schlechter, weil er sich nicht mehr auf den Vortrag konzentriert."
+        "Spontane Gespräche im Büro sind für neue Ideen wichtiger als jede Einzelarbeit.",
+        "Entwicklerteams arbeiten zu Hause grundsätzlich schneller und sollten das Büro meiden.",
+        "Ob Büro oder Zuhause besser passt, hängt davon ab, ob Austausch oder Ruhe gebraucht wird.",
+        "Unternehmen holen ihre Beschäftigten vor allem zurück, um Kosten für Homeoffice zu sparen."
       ],
       "answer_index": 2,
-      "explanation_tr": "Metin, elle yazmanın seçmeye zorladığı için hatırlamayı kolaylaştırdığını, ama bunun bir garanti olmadığını söyler (C). A şıkkı „grundsätzlich“ ile aşırı genelleme yapar; metin ise son cümlede elle yazmanın da düşünmeden yapılabileceğini belirtir."
+      "explanation_tr": "Metin ofis ile ev arasında tek bir üstünlük aramıyor; iş türüne göre (iletişim ya da sessizlik) seçim yapılması gerektiğini söylüyor, doğru cevap C. A ve B 'her zaman/genel olarak' diyerek aşırı genelleme yapar; A'daki fikir metinde yalnızca şirketlerin gerekçesi olarak geçer. D metinde hiç geçmeyen bir gerekçe ekler."
     },
     {
       "type": "cikarilamaz",
-      "text_de": "Viele Städte richten Fahrradstraßen ein, um den Radverkehr sicherer zu machen. Autofahrer dürfen dort zwar weiterfahren, müssen sich aber dem Tempo der Radfahrenden anpassen. Kritiker bemängeln, dass die Regel im Alltag oft ignoriert wird. Dennoch zeigen Befragungen, dass sich Radfahrende auf diesen Straßen deutlich wohler fühlen, selbst wenn sich das Verhalten der Autofahrer kaum ändert.",
+      "text_de": "Jugendliche gelten oft als Langschläfer, doch dahinter steckt mehr als Faulheit. Während der Pubertät verschiebt sich die innere Uhr, sodass die Müdigkeit abends später einsetzt. Weil die Schule trotzdem früh beginnt, sammeln viele ein Schlafdefizit an. Einige Schulen testen deshalb einen späteren Unterrichtsbeginn, was zumindest in kleinen Pilotprojekten die Konzentration verbessert hat.",
       "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
       "options": [
-        "Auf Fahrradstraßen dürfen Autos grundsätzlich nicht fahren.",
-        "Die Pflicht zur Anpassung wird nicht immer beachtet.",
-        "Radfahrende fühlen sich laut Befragungen sicherer, auch ohne großen Wandel im Autoverhalten.",
-        "Fahrradstraßen sollen den Radverkehr sicherer machen."
+        "Ein späterer Unterrichtsbeginn führt an allen Schulen nachweislich zu besseren Noten.",
+        "Das späte Einschlafen vieler Jugendlicher hat auch biologische Ursachen.",
+        "Ein früher Schulbeginn kann zu Schlafmangel bei Jugendlichen beitragen.",
+        "Ein späterer Unterrichtsbeginn wird bisher nur an einzelnen Schulen getestet."
       ],
       "answer_index": 0,
-      "explanation_tr": "Metinde otomobillerin „weiterfahren dürfen“ olduğu açıkça yazar; bu yüzden A çıkarılamaz. B, C ve D sırasıyla eleştiri cümlesinden, anket cümlesinden ve ilk cümleden çıkarılabilir."
+      "explanation_tr": "Metinde yalnızca küçük pilot projelerde konsantrasyonun arttığı söyleniyor; 'her okulda kanıtlanmış şekilde daha iyi notlar' (A) metinden çıkarılamaz. B (iç saat), C (erken ders başlangıcı uyku açığı yaratır) ve D (birkaç okulda deneme) metinde doğrudan desteklenir."
     },
     {
       "type": "bosluk",
-      "text_de": "Ein Ladenbesitzer wollte wissen, warum seine Kundschaft trotz niedriger Preise wegblieb. Er vermutete zunächst einen Mangel an Werbung. Eine kurze Umfrage ergab jedoch, dass die meisten Kunden das Geschäft gern mochten. ___ Daraufhin richtete er zusätzliche Kassen ein, und die Umsätze stiegen innerhalb weniger Wochen wieder.",
+      "text_de": "Professionelle E-Sportler trainieren oft acht bis zehn Stunden am Tag. Von außen wirkt das wie ein Traumjob, ___. Reaktionsschnelle Hände allein genügen nicht, denn Teams verlangen auch Disziplin, Kommunikationsfähigkeit und den Umgang mit Druck. Viele Spieler beenden ihre Karriere deshalb schon mit Mitte zwanzig.",
       "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
       "options": [
-        "Viele fanden die Preise allerdings zu hoch und kauften deshalb im Internet.",
-        "Sie störte vor allem, dass die Auswahl im Regal zu klein war.",
-        "Mehrere gaben an, die Werbung überhaupt nicht wahrgenommen zu haben.",
-        "Was sie abschreckte, waren die langen Warteschlangen an der Kasse."
+        "denn wer gern spielt, hält die Belastung meist bis ins hohe Alter aus",
+        "und deshalb reichen schnelle Reflexe in der Regel völlig aus",
+        "weil man dafür kaum Disziplin oder Teamarbeit braucht",
+        "doch dahinter steckt ein Beruf, der weit mehr verlangt als Spielspaß"
       ],
       "answer_index": 3,
-      "explanation_tr": "Sonraki cümlede ek kasalar açılıyor; bu ancak uzun kuyruklarla (D) mantıklı olur. A, baştaki „düşük fiyatlar“ ile çelişir; C en çekici çeldiricidir çünkü reklam hipotezine döner, ama kasa çözümüyle bağlanmaz."
+      "explanation_tr": "Cümlenin 'dışarıdan hayal işi gibi görünür' kısmına zıt bir devam ('doch') gerekir ve sonraki cümle disiplin, iletişim, baskı gibi ek taleplerden söz eder; D bunu kurar. A ve B metindeki erken kariyer sonu/ek beceri vurgusuyla çelişir, C ise bir sonraki cümleyle doğrudan çelişir."
     },
     {
       "type": "anlam",
-      "text_de": "Die Gemeinde plante, den alten Bahnhof zu einem Kulturzentrum umzubauen. Als die Kosten Monat für Monat stiegen, wurde im Rat gescherzt, das Projekt sei ein „Fass ohne Boden“. Einige Mitglieder forderten daher einen Baustopp, andere verwiesen auf Zuschüsse des Landes. Am Ende entschied man sich, die Arbeiten in kleinere Abschnitte zu teilen, um die Ausgaben besser zu kontrollieren.",
-      "question_de": "Was ist mit „Fass ohne Boden“ gemeint?",
+      "text_de": "In vielen Städten wird darüber gestritten, ob Radwege zulasten der Autofahrer gehen. Verkehrsplaner halten dagegen, dass mehr Radverkehr die Straßen insgesamt entlastet, weil jeder Radfahrer ein Auto weniger bedeutet. Wer das Auto jedoch wie eine „heilige Kuh“ behandelt, empfindet jede Veränderung als Angriff. Dabei zeigen Beispiele aus anderen Städten, dass sichere Radwege auch Geschäften nützen können.",
+      "question_de": "Was ist mit „heilige Kuh“ gemeint?",
       "options": [
-        "Das Gebäude ist so alt, dass es kein tragfähiges Fundament mehr besitzt.",
-        "Das Projekt verschlingt immer mehr Geld, ohne dass ein Ende der Kosten abzusehen ist.",
-        "Die Planung ist so schlecht, dass das Projekt nie fertig werden kann.",
-        "Die Gemeinde hat für das Projekt zu wenig Personal und Material eingeplant."
+        "ein besonders umweltfreundliches Verkehrsmittel",
+        "etwas, das als unantastbar gilt und nicht infrage gestellt werden darf",
+        "ein Fahrzeug, das Radfahrer besonders stark gefährdet",
+        "ein Thema, über das Verkehrsplaner am liebsten schweigen"
       ],
       "answer_index": 1,
-      "explanation_tr": "Deyim, sürekli artan ve sonu görünmeyen masraf anlamına gelir (B); metindeki „Kosten stiegen Monat für Monat“ bunu destekler. C en çekici yanlıştır: proje bitmez demek değil, pahalıya patlıyor demektir."
+      "explanation_tr": "'Heilige Kuh' dokunulmaz, sorgulanamayan şey demektir; metinde 'her değişikliği saldırı sayan' kişiler bunu gösterir (B). A ve C kelimenin düz anlamına ya da trafik konusuna takılan yorumlardır, D ise planlamacıların tutumunu yanlış aktarır."
     },
     {
       "type": "tutum",
-      "text_de": "Immer wieder heißt es, junge Menschen läsen kaum noch Bücher. Dabei lesen sie oft mehr als früher, nur eben auf Bildschirmen: Nachrichten, Foren, Fanfiction. Wer das als Verfall der Lesekultur beklagt, übersieht, dass hier vor allem die Form wechselt. Natürlich ersetzt ein Chatverlauf keinen Roman, doch ihn deshalb als wertlos abzutun, wäre vorschnell.",
-      "question_de": "Welche Haltung vertritt der Autor?",
+      "text_de": "Jedes Jahr verspricht ein neues Smartphone die beste Kamera aller Zeiten. Dabei unterscheiden sich die Fotos zweier Generationen für das bloße Auge kaum noch. Trotzdem stehen Kunden Schlange, als ginge es um die letzte Rettungsinsel. Wer ehrlich nachrechnet, bezahlt für ein paar Prozent mehr Bildschärfe mehrere hundert Euro.",
+      "question_de": "Welche Haltung vertritt der Autor gegenüber dem Kaufverhalten?",
       "options": [
-        "Er bedauert den Rückgang der Lesekultur und fordert mehr gedruckte Bücher.",
-        "Er hält das Lesen auf dem Bildschirm für gleichwertig mit dem Lesen von Romanen.",
-        "Er widerspricht der Klage über junge Leser, ohne Bildschirmtexte zu überschätzen.",
-        "Er ist unsicher, ob junge Menschen heute überhaupt noch lesen."
+        "Er ist begeistert und rät zum sofortigen Kauf jedes neuen Modells.",
+        "Er bleibt sachlich und bewertet den Kauf weder positiv noch negativ.",
+        "Er sieht es mit ironischem Unterton kritisch, weil der Mehrwert gering ist.",
+        "Er zeigt Verständnis, weil Kameras für alle Käufer lebenswichtig seien."
       ],
       "answer_index": 2,
-      "explanation_tr": "Yazar, gençlerin okumadığı iddiasına karşı çıkar ama sohbet yazışmalarının romanın yerini tutmadığını da kabul eder (C). B şıkkı bu ikinci kısmı görmezden gelip fazla ileri gider."
+      "explanation_tr": "'Rettungsinsel' benzetmesi ve 'ehrlich nachrechnen' ifadesi alaycı bir eleştiri taşır; yazar küçük kalite farkı için yüksek fiyat ödenmesini eleştirir (C). B nötr değildir, çünkü metin açıkça değer yargısı içerir; A ve D metindeki tonla uyuşmaz."
     }
   ],
   "items": [
     {
-      "id": "2026-11-29-goldener-lackschuh",
+      "id": "2026-11-30-sharing-neu",
       "category": "nrw",
-      "title_de": "Goldener Lackschuh für die frauenberatungsstelle",
-      "summary_de": "Im Düsseldorfer Rathaus ist der Goldene Lackschuh für die Session 2026/27 vergeben worden. Die Auszeichnung der Karnevalsgesellschaft Weissfräcke ging an die frauenberatungsstelle düsseldorf e. V. Oberbürgermeister Stephan Keller und Weissfräcke-Präsident Burkard Brings begrüßten die Gäste im Jan-Wellem-Saal. Die Senatoren wählen jedes Jahr Menschen oder Einrichtungen aus, die sich in der Stadt für soziale Anliegen starkmachen. Die Beratungsstelle besteht seit 1982 und unterstützt Frauen, vor allem bei Gewalterfahrungen. Sie gehört zum Netzwerk der Opferhilfe und bietet außerdem Aufklärung, Vorbeugung sowie Bildungsangebote an. Zur Auszeichnung gab es einen Scheck über 20.000 Euro, den mehrere Spender gemeinsam finanziert haben. Es war die 16. Verleihung des Preises, der erstmals in der Session 2010/2011 vergeben wurde.",
+      "title_de": "Düsseldorf: Neue Anbieter für E-Scooter und Pedelecs",
+      "summary_de": "Düsseldorf vergibt die Lizenzen für Leihroller und motorisierte Leihfahrräder neu. Ab dem 1. Dezember 2026 dürfen die Anbieter Lime, Bolt und Voi in der Stadt arbeiten, was nach Angaben der Stadt bundesweit ein neues Modell ist. Bewertet wurden unter anderem das Parkverhalten, die Verkehrssicherheit und die Nachhaltigkeit der Bewerber. Die Verträge laufen zunächst drei Jahre und enthalten feste Vorgaben zu Qualität und Sicherheit. Falsch abgestellte Fahrzeuge müssen die Firmen innerhalb festgelegter Fristen wegräumen. Damit sich die Roller nicht nur in beliebten Vierteln ballen, gelten Mindest- und Höchstzahlen für das ganze Stadtgebiet, und mindestens 15 Prozent der Flotte sollen Pedelecs sein. Akkus werden mit emissionsfreien Fahrzeugen getauscht, und die Anbieter müssen ihre Nutzungsdaten für die Stadtplanung teilen. Außerdem werden sie in die Redy-App eingebunden, und falsch geparkte Fahrzeuge sollen sich leichter melden lassen.",
       "source_name": "Landeshauptstadt Düsseldorf",
-      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/goldener-lackschuh-geht-an-die-frauenberatungsstelle-duesseldorf-e-v",
+      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/e-scooter-und-pedelec-sharing-neu-geregelt-1",
       "glossary": [
         {
-          "form": "Auszeichnung",
-          "lemma": "Auszeichnung",
+          "form": "Lizenzen",
+          "lemma": "Lizenz",
           "article": "die",
-          "tr": "ödül, onur"
+          "tr": "lisanslar, ruhsatlar"
         },
         {
-          "form": "Karnevalsgesellschaft",
-          "lemma": "Karnevalsgesellschaft",
-          "article": "die",
-          "tr": "karnaval derneği"
-        },
-        {
-          "form": "Oberbürgermeister",
-          "lemma": "Oberbürgermeister",
+          "form": "Leihroller",
+          "lemma": "Leihroller",
           "article": "der",
-          "tr": "büyükşehir belediye başkanı"
+          "tr": "kiralık scooter"
         },
         {
-          "form": "Senatoren",
-          "lemma": "Senator",
+          "form": "Anbieter",
+          "lemma": "Anbieter",
           "article": "der",
-          "tr": "senatörler (dernek yönetim kurulu üyeleri)"
+          "tr": "sağlayıcı, işletmeci"
         },
         {
-          "form": "Einrichtungen",
-          "lemma": "Einrichtung",
-          "article": "die",
-          "tr": "kurumlar"
-        },
-        {
-          "form": "starkmachen",
-          "lemma": "sich starkmachen",
-          "article": null,
-          "tr": "(bir şey için) güçlü şekilde çaba göstermek"
-        },
-        {
-          "form": "Beratungsstelle",
-          "lemma": "Beratungsstelle",
-          "article": "die",
-          "tr": "danışma merkezi"
-        },
-        {
-          "form": "Gewalterfahrungen",
-          "lemma": "Gewalterfahrung",
-          "article": "die",
-          "tr": "şiddet deneyimleri"
-        },
-        {
-          "form": "Opferhilfe",
-          "lemma": "Opferhilfe",
-          "article": "die",
-          "tr": "mağdur yardımı"
-        },
-        {
-          "form": "Aufklärung",
-          "lemma": "Aufklärung",
-          "article": "die",
-          "tr": "bilgilendirme, aydınlatma"
-        },
-        {
-          "form": "Vorbeugung",
-          "lemma": "Vorbeugung",
-          "article": "die",
-          "tr": "önleme"
-        },
-        {
-          "form": "Bildungsangebote",
-          "lemma": "Bildungsangebot",
+          "form": "Parkverhalten",
+          "lemma": "Parkverhalten",
           "article": "das",
-          "tr": "eğitim programları"
+          "tr": "park etme davranışı"
         },
         {
-          "form": "Scheck",
-          "lemma": "Scheck",
+          "form": "Verkehrssicherheit",
+          "lemma": "Verkehrssicherheit",
+          "article": "die",
+          "tr": "trafik güvenliği"
+        },
+        {
+          "form": "Nachhaltigkeit",
+          "lemma": "Nachhaltigkeit",
+          "article": "die",
+          "tr": "sürdürülebilirlik"
+        },
+        {
+          "form": "Bewerber",
+          "lemma": "Bewerber",
           "article": "der",
-          "tr": "çek"
+          "tr": "başvuran, aday"
         },
         {
-          "form": "Spender",
-          "lemma": "Spender",
-          "article": "der",
-          "tr": "bağışçı"
-        },
-        {
-          "form": "Verleihung",
-          "lemma": "Verleihung",
+          "form": "Vorgaben",
+          "lemma": "Vorgabe",
           "article": "die",
-          "tr": "tören/verilme"
+          "tr": "kurallar, şartlar"
         },
         {
-          "form": "vergeben",
-          "lemma": "vergeben",
-          "article": null,
-          "tr": "vermek (ödül)"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "sich für etwas starkmachen",
-          "article": null,
-          "tr": "bir şey için güçlü şekilde savunmak",
-          "example_de": "Sie macht sich für günstigere Semestertickets stark."
-        },
-        {
-          "de": "die Auszeichnung",
+          "form": "Fristen",
+          "lemma": "Frist",
           "article": "die",
-          "tr": "ödül",
-          "example_de": "Die Auszeichnung hat ihn sehr gefreut."
+          "tr": "süreler"
         },
         {
-          "de": "einen Preis vergeben",
+          "form": "ballen",
+          "lemma": "sich ballen",
           "article": null,
-          "tr": "ödül vermek",
-          "example_de": "Die Stadt vergibt jedes Jahr einen Kulturpreis."
+          "tr": "yığılmak, toplanmak"
         },
         {
-          "de": "die Aufklärung",
+          "form": "Höchstzahlen",
+          "lemma": "Höchstzahl",
           "article": "die",
-          "tr": "bilgilendirme",
-          "example_de": "Aufklärung ist bei diesem Thema besonders wichtig."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Wofür steht der Goldene Lackschuh?",
-          "options": [
-            "Für sportliche Leistungen",
-            "Für soziales Engagement in Düsseldorf",
-            "Für die beste Karnevalsrede",
-            "Für Modedesign"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question_de": "Was bedeutet „starkmachen“ in diesem Text?",
-          "options": [
-            "sich mit Nachdruck für etwas einsetzen",
-            "Muskeln trainieren",
-            "etwas teurer machen"
-          ],
-          "answer_index": 0
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-geschwister-scholl-erweiterung",
-      "category": "nrw",
-      "title_de": "Richtfest am Geschwister-Scholl-Gymnasium",
-      "summary_de": "Am Düsseldorfer Geschwister-Scholl-Gymnasium in Bilk wurde das Richtfest für einen Erweiterungsbau gefeiert. Der Neubau soll die Fünfzügigkeit der Schule sichern, weil Nordrhein-Westfalen zum neunjährigen Weg zum Abitur zurückkehrt. Das dreigeschossige Gebäude entsteht in Holzmodulbauweise und ist barrierefrei. Auf jeder Etage gibt es fünf Klassenräume, zwei Differenzierungsräume und einen Lernbereich. Auf dem Dach sind eine Photovoltaikanlage und eine Dachbegrünung vorgesehen, geheizt wird über Fernwärme. Die meisten Bäume auf dem Gelände bleiben erhalten, zusätzliche Ersatzpflanzungen sollen ihre Zahl sogar erhöhen. Für den Unterricht steht bis dahin eine Containeranlage mit acht Klassenräumen bereit. Die Fertigstellung ist für das zweite Quartal 2027 geplant, die Kosten liegen bei etwa 19,2 Millionen Euro.",
-      "source_name": "Landeshauptstadt Düsseldorf",
-      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/richtfest-fuer-den-erweiterungsbau-des-geschwister-scholl-gymnasiums",
-      "glossary": [
-        {
-          "form": "Richtfest",
-          "lemma": "Richtfest",
-          "article": "das",
-          "tr": "çatı bayramı (inşaat tören)"
-        },
-        {
-          "form": "Erweiterungsbau",
-          "lemma": "Erweiterungsbau",
-          "article": "der",
-          "tr": "ek bina"
-        },
-        {
-          "form": "Fünfzügigkeit",
-          "lemma": "Fünfzügigkeit",
-          "article": "die",
-          "tr": "beş paralel sınıf yapısı"
-        },
-        {
-          "form": "sichern",
-          "lemma": "sichern",
-          "article": null,
-          "tr": "güvence altına almak"
-        },
-        {
-          "form": "dreigeschossige",
-          "lemma": "dreigeschossig",
-          "article": null,
-          "tr": "üç katlı"
-        },
-        {
-          "form": "Holzmodulbauweise",
-          "lemma": "Holzmodulbauweise",
-          "article": "die",
-          "tr": "ahşap modüler yapım"
-        },
-        {
-          "form": "barrierefrei",
-          "lemma": "barrierefrei",
-          "article": null,
-          "tr": "engelsiz erişilebilir"
-        },
-        {
-          "form": "Differenzierungsräume",
-          "lemma": "Differenzierungsraum",
-          "article": "der",
-          "tr": "grup çalışma odası"
-        },
-        {
-          "form": "Photovoltaikanlage",
-          "lemma": "Photovoltaikanlage",
-          "article": "die",
-          "tr": "güneş enerjisi sistemi"
-        },
-        {
-          "form": "Dachbegrünung",
-          "lemma": "Dachbegrünung",
-          "article": "die",
-          "tr": "yeşil çatı"
-        },
-        {
-          "form": "Fernwärme",
-          "lemma": "Fernwärme",
-          "article": "die",
-          "tr": "bölgesel ısıtma"
-        },
-        {
-          "form": "Ersatzpflanzungen",
-          "lemma": "Ersatzpflanzung",
-          "article": "die",
-          "tr": "yerine yapılan ağaçlandırma"
-        },
-        {
-          "form": "Containeranlage",
-          "lemma": "Containeranlage",
-          "article": "die",
-          "tr": "konteyner yapı"
-        },
-        {
-          "form": "Fertigstellung",
-          "lemma": "Fertigstellung",
-          "article": "die",
-          "tr": "tamamlanma"
-        },
-        {
-          "form": "Quartal",
-          "lemma": "Quartal",
-          "article": "das",
-          "tr": "çeyrek yıl"
-        },
-        {
-          "form": "Unterricht",
-          "lemma": "Unterricht",
-          "article": "der",
-          "tr": "ders, öğretim"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "das Richtfest",
-          "article": "das",
-          "tr": "çatı kutlaması",
-          "example_de": "Nach dem Richtfest wird der Innenausbau geplant."
-        },
-        {
-          "de": "etwas sichern",
-          "article": null,
-          "tr": "güvence altına almak",
-          "example_de": "Das Projekt sichert viele Arbeitsplätze."
-        },
-        {
-          "de": "barrierefrei sein",
-          "article": null,
-          "tr": "engelsiz olmak",
-          "example_de": "Der Bahnhof ist jetzt barrierefrei."
-        },
-        {
-          "de": "die Fertigstellung",
-          "article": "die",
-          "tr": "tamamlanma",
-          "example_de": "Die Fertigstellung verzögert sich um einen Monat."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Warum wird der Erweiterungsbau gebaut?",
-          "options": [
-            "Weil die Schule schließen soll",
-            "Weil NRW zu G9 zurückkehrt",
-            "Weil ein Sportplatz fehlt",
-            "Weil die Schule privat wird"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question_de": "Wann soll alles fertig sein?",
-          "options": [
-            "Im zweiten Quartal 2027",
-            "Im Winter 2026",
-            "Im Jahr 2030"
-          ],
-          "answer_index": 0
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-koeln-kunstmuseum",
-      "category": "nrw",
-      "title_de": "Köln: 100-Millionen-Museum im Deutzer Hafen",
-      "summary_de": "In Köln soll ein privates Kunstmuseum für rund 100 Millionen Euro entstehen. Das Sammlerpaar Dorothee und Kurt von Storch will damit seine Storch Collection im Deutzer Hafen zeigen, gegenüber den Kranhäusern am Rhein. Eröffnet werden soll das Haus im Januar 2031. Das Grundstück ist etwa 5.500 Quadratmeter groß, geplant ist eine Bruttogeschossfläche von rund 14.000 Quadratmetern. Laut Kurt von Storch trägt die Stadt keine Kosten, Bau und Betrieb sollen über eine Familienstiftung gesichert werden. Die Sammlung umfasst mehr als 2.500 Werke seit 1960, mit einem Schwerpunkt auf der Kölner Kunstszene der 1980er-Jahre. Genannt werden unter anderem Rosemarie Trockel, Sigmar Polke und Andreas Gursky. Mehrere Architekturbüros sollen nun Entwürfe vorlegen.",
-      "source_name": "WEB.DE (dpa)",
-      "source_url": "https://web.de/magazine/regio/nordrhein-westfalen/100-millionen-euro-kunstmuseum-koeln-42993970",
-      "glossary": [
-        {
-          "form": "Sammlerpaar",
-          "lemma": "Sammlerpaar",
-          "article": "das",
-          "tr": "koleksiyoncu çift"
-        },
-        {
-          "form": "Kranhäusern",
-          "lemma": "Kranhaus",
-          "article": "das",
-          "tr": "vinç evleri (Köln'de bina grubu)"
-        },
-        {
-          "form": "Grundstück",
-          "lemma": "Grundstück",
-          "article": "das",
-          "tr": "arsa"
-        },
-        {
-          "form": "Bruttogeschossfläche",
-          "lemma": "Bruttogeschossfläche",
-          "article": "die",
-          "tr": "brüt inşaat alanı"
-        },
-        {
-          "form": "Betrieb",
-          "lemma": "Betrieb",
-          "article": "der",
-          "tr": "işletme"
-        },
-        {
-          "form": "Familienstiftung",
-          "lemma": "Familienstiftung",
-          "article": "die",
-          "tr": "aile vakfı"
-        },
-        {
-          "form": "gesichert",
-          "lemma": "sichern",
-          "article": null,
-          "tr": "güvence altına almak"
-        },
-        {
-          "form": "umfasst",
-          "lemma": "umfassen",
-          "article": null,
-          "tr": "kapsamak"
-        },
-        {
-          "form": "Werke",
-          "lemma": "Werk",
-          "article": "das",
-          "tr": "eserler"
-        },
-        {
-          "form": "Schwerpunkt",
-          "lemma": "Schwerpunkt",
-          "article": "der",
-          "tr": "ağırlık noktası"
-        },
-        {
-          "form": "Kunstszene",
-          "lemma": "Kunstszene",
-          "article": "die",
-          "tr": "sanat sahnesi"
-        },
-        {
-          "form": "Architekturbüros",
-          "lemma": "Architekturbüro",
-          "article": "das",
-          "tr": "mimarlık büroları"
-        },
-        {
-          "form": "Entwürfe",
-          "lemma": "Entwurf",
-          "article": "der",
-          "tr": "taslaklar"
-        },
-        {
-          "form": "vorlegen",
-          "lemma": "vorlegen",
-          "article": null,
-          "tr": "sunmak"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "einen Entwurf vorlegen",
-          "article": null,
-          "tr": "taslak sunmak",
-          "example_de": "Das Team legt morgen den ersten Entwurf vor."
-        },
-        {
-          "de": "der Schwerpunkt",
-          "article": "der",
-          "tr": "ağırlık noktası",
-          "example_de": "Mein Schwerpunkt im Studium ist Energietechnik."
-        },
-        {
-          "de": "etwas umfassen",
-          "article": null,
-          "tr": "kapsamak",
-          "example_de": "Das Archiv umfasst tausende Fotos."
-        },
-        {
-          "de": "die Kosten tragen",
-          "article": null,
-          "tr": "masrafları üstlenmek",
-          "example_de": "Der Arbeitgeber trägt die Kosten für den Kurs."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Wer finanziert das Museum laut Kurt von Storch?",
-          "options": [
-            "Die Stadt Köln",
-            "Eine Familienstiftung",
-            "Das Land NRW",
-            "Ein Konzern"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question_de": "Worauf liegt der Schwerpunkt der Sammlung?",
-          "options": [
-            "Kölner Kunstszene der 1980er-Jahre",
-            "Antike Skulpturen",
-            "Fotografie des 19. Jahrhunderts"
-          ],
-          "answer_index": 0
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-spreepark-berlin",
-      "category": "de",
-      "title_de": "Berliner Spreepark soll 2027 wiedereröffnen",
-      "summary_de": "Der frühere Berliner Spreepark soll 2027 als öffentlicher Park für Kunst, Kultur und Natur wiedereröffnet werden. Klassische Fahrgeschäfte kehren allerdings nicht zurück. Das 45 Meter hohe Riesenrad wurde in Polen saniert und hängt seit 2025 schräg über einem runden Wasserbecken, das Regenwasser sammelt und das Mikroklima kühlt. Die Schwanenboote sind restauriert, das Fahrgeschäft „Monte Carlo“ bleibt als Kunstinstallation erhalten. Der Park wurde 1969 als einziger dauerhafter Vergnügungspark der DDR eröffnet und lockte bis zu 1,7 Millionen Besucher im Jahr. Nach der Wende folgten Streit und 2001 die Insolvenz, später wurde der Betreiber wegen eines Kokainschmuggels verurteilt. Danach verfiel das Gelände zu einem „Lost Place“. Bis zur Eröffnung werden rund 126 Millionen Euro investiert sein, ein genauer Termin steht noch nicht fest.",
-      "source_name": "watson.de",
-      "source_url": "https://www.watson.de/leben/good-news/289553296-ddr-kult-dino-staette-und-ein-historischer-skandal-nach-ueber-20-jahren-oeffnet-dieser-park-in-berlin-wieder",
-      "glossary": [
-        {
-          "form": "wiedereröffnet",
-          "lemma": "wiedereröffnen",
-          "article": null,
-          "tr": "yeniden açmak"
-        },
-        {
-          "form": "Fahrgeschäfte",
-          "lemma": "Fahrgeschäft",
-          "article": "das",
-          "tr": "lunapark eğlence araçları"
-        },
-        {
-          "form": "Riesenrad",
-          "lemma": "Riesenrad",
-          "article": "das",
-          "tr": "dönme dolap"
-        },
-        {
-          "form": "saniert",
-          "lemma": "sanieren",
-          "article": null,
-          "tr": "yenilemek, onarmak"
-        },
-        {
-          "form": "Wasserbecken",
-          "lemma": "Wasserbecken",
-          "article": "das",
-          "tr": "su havuzu"
-        },
-        {
-          "form": "Mikroklima",
-          "lemma": "Mikroklima",
-          "article": "das",
-          "tr": "mikro iklim"
-        },
-        {
-          "form": "restauriert",
-          "lemma": "restaurieren",
-          "article": null,
-          "tr": "restore etmek"
-        },
-        {
-          "form": "Kunstinstallation",
-          "lemma": "Kunstinstallation",
-          "article": "die",
-          "tr": "sanat enstalasyonu"
-        },
-        {
-          "form": "Vergnügungspark",
-          "lemma": "Vergnügungspark",
-          "article": "der",
-          "tr": "lunapark"
-        },
-        {
-          "form": "Wende",
-          "lemma": "Wende",
-          "article": "die",
-          "tr": "Almanya'nın birleşme dönemi"
-        },
-        {
-          "form": "Insolvenz",
-          "lemma": "Insolvenz",
-          "article": "die",
-          "tr": "iflas"
-        },
-        {
-          "form": "Kokainschmuggels",
-          "lemma": "Kokainschmuggel",
-          "article": "der",
-          "tr": "kokain kaçakçılığı"
-        },
-        {
-          "form": "verurteilt",
-          "lemma": "verurteilen",
-          "article": null,
-          "tr": "mahkûm etmek"
-        },
-        {
-          "form": "verfiel",
-          "lemma": "verfallen",
-          "article": null,
-          "tr": "harap olmak"
-        },
-        {
-          "form": "Gelände",
-          "lemma": "Gelände",
-          "article": "das",
-          "tr": "arazi, alan"
-        },
-        {
-          "form": "investiert",
-          "lemma": "investieren",
-          "article": null,
-          "tr": "yatırım yapmak"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "etwas wiedereröffnen",
-          "article": null,
-          "tr": "yeniden açmak",
-          "example_de": "Das Café wird im Frühling wiedereröffnet."
-        },
-        {
-          "de": "in Insolvenz gehen",
-          "article": null,
-          "tr": "iflas etmek",
-          "example_de": "Die Firma ging nach zwei Jahren in Insolvenz."
-        },
-        {
-          "de": "ein Gebäude sanieren",
-          "article": null,
-          "tr": "bir binayı yenilemek",
-          "example_de": "Die Stadt saniert die alte Schule."
-        },
-        {
-          "de": "der Termin steht fest",
-          "article": null,
-          "tr": "tarih kesinleşti",
-          "example_de": "Der Termin für die Prüfung steht noch nicht fest."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Was passiert mit dem Fahrgeschäft „Monte Carlo“?",
-          "options": [
-            "Es wird abgerissen",
-            "Es bleibt als Kunstinstallation",
-            "Es fährt wieder täglich",
-            "Es wird verkauft"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question_de": "Welche Aussage über die Eröffnung stimmt?",
-          "options": [
-            "Es gibt noch keinen genauen Termin.",
-            "Sie fand schon 2025 statt.",
-            "Der Eintritt ist gratis."
-          ],
-          "answer_index": 0
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-galapagos-schildkroeten",
-      "category": "de",
-      "title_de": "Riesenschildkröten kehren nach Floreana zurück",
-      "summary_de": "Auf den Galapagosinseln kehren Riesenschildkröten zurück, die dort seit rund 200 Jahren fehlen. Walfänger legten zwischen 1774 und 1860 regelmäßig an den Inseln an, weil sich die Tiere lebend an Bord lagern ließen und lange ohne Nahrung und Wasser auskamen. Historiker schätzen, dass bis zu 300.000 Schildkröten entnommen wurden, mehrere Arten starben aus. Dazu gehört die Floreana-Riesenschildkröte, die zuletzt in den 1850er-Jahren gesichtet wurde. Die Naturschutzorganisation Jocotoco hat nun 158 Tiere auf Floreana ausgesetzt, zum ersten Mal seit mehr als 180 Jahren. Sie gelten als direkte Nachfahren der ausgestorbenen Art und wurden laut Bericht aus erhaltenem Erbgut gezüchtet. Insgesamt sollen in den kommenden Jahren 700 Tiere freigelassen werden. Die Forschenden hoffen, dass die verschwundene Art auf der Insel so wieder heimisch wird.",
-      "source_name": "watson.de",
-      "source_url": "https://www.watson.de/good-news/klima-umwelt/414277216-galapagos-inseln-ein-comeback-fuer-die-riesenschildkroeten",
-      "glossary": [
-        {
-          "form": "Riesenschildkröten",
-          "lemma": "Riesenschildkröte",
-          "article": "die",
-          "tr": "dev kaplumbağalar"
-        },
-        {
-          "form": "Walfänger",
-          "lemma": "Walfänger",
-          "article": "der",
-          "tr": "balina avcıları"
-        },
-        {
-          "form": "lagern",
-          "lemma": "lagern",
-          "article": null,
-          "tr": "depolamak, saklamak"
-        },
-        {
-          "form": "auskamen",
-          "lemma": "auskommen",
-          "article": null,
-          "tr": "idare etmek"
-        },
-        {
-          "form": "Historiker",
-          "lemma": "Historiker",
-          "article": "der",
-          "tr": "tarihçiler"
-        },
-        {
-          "form": "entnommen",
-          "lemma": "entnehmen",
-          "article": null,
-          "tr": "(doğadan) almak"
-        },
-        {
-          "form": "ausgestorbenen",
-          "lemma": "aussterben",
-          "article": null,
-          "tr": "nesli tükenmiş"
-        },
-        {
-          "form": "gesichtet",
-          "lemma": "sichten",
-          "article": null,
-          "tr": "görmek, gözlemlemek"
-        },
-        {
-          "form": "Naturschutzorganisation",
-          "lemma": "Naturschutzorganisation",
-          "article": "die",
-          "tr": "doğa koruma kuruluşu"
-        },
-        {
-          "form": "ausgesetzt",
-          "lemma": "aussetzen",
-          "article": null,
-          "tr": "doğaya salmak"
-        },
-        {
-          "form": "Nachfahren",
-          "lemma": "Nachfahre",
-          "article": "der",
-          "tr": "torunlar, soyundan gelenler"
-        },
-        {
-          "form": "Erbgut",
-          "lemma": "Erbgut",
-          "article": "das",
-          "tr": "genetik materyal"
-        },
-        {
-          "form": "gezüchtet",
-          "lemma": "züchten",
-          "article": null,
-          "tr": "yetiştirmek"
-        },
-        {
-          "form": "freigelassen",
-          "lemma": "freilassen",
-          "article": null,
-          "tr": "serbest bırakmak"
-        },
-        {
-          "form": "heimisch",
-          "lemma": "heimisch",
-          "article": null,
-          "tr": "yerli, o yerde yaşayan"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "ohne etwas auskommen",
-          "article": null,
-          "tr": "bir şey olmadan idare etmek",
-          "example_de": "Ich komme heute ohne Kaffee aus."
-        },
-        {
-          "de": "aussterben",
-          "article": null,
-          "tr": "nesli tükenmek",
-          "example_de": "Viele Arten sterben durch den Menschen aus."
-        },
-        {
-          "de": "Tiere aussetzen",
-          "article": null,
-          "tr": "hayvanları doğaya salmak",
-          "example_de": "Die Forscher setzen junge Schildkröten aus."
-        },
-        {
-          "de": "das Erbgut",
-          "article": "das",
-          "tr": "genetik materyal",
-          "example_de": "Das Erbgut wurde im Labor untersucht."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Warum jagten Walfänger die Schildkröten?",
-          "options": [
-            "Wegen der Panzer",
-            "Als lagerfähige Nahrung an Bord",
-            "Für Zoos",
-            "Als Haustiere"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question_de": "Wie viele Tiere wurden nun auf Floreana ausgesetzt?",
-          "options": [
-            "700",
-            "158",
-            "300.000"
-          ],
-          "answer_index": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-black-friday-no-cosmetics",
-      "category": "de",
-      "title_de": "Pflegemarke schließt am Black Friday",
-      "summary_de": "Die Hautpflegemarke Nø Cosmetics hat am Black Friday alle ihre Geschäfte und Onlineshops geschlossen. Mit der Aktion protestiert das Unternehmen gegen den Rabatt-Tag. Nach eigener Aussage setzen Preisaktionen die Kundschaft unter Druck, was bei Hautpflege nicht passen soll. Stattdessen sollen Menschen ihre Haut in Ruhe kennenlernen und sich fachlich beraten lassen. Statt Umsatz zu machen, unterstützt die Marke drei gemeinnützige Organisationen mit je 5.000 Euro. Außerdem ruft sie ihre Fans zu Spenden auf. Laut Bericht hat das Unternehmen schon in früheren Jahren so gehandelt. Die Schließung gilt nur für diesen Tag, danach läuft der Verkauf normal weiter.",
-      "source_name": "watson.de",
-      "source_url": "https://www.watson.de/leben/good-news/146254926-protest-gegen-den-black-friday-beliebter-onlineshop-schliesst-heute",
-      "glossary": [
-        {
-          "form": "Hautpflegemarke",
-          "lemma": "Hautpflegemarke",
-          "article": "die",
-          "tr": "cilt bakım markası"
-        },
-        {
-          "form": "Onlineshops",
-          "lemma": "Onlineshop",
-          "article": "der",
-          "tr": "online mağazalar"
-        },
-        {
-          "form": "protestiert",
-          "lemma": "protestieren",
-          "article": null,
-          "tr": "protesto etmek"
-        },
-        {
-          "form": "Rabatt-Tag",
-          "lemma": "Rabatt-Tag",
-          "article": "der",
-          "tr": "indirim günü"
-        },
-        {
-          "form": "Preisaktionen",
-          "lemma": "Preisaktion",
-          "article": "die",
-          "tr": "fiyat kampanyaları"
-        },
-        {
-          "form": "Kundschaft",
-          "lemma": "Kundschaft",
-          "article": "die",
-          "tr": "müşteri kitlesi"
-        },
-        {
-          "form": "fachlich",
-          "lemma": "fachlich",
-          "article": null,
-          "tr": "uzman düzeyinde"
-        },
-        {
-          "form": "beraten",
-          "lemma": "beraten",
-          "article": null,
-          "tr": "danışmanlık almak"
-        },
-        {
-          "form": "Umsatz",
-          "lemma": "Umsatz",
-          "article": "der",
-          "tr": "ciro"
-        },
-        {
-          "form": "gemeinnützige",
-          "lemma": "gemeinnützig",
-          "article": null,
-          "tr": "kamu yararına"
-        },
-        {
-          "form": "Organisationen",
-          "lemma": "Organisation",
-          "article": "die",
-          "tr": "kuruluşlar"
-        },
-        {
-          "form": "unterstützt",
-          "lemma": "unterstützen",
-          "article": null,
-          "tr": "desteklemek"
-        },
-        {
-          "form": "Spenden",
-          "lemma": "Spende",
-          "article": "die",
-          "tr": "bağışlar"
-        },
-        {
-          "form": "Schließung",
-          "lemma": "Schließung",
-          "article": "die",
-          "tr": "kapanış"
-        },
-        {
-          "form": "Verkauf",
-          "lemma": "Verkauf",
-          "article": "der",
-          "tr": "satış"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "unter Druck setzen",
-          "article": null,
-          "tr": "baskı altına almak",
-          "example_de": "Der Chef setzt das Team nicht unter Druck."
-        },
-        {
-          "de": "gegen etwas protestieren",
-          "article": null,
-          "tr": "bir şeyi protesto etmek",
-          "example_de": "Sie protestieren gegen höhere Mieten."
-        },
-        {
-          "de": "der Umsatz",
-          "article": "der",
-          "tr": "ciro",
-          "example_de": "Der Umsatz stieg im Dezember stark."
-        },
-        {
-          "de": "zu Spenden aufrufen",
-          "article": null,
-          "tr": "bağış çağrısı yapmak",
-          "example_de": "Der Verein ruft zu Spenden auf."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Was tut die Marke am Black Friday?",
-          "options": [
-            "Sie gibt 50 % Rabatt",
-            "Sie schließt alle Läden und Shops",
-            "Sie eröffnet neue Läden",
-            "Sie verkauft nur online"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question_de": "Was bedeutet „gemeinnützig“?",
-          "options": [
-            "auf Gewinn ausgerichtet",
-            "dem Wohl der Allgemeinheit dienend",
-            "sehr teuer"
-          ],
-          "answer_index": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-bolt-luxemburg",
-      "category": "tech",
-      "title_de": "Bolt startet Robotaxi-Pilot in Luxemburg",
-      "summary_de": "Der Fahrdienst Bolt hat in Luxemburg einen Dienst mit selbstfahrenden Autos gestartet. Die Fahrzeuge fahren nach SAE-Level 4 und nutzen das System der siebten Generation von Pony.ai, verbaut in elektrischen SUVs vom Typ Arcfox Alpha T5. Grundlage ist eine wissenschaftliche Genehmigung der Regierung, die seit dem 1. November gilt. Gefahren wird im echten Stadtverkehr in den Gemeinden Bissen und Niederanven, ein geschulter Sicherheitsfahrer sitzt immer an Bord. Zum Start sind fünf Fahrzeuge im Einsatz, Flotte und Gebiet sollen schrittweise wachsen. Das Projekt „Living Lab“ ist eine Zusammenarbeit von Bolt, Pony.ai und Stellantis. Am Ende soll ein vollautomatischer Betrieb ohne Sicherheitsfahrer möglich sein. Für Bolt ist Luxemburg der erste Standort, an dem das gesamte Ökosystem solcher Dienste getestet wird.",
-      "source_name": "electrive.net",
-      "source_url": "https://www.electrive.net/2026/11/28/bolt-autonomen-fahrdienst-luxemburg/",
-      "glossary": [
-        {
-          "form": "Fahrdienst",
-          "lemma": "Fahrdienst",
-          "article": "der",
-          "tr": "yolculuk servisi"
-        },
-        {
-          "form": "selbstfahrenden",
-          "lemma": "selbstfahrend",
-          "article": null,
-          "tr": "kendi kendine giden"
-        },
-        {
-          "form": "Generation",
-          "lemma": "Generation",
-          "article": "die",
-          "tr": "nesil"
-        },
-        {
-          "form": "verbaut",
-          "lemma": "verbauen",
-          "article": null,
-          "tr": "monte etmek"
-        },
-        {
-          "form": "Genehmigung",
-          "lemma": "Genehmigung",
-          "article": "die",
-          "tr": "izin"
-        },
-        {
-          "form": "Gemeinden",
-          "lemma": "Gemeinde",
-          "article": "die",
-          "tr": "belediyeler"
-        },
-        {
-          "form": "geschulter",
-          "lemma": "geschult",
-          "article": null,
-          "tr": "eğitimli"
-        },
-        {
-          "form": "Sicherheitsfahrer",
-          "lemma": "Sicherheitsfahrer",
-          "article": "der",
-          "tr": "güvenlik sürücüsü"
+          "tr": "azami sayılar"
         },
         {
           "form": "Flotte",
@@ -1051,328 +175,323 @@
           "tr": "araç filosu"
         },
         {
-          "form": "schrittweise",
-          "lemma": "schrittweise",
-          "article": null,
-          "tr": "adım adım"
+          "form": "Akkus",
+          "lemma": "Akku",
+          "article": "der",
+          "tr": "bataryalar"
         },
         {
-          "form": "Zusammenarbeit",
-          "lemma": "Zusammenarbeit",
+          "form": "emissionsfreien",
+          "lemma": "emissionsfrei",
+          "article": null,
+          "tr": "emisyonsuz"
+        },
+        {
+          "form": "Nutzungsdaten",
+          "lemma": "Nutzungsdaten",
           "article": "die",
-          "tr": "iş birliği"
+          "tr": "kullanım verileri"
         },
         {
-          "form": "vollautomatischer",
-          "lemma": "vollautomatisch",
+          "form": "Stadtplanung",
+          "lemma": "Stadtplanung",
+          "article": "die",
+          "tr": "şehir planlaması"
+        },
+        {
+          "form": "eingebunden",
+          "lemma": "einbinden",
           "article": null,
-          "tr": "tam otomatik"
-        },
-        {
-          "form": "Betrieb",
-          "lemma": "Betrieb",
-          "article": "der",
-          "tr": "işletme"
-        },
-        {
-          "form": "Standort",
-          "lemma": "Standort",
-          "article": "der",
-          "tr": "konum, yer"
-        },
-        {
-          "form": "Ökosystem",
-          "lemma": "Ökosystem",
-          "article": "das",
-          "tr": "ekosistem"
+          "tr": "entegre etmek"
         }
       ],
       "vocabulary": [
         {
-          "de": "im Einsatz sein",
+          "de": "Vorgaben machen",
           "article": null,
-          "tr": "kullanımda olmak",
-          "example_de": "Fünf Busse sind im Einsatz."
+          "tr": "şart/kural koymak",
+          "example_de": "Die Uni macht strenge Vorgaben für die Abgabe der Arbeit."
         },
         {
-          "de": "schrittweise wachsen",
+          "de": "in Betrieb gehen",
           "article": null,
-          "tr": "adım adım büyümek",
-          "example_de": "Das Netz wächst schrittweise."
+          "tr": "faaliyete geçmek",
+          "example_de": "Der neue Dienst geht im Dezember in Betrieb."
         },
         {
-          "de": "die Zusammenarbeit",
+          "de": "Lizenz",
           "article": "die",
-          "tr": "iş birliği",
-          "example_de": "Die Zusammenarbeit klappt gut."
+          "tr": "lisans",
+          "example_de": "Ohne Lizenz darf man hier keine Roller vermieten."
         },
         {
-          "de": "an Bord sein",
+          "de": "Frist",
+          "article": "die",
+          "tr": "süre, vade",
+          "example_de": "Die Frist für die Anmeldung endet am Freitag."
+        },
+        {
+          "de": "etwas teilen",
           "article": null,
-          "tr": "içeride/gemide olmak",
-          "example_de": "Ein Techniker ist immer an Bord."
+          "tr": "bir şeyi paylaşmak",
+          "example_de": "Wir teilen uns einen Roller für den Weg zur Uni."
         }
       ],
       "exercises": [
         {
-          "question_de": "Wie viele Fahrzeuge starten das Projekt?",
+          "question_de": "Wie lange gelten die neuen Verträge zunächst?",
           "options": [
-            "Zwei",
-            "Fünf",
-            "Fünfzig",
-            "Hundert"
+            "ein Jahr",
+            "drei Jahre",
+            "fünf Jahre"
           ],
           "answer_index": 1
         },
         {
-          "question_de": "Was soll am Ende möglich sein?",
+          "question_de": "Was bedeutet „Fristen“ in diesem Text?",
           "options": [
-            "Betrieb ohne Sicherheitsfahrer",
-            "Flüge mit Drohnen",
-            "Gratisfahrten"
+            "Zeiträume, in denen etwas erledigt sein muss",
+            "Strafen für falsches Parken",
+            "Kosten für die Anbieter",
+            "Parkplätze für Roller"
           ],
           "answer_index": 0
         }
       ]
     },
     {
-      "id": "2026-11-29-sany-autonome-baumaschinen",
-      "category": "tech",
-      "title_de": "Sany zeigt autonome Elektro-Baumaschinen",
-      "summary_de": "Auf der Baumaschinenmesse bauma China in Shanghai zeigt der Hersteller Sany mehrere elektrische Maschinen für den autonomen Einsatz. Der Bergbau-Lkw SKT165Ei ist laut Sany der erste autonome Batterie-Lkw der 100-Tonnen-Klasse ohne Fahrerkabine. Weil die Kabine fehlt, steigt der Anteil der Nutzlast um 12 Prozent. Er arbeitet mit 800 Volt und lädt in unter 35 Minuten, Angaben zur Akkukapazität macht das Unternehmen aber nicht. Außerdem gibt es eine fahrerlose Walze mit mehr als 1.000 Kilowattstunden Akkukapazität, die über zwölf Stunden laufen soll. Sie bleibt nach Herstellerangaben bis auf fünf Zentimeter genau auf der geplanten Spur. Seit 2019 hat Sany mit autonomen Straßenbauflotten über 60 Projekte abgeschlossen, und ein Bediener kann per Tablet bis zu 15 Maschinen überwachen. Ob und wann die Maschinen nach Europa kommen, ist offen.",
-      "source_name": "electrive.net",
-      "source_url": "https://www.electrive.net/2026/11/28/sany-autonome-elektrisch-baumaschinen/",
+      "id": "2026-11-30-weihnachtsmarkt-anreise",
+      "category": "nrw",
+      "title_de": "Weihnachtsmärkte Düsseldorf: So klappt die Anreise",
+      "summary_de": "Die Düsseldorfer Weihnachtsmärkte in der Innenstadt sind noch bis zum 30. Dezember geöffnet. Die Stadt rät allen Besuchern ausdrücklich, mit Bus und Bahn anzureisen. An den sieben besonders vollen Tagen gilt ein eigenes Verkehrskonzept, zu dem auch ein verkaufsoffener Sonntag gehört. Zwischen etwa 11 und 19 Uhr sind dann mehrere Straßen rund um die Königsallee für Autos gesperrt. Für Radfahrer gibt es Umleitungen, und an einigen Übergängen lotsen Jugendliche der Verkehrswacht die Fußgänger. Wer trotzdem mit dem Auto kommt, kann an einem der Park-and-Ride-Plätze parken, von denen es im Stadtgebiet rund 2.200 gibt. Daneben ermöglichen Kombitickets, Parkplatz und Nahverkehr zusammen zu bezahlen. Einzelne Leihstationen in der Innenstadt sind in dieser Zeit geschlossen.",
+      "source_name": "Landeshauptstadt Düsseldorf",
+      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2",
       "glossary": [
         {
-          "form": "Baumaschinenmesse",
-          "lemma": "Baumaschinenmesse",
+          "form": "Innenstadt",
+          "lemma": "Innenstadt",
           "article": "die",
-          "tr": "iş makineleri fuarı"
+          "tr": "şehir merkezi"
         },
         {
-          "form": "Bergbau-Lkw",
-          "lemma": "Bergbau-Lkw",
+          "form": "ausdrücklich",
+          "lemma": "ausdrücklich",
+          "article": null,
+          "tr": "açıkça, özellikle"
+        },
+        {
+          "form": "anzureisen",
+          "lemma": "anreisen",
+          "article": null,
+          "tr": "(bir yere) gelmek"
+        },
+        {
+          "form": "Verkehrskonzept",
+          "lemma": "Verkehrskonzept",
+          "article": "das",
+          "tr": "trafik planı"
+        },
+        {
+          "form": "verkaufsoffener",
+          "lemma": "verkaufsoffen",
+          "article": null,
+          "tr": "mağazaların açık olduğu"
+        },
+        {
+          "form": "gesperrt",
+          "lemma": "sperren",
+          "article": null,
+          "tr": "kapatılmış"
+        },
+        {
+          "form": "Umleitungen",
+          "lemma": "Umleitung",
+          "article": "die",
+          "tr": "güzergâh değişiklikleri"
+        },
+        {
+          "form": "Übergängen",
+          "lemma": "Übergang",
           "article": "der",
-          "tr": "madencilik kamyonu"
+          "tr": "geçitler"
         },
         {
-          "form": "Fahrerkabine",
-          "lemma": "Fahrerkabine",
-          "article": "die",
-          "tr": "sürücü kabini"
-        },
-        {
-          "form": "Nutzlast",
-          "lemma": "Nutzlast",
-          "article": "die",
-          "tr": "yük kapasitesi"
-        },
-        {
-          "form": "Akkukapazität",
-          "lemma": "Akkukapazität",
-          "article": "die",
-          "tr": "akü kapasitesi"
-        },
-        {
-          "form": "fahrerlose",
-          "lemma": "fahrerlos",
+          "form": "lotsen",
+          "lemma": "lotsen",
           "article": null,
-          "tr": "sürücüsüz"
+          "tr": "yönlendirmek"
         },
         {
-          "form": "Walze",
-          "lemma": "Walze",
+          "form": "Verkehrswacht",
+          "lemma": "Verkehrswacht",
           "article": "die",
-          "tr": "yol silindiri"
+          "tr": "trafik güvenliği derneği"
         },
         {
-          "form": "Herstellerangaben",
-          "lemma": "Herstellerangabe",
-          "article": "die",
-          "tr": "üretici bilgileri"
-        },
-        {
-          "form": "Spur",
-          "lemma": "Spur",
-          "article": "die",
-          "tr": "şerit, iz"
-        },
-        {
-          "form": "Straßenbauflotten",
-          "lemma": "Straßenbauflotte",
-          "article": "die",
-          "tr": "yol yapım filoları"
-        },
-        {
-          "form": "abgeschlossen",
-          "lemma": "abschließen",
-          "article": null,
-          "tr": "tamamlamak"
-        },
-        {
-          "form": "Bediener",
-          "lemma": "Bediener",
+          "form": "Fußgänger",
+          "lemma": "Fußgänger",
           "article": "der",
-          "tr": "operatör"
+          "tr": "yaya"
         },
         {
-          "form": "überwachen",
-          "lemma": "überwachen",
-          "article": null,
-          "tr": "izlemek, denetlemek"
+          "form": "Kombitickets",
+          "lemma": "Kombiticket",
+          "article": "das",
+          "tr": "kombine bilet"
         },
         {
-          "form": "autonomen",
-          "lemma": "autonom",
-          "article": null,
-          "tr": "otonom"
+          "form": "Nahverkehr",
+          "lemma": "Nahverkehr",
+          "article": "der",
+          "tr": "yerel toplu taşıma"
+        },
+        {
+          "form": "Leihstationen",
+          "lemma": "Leihstation",
+          "article": "die",
+          "tr": "kiralama istasyonları"
         }
       ],
       "vocabulary": [
         {
-          "de": "laut Herstellerangaben",
+          "de": "anreisen",
           "article": null,
-          "tr": "üretici bilgilerine göre",
-          "example_de": "Laut Herstellerangaben hält der Akku zehn Jahre."
+          "tr": "(yola çıkıp) gelmek",
+          "example_de": "Wir reisen am Freitagabend mit dem Zug an."
         },
         {
-          "de": "ein Projekt abschließen",
+          "de": "eine Umleitung nehmen",
           "article": null,
-          "tr": "bir projeyi tamamlamak",
-          "example_de": "Wir schließen das Projekt im Januar ab."
+          "tr": "alternatif yola sapmak",
+          "example_de": "Wegen der Baustelle mussten wir eine Umleitung nehmen."
         },
         {
-          "de": "die Nutzlast",
+          "de": "Innenstadt",
           "article": "die",
-          "tr": "yük kapasitesi",
-          "example_de": "Die Nutzlast des Transporters beträgt zwei Tonnen."
+          "tr": "şehir merkezi",
+          "example_de": "Am Wochenende ist die Innenstadt sehr voll."
         },
         {
-          "de": "etwas überwachen",
+          "de": "ausdrücklich empfehlen",
           "article": null,
-          "tr": "bir şeyi izlemek",
-          "example_de": "Das System überwacht die Temperatur."
+          "tr": "özellikle tavsiye etmek",
+          "example_de": "Ich kann dir das Café ausdrücklich empfehlen."
+        },
+        {
+          "de": "Nahverkehr",
+          "article": "der",
+          "tr": "yerel toplu taşıma",
+          "example_de": "Der Nahverkehr ist in Düsseldorf ziemlich gut."
         }
       ],
       "exercises": [
         {
-          "question_de": "Was fehlt dem Bergbau-Lkw?",
+          "question_de": "Was empfiehlt die Stadt für die Anreise?",
           "options": [
-            "Die Batterie",
-            "Die Fahrerkabine",
-            "Die Räder"
+            "mit dem Auto",
+            "mit Bus und Bahn",
+            "nur zu Fuß",
+            "mit dem Taxi"
           ],
           "answer_index": 1
         },
         {
-          "question_de": "Wie viele Maschinen kann ein Bediener per Tablet überwachen?",
+          "question_de": "Wofür sind „Kombitickets“ gedacht?",
           "options": [
-            "Bis zu 5",
-            "Bis zu 15",
-            "Bis zu 60",
-            "Bis zu 100"
+            "für Parken und Nahverkehr zusammen",
+            "für mehrere Weihnachtsmärkte",
+            "für Taxifahrten",
+            "für Leihroller"
           ],
-          "answer_index": 1
+          "answer_index": 0
         }
       ]
     },
     {
-      "id": "2026-11-29-lebenserwartung-deutschland",
-      "category": "health",
-      "title_de": "Warum wir in Deutschland länger leben",
-      "summary_de": "Die Lebenserwartung in Deutschland hat laut Apotheken Umschau 2025 einen neuen Rekordwert erreicht. Männer haben in 70 Jahren rund acht Jahre gewonnen, bei Frauen fällt der Zuwachs etwas kleiner aus. Der Demograf Marcus Ebeling vom Max-Planck-Institut nennt das Rauchen als wohl wichtigsten Faktor der letzten Jahrzehnte, und der Zigarettenkonsum pro Kopf liegt heute bei etwa einem Drittel des Werts von vor 50 Jahren. Hinzu kommen eine geringere Säuglingssterblichkeit, Antibiotika, bessere Hygiene und Impfungen. Auch die Behandlung von Herz-Kreislauf-Erkrankungen hat sich stark verbessert, etwa durch Herzkatheterlabore und Schlaganfallstationen. Das Risiko, an Krebs zu sterben, ist in den vergangenen 40 Jahren um 30 bis 40 Prozent gesunken. Allerdings nehmen Übergewicht und Bewegungsmangel zu, und zwischen Ost und West bleibt ein Unterschied bestehen. Ein langes Leben allein sei zudem nicht das Ziel, betont der Artikel, auch die Lebensqualität zähle.",
-      "source_name": "Apotheken Umschau",
-      "source_url": "https://www.apotheken-umschau.de/gesund-bleiben/lebenserwartung-warum-die-menschen-immer-laenger-leben-1449767.html",
+      "id": "2026-11-30-standesamt-wunschtermin",
+      "category": "nrw",
+      "title_de": "Heiraten in Düsseldorf: Termin ein Jahr vorher sichern",
+      "summary_de": "Wer in Düsseldorf heiraten möchte, kann sich seinen Wunschtermin künftig deutlich früher sichern. Ab dem 11. Januar 2027 lässt sich der Termin im Online-Traukalender bis zu ein Jahr im Voraus reservieren. Das gilt sowohl für das Standesamt als auch für die zugelassenen Trauorte der Stadt. Die Anmeldung der Eheschließung selbst bleibt aber weiterhin frühestens sechs Monate vor der Hochzeit möglich, weil diese Frist gesetzlich vorgegeben ist. Die Reservierung ersetzt also nicht die rechtliche Prüfung der Voraussetzungen. Seit Mai 2025 kann man die Anmeldung in Düsseldorf auch online erledigen. Dafür braucht man einen Personalausweis mit aktivierter Online-Funktion samt PIN sowie ein BundID-Konto. Die Leiterin des Standesamts betont, frühe Planung gebe gerade bei beliebten Terminen und ungewöhnlichen Orten Sicherheit.",
+      "source_name": "Landeshauptstadt Düsseldorf",
+      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/standesamt-duesseldorf-wunschtermin-kuenftig-ein-jahr-im-voraus-reservierbar-1",
       "glossary": [
         {
-          "form": "Lebenserwartung",
-          "lemma": "Lebenserwartung",
-          "article": "die",
-          "tr": "yaşam beklentisi"
-        },
-        {
-          "form": "Rekordwert",
-          "lemma": "Rekordwert",
+          "form": "Wunschtermin",
+          "lemma": "Wunschtermin",
           "article": "der",
-          "tr": "rekor değer"
+          "tr": "istenen tarih"
         },
         {
-          "form": "Zuwachs",
-          "lemma": "Zuwachs",
+          "form": "sichern",
+          "lemma": "sichern",
+          "article": null,
+          "tr": "garantilemek, güvence altına almak"
+        },
+        {
+          "form": "reservieren",
+          "lemma": "reservieren",
+          "article": null,
+          "tr": "rezerve etmek"
+        },
+        {
+          "form": "zugelassenen",
+          "lemma": "zulassen",
+          "article": null,
+          "tr": "onaylı, izin verilmiş"
+        },
+        {
+          "form": "Trauorte",
+          "lemma": "Trauort",
           "article": "der",
-          "tr": "artış"
+          "tr": "nikâh yerleri"
         },
         {
-          "form": "Demograf",
-          "lemma": "Demograf",
-          "article": "der",
-          "tr": "demograf"
-        },
-        {
-          "form": "Faktor",
-          "lemma": "Faktor",
-          "article": "der",
-          "tr": "etken"
-        },
-        {
-          "form": "Zigarettenkonsum",
-          "lemma": "Zigarettenkonsum",
-          "article": "der",
-          "tr": "sigara tüketimi"
-        },
-        {
-          "form": "Säuglingssterblichkeit",
-          "lemma": "Säuglingssterblichkeit",
+          "form": "Anmeldung",
+          "lemma": "Anmeldung",
           "article": "die",
-          "tr": "bebek ölümleri"
+          "tr": "başvuru, kayıt"
         },
         {
-          "form": "Hygiene",
-          "lemma": "Hygiene",
+          "form": "Eheschließung",
+          "lemma": "Eheschließung",
           "article": "die",
-          "tr": "hijyen"
+          "tr": "evlenme"
         },
         {
-          "form": "Impfungen",
-          "lemma": "Impfung",
+          "form": "gesetzlich",
+          "lemma": "gesetzlich",
+          "article": null,
+          "tr": "yasal olarak"
+        },
+        {
+          "form": "vorgegeben",
+          "lemma": "vorgeben",
+          "article": null,
+          "tr": "belirlenmiş"
+        },
+        {
+          "form": "ersetzt",
+          "lemma": "ersetzen",
+          "article": null,
+          "tr": "yerini almak"
+        },
+        {
+          "form": "Prüfung",
+          "lemma": "Prüfung",
           "article": "die",
-          "tr": "aşılar"
+          "tr": "inceleme, kontrol"
         },
         {
-          "form": "Herz-Kreislauf-Erkrankungen",
-          "lemma": "Herz-Kreislauf-Erkrankung",
+          "form": "Voraussetzungen",
+          "lemma": "Voraussetzung",
           "article": "die",
-          "tr": "kalp-damar hastalıkları"
+          "tr": "koşullar"
         },
         {
-          "form": "Herzkatheterlabore",
-          "lemma": "Herzkatheterlabor",
-          "article": "das",
-          "tr": "kalp kateter laboratuvarları"
-        },
-        {
-          "form": "Schlaganfallstationen",
-          "lemma": "Schlaganfallstation",
-          "article": "die",
-          "tr": "inme üniteleri"
-        },
-        {
-          "form": "Übergewicht",
-          "lemma": "Übergewicht",
-          "article": "das",
-          "tr": "fazla kilo"
-        },
-        {
-          "form": "Bewegungsmangel",
-          "lemma": "Bewegungsmangel",
-          "article": "der",
-          "tr": "hareketsizlik"
-        },
-        {
-          "form": "Lebensqualität",
-          "lemma": "Lebensqualität",
-          "article": "die",
-          "tr": "yaşam kalitesi"
+          "form": "aktivierter",
+          "lemma": "aktivieren",
+          "article": null,
+          "tr": "etkinleştirilmiş"
         },
         {
           "form": "betont",
@@ -1383,487 +502,1880 @@
       ],
       "vocabulary": [
         {
-          "de": "einen Rekordwert erreichen",
+          "de": "einen Termin reservieren",
           "article": null,
-          "tr": "rekor değere ulaşmak",
-          "example_de": "Die Temperatur erreichte einen Rekordwert."
+          "tr": "randevu ayırtmak",
+          "example_de": "Ich möchte einen Termin beim Bürgeramt reservieren."
         },
         {
-          "de": "der Bewegungsmangel",
-          "article": "der",
-          "tr": "hareketsizlik",
-          "example_de": "Bewegungsmangel kann Rückenschmerzen fördern."
+          "de": "im Voraus",
+          "article": null,
+          "tr": "önceden",
+          "example_de": "Tickets sollte man im Voraus kaufen."
         },
         {
-          "de": "die Lebensqualität",
+          "de": "Voraussetzung",
           "article": "die",
-          "tr": "yaşam kalitesi",
-          "example_de": "In dieser Stadt ist die Lebensqualität hoch."
+          "tr": "ön koşul",
+          "example_de": "Ein gültiger Ausweis ist eine Voraussetzung."
         },
         {
-          "de": "etwas betonen",
+          "de": "etwas erledigen",
           "article": null,
-          "tr": "bir şeyi vurgulamak",
-          "example_de": "Die Ärztin betont, wie wichtig Schlaf ist."
+          "tr": "bir işi halletmek",
+          "example_de": "Ich muss heute noch ein paar Dinge erledigen."
+        },
+        {
+          "de": "Sicherheit geben",
+          "article": null,
+          "tr": "güven vermek",
+          "example_de": "Ein fester Plan gibt mir Sicherheit."
         }
       ],
       "exercises": [
         {
-          "question_de": "Was nennt Marcus Ebeling als wohl wichtigsten Faktor?",
+          "question_de": "Ab wann kann man Termine ein Jahr im Voraus reservieren?",
           "options": [
-            "Das Rauchen",
-            "Mehr Schlaf",
-            "Teurere Medikamente",
-            "Weniger Arbeit"
+            "ab Mai 2025",
+            "ab dem 11. Januar 2027",
+            "ab sofort"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bleibt trotz der neuen Regel bestehen?",
+          "options": [
+            "Die Anmeldung ist frühestens sechs Monate vorher möglich.",
+            "Man darf nur online heiraten.",
+            "Die Reservierung ersetzt die Prüfung.",
+            "Termine gibt es nur am Wochenende."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-atlantik-neue-arten",
+      "category": "de",
+      "title_de": "31 neue Arten in zwei Wochen im Atlantik",
+      "summary_de": "Ein internationales Forschungsteam hat vor der Küste Brasiliens innerhalb von nur zwei Wochen mindestens 31 bislang unbekannte Arten dokumentiert. Rund 24 Wissenschaftler aus den USA, Australien, Brasilien und Japan arbeiteten dafür an Bord des Forschungsschiffs Falkor. Sie untersuchten die Mittelwasserzone, also den Bereich zwischen der sonnendurchfluteten Oberfläche und dem Meeresboden, der zu den am wenigsten erforschten Lebensräumen der Erde zählt. Ein selbst entwickeltes System, das die Forscher „Squid“ nennen, zeigte lebende Mikroorganismen direkt auf dem Schiff in 3D. Solche Analysen dauern normalerweise Wochen im Labor. Zu den Funden gehören mehrere Quallenarten, Rippenquallen und winzige wurmartige Lebewesen. Die Leiterin Karen Osborn hält es für möglich, dass dies ein Rekord für so schnelle Entdeckungen ist. Auffällig fand sie außerdem, dass in ähnlichen Tiefen weit entfernter Meere oft dieselben Organismen vorkommen.",
+      "source_name": "watson.de",
+      "source_url": "https://www.watson.de/nachhaltigkeit/good-news/216310462-mitten-im-atlantik-neue-technologie-ermoeglicht-forschern-besondere-entdeckung",
+      "glossary": [
+        {
+          "form": "Forschungsteam",
+          "lemma": "Forschungsteam",
+          "article": "das",
+          "tr": "araştırma ekibi"
+        },
+        {
+          "form": "bislang",
+          "lemma": "bislang",
+          "article": null,
+          "tr": "şimdiye kadar"
+        },
+        {
+          "form": "dokumentiert",
+          "lemma": "dokumentieren",
+          "article": null,
+          "tr": "belgelemek, kayda geçirmek"
+        },
+        {
+          "form": "Wissenschaftler",
+          "lemma": "Wissenschaftler",
+          "article": "der",
+          "tr": "bilim insanı"
+        },
+        {
+          "form": "Forschungsschiffs",
+          "lemma": "Forschungsschiff",
+          "article": "das",
+          "tr": "araştırma gemisi"
+        },
+        {
+          "form": "Mittelwasserzone",
+          "lemma": "Mittelwasserzone",
+          "article": "die",
+          "tr": "orta su bölgesi"
+        },
+        {
+          "form": "sonnendurchfluteten",
+          "lemma": "sonnendurchflutet",
+          "article": null,
+          "tr": "güneş ışığıyla dolu"
+        },
+        {
+          "form": "Lebensräumen",
+          "lemma": "Lebensraum",
+          "article": "der",
+          "tr": "yaşam alanı"
+        },
+        {
+          "form": "Mikroorganismen",
+          "lemma": "Mikroorganismus",
+          "article": "der",
+          "tr": "mikroorganizma"
+        },
+        {
+          "form": "Analysen",
+          "lemma": "Analyse",
+          "article": "die",
+          "tr": "analizler"
+        },
+        {
+          "form": "Quallenarten",
+          "lemma": "Quallenart",
+          "article": "die",
+          "tr": "denizanası türleri"
+        },
+        {
+          "form": "wurmartige",
+          "lemma": "wurmartig",
+          "article": null,
+          "tr": "solucansı"
+        },
+        {
+          "form": "Lebewesen",
+          "lemma": "Lebewesen",
+          "article": "das",
+          "tr": "canlı"
+        },
+        {
+          "form": "Rekord",
+          "lemma": "Rekord",
+          "article": "der",
+          "tr": "rekor"
+        },
+        {
+          "form": "Auffällig",
+          "lemma": "auffällig",
+          "article": null,
+          "tr": "dikkat çekici"
+        },
+        {
+          "form": "Organismen",
+          "lemma": "Organismus",
+          "article": "der",
+          "tr": "organizma"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Art",
+          "article": "die",
+          "tr": "tür",
+          "example_de": "In dem Wald leben viele seltene Arten."
+        },
+        {
+          "de": "etwas entdecken",
+          "article": null,
+          "tr": "bir şeyi keşfetmek",
+          "example_de": "Forscher entdecken fast jedes Jahr neue Tierarten."
+        },
+        {
+          "de": "Lebensraum",
+          "article": "der",
+          "tr": "yaşam alanı",
+          "example_de": "Das Meer ist der größte Lebensraum der Erde."
+        },
+        {
+          "de": "an Bord",
+          "article": null,
+          "tr": "gemide",
+          "example_de": "Wir waren drei Tage an Bord des Schiffs."
+        },
+        {
+          "de": "einen Rekord aufstellen",
+          "article": null,
+          "tr": "rekor kırmak",
+          "example_de": "Sie hat beim Marathon einen Rekord aufgestellt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wo fand die Expedition statt?",
+          "options": [
+            "vor der Küste Brasiliens",
+            "in der Nordsee",
+            "vor Japan"
           ],
           "answer_index": 0
         },
         {
-          "question_de": "Was nimmt laut Text zu?",
+          "question_de": "Was ist die „Mittelwasserzone“?",
           "options": [
-            "Rauchen",
-            "Übergewicht und Bewegungsmangel",
-            "Säuglingssterblichkeit"
+            "der Meeresboden",
+            "die Wasseroberfläche",
+            "der Bereich zwischen Oberfläche und Meeresboden",
+            "ein Küstenstreifen"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-dackel-frischlinge",
+      "category": "de",
+      "title_de": "Dackel Nala und die verwaisten Frischlinge",
+      "summary_de": "In Wanfried in Hessen zieht ein Tierarzt derzeit sechs Wildschwein-Frischlinge groß. Ein Jäger hatte sieben Tiere ungeschützt im Wald gefunden, ihre Mutter war offenbar nicht mehr da. Weil die Frischlinge in der Nähe eines Fuchsbaus lagen, hätten sie die Nacht vermutlich nicht überlebt, sagt der Tierarzt Ernst-Wilhelm Kalden. Er und seine Frau päppeln seit Jahren verwaiste Wildtiere auf, und die Kleinen werden häufig gefüttert. Ihre Dackelhündin Nala kann zwar nicht säugen, bleibt aber ständig in der Nähe und putzt die Frischlinge. Videos davon haben auf Instagram viele Menschen begeistert. Ein Tier hat es leider nicht geschafft, die übrigen sechs sind wohlauf. Auswildern darf man sie rechtlich nicht, da zahme Wildschweine eine Gefahr für sich selbst, für Menschen und für den Verkehr sein können.",
+      "source_name": "watson.de",
+      "source_url": "https://www.watson.de/panorama/good-news/399664530-ungewoehnliche-patchwork-familie-dackel-adoptierte-wildschwein-babys",
+      "glossary": [
+        {
+          "form": "Frischlinge",
+          "lemma": "Frischling",
+          "article": "der",
+          "tr": "yabandomuzu yavrusu"
+        },
+        {
+          "form": "ungeschützt",
+          "lemma": "ungeschützt",
+          "article": null,
+          "tr": "korumasız"
+        },
+        {
+          "form": "offenbar",
+          "lemma": "offenbar",
+          "article": null,
+          "tr": "görünüşe göre"
+        },
+        {
+          "form": "Fuchsbaus",
+          "lemma": "Fuchsbau",
+          "article": "der",
+          "tr": "tilki yuvası"
+        },
+        {
+          "form": "vermutlich",
+          "lemma": "vermutlich",
+          "article": null,
+          "tr": "muhtemelen"
+        },
+        {
+          "form": "päppeln",
+          "lemma": "aufpäppeln",
+          "article": null,
+          "tr": "(yavruyu) besleyip büyütmek"
+        },
+        {
+          "form": "verwaiste",
+          "lemma": "verwaist",
+          "article": null,
+          "tr": "yetim"
+        },
+        {
+          "form": "Wildtiere",
+          "lemma": "Wildtier",
+          "article": "das",
+          "tr": "yabani hayvan"
+        },
+        {
+          "form": "säugen",
+          "lemma": "säugen",
+          "article": null,
+          "tr": "emzirmek"
+        },
+        {
+          "form": "putzt",
+          "lemma": "putzen",
+          "article": null,
+          "tr": "temizlemek (yalayarak)"
+        },
+        {
+          "form": "begeistert",
+          "lemma": "begeistern",
+          "article": null,
+          "tr": "heyecanlandırmak"
+        },
+        {
+          "form": "wohlauf",
+          "lemma": "wohlauf",
+          "article": null,
+          "tr": "sağlıklı, iyi"
+        },
+        {
+          "form": "Auswildern",
+          "lemma": "auswildern",
+          "article": null,
+          "tr": "doğaya salmak"
+        },
+        {
+          "form": "zahme",
+          "lemma": "zahm",
+          "article": null,
+          "tr": "evcilleşmiş"
+        },
+        {
+          "form": "Gefahr",
+          "lemma": "Gefahr",
+          "article": "die",
+          "tr": "tehlike"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "aufziehen",
+          "article": null,
+          "tr": "büyütmek, yetiştirmek",
+          "example_de": "Sie hat die Katze von klein auf aufgezogen."
+        },
+        {
+          "de": "es nicht schaffen",
+          "article": null,
+          "tr": "başaramamak, hayatta kalamamak",
+          "example_de": "Leider hat es der Bus nicht rechtzeitig geschafft."
+        },
+        {
+          "de": "in der Nähe",
+          "article": null,
+          "tr": "yakınında",
+          "example_de": "Wir wohnen in der Nähe vom Rhein."
+        },
+        {
+          "de": "Gefahr",
+          "article": "die",
+          "tr": "tehlike",
+          "example_de": "Bei Glatteis besteht Gefahr."
+        },
+        {
+          "de": "wohlauf sein",
+          "article": null,
+          "tr": "iyi durumda olmak",
+          "example_de": "Nach der Reise sind alle wohlauf."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist mit den Frischlingen passiert?",
+          "options": [
+            "Sie wurden im Wald ausgewildert.",
+            "Ein Tierarzt zieht sie auf.",
+            "Sie leben im Zoo."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Warum darf man die Tiere nicht auswildern?",
+          "options": [
+            "Weil sie krank sind",
+            "Weil sie zu klein sind",
+            "Weil zahme Tiere gefährlich werden können",
+            "Weil sie dem Jäger gehören"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-utrecht-fahrrad",
+      "category": "de",
+      "title_de": "Utrecht: die fahrradfreundlichste Stadt der Welt",
+      "summary_de": "Der Copenhagenize Index führt Utrecht in den Niederlanden als fahrradfreundlichste Stadt der Welt, vor Kopenhagen und Amsterdam. In der Stadt mit weniger als 400.000 Einwohnern steigen täglich rund 150.000 Menschen aufs Rad. Landesweit gibt es nach Schätzungen der niederländischen Regierung mehr Fahrräder als Einwohner, nämlich etwa 22 Millionen bei 17 Millionen Menschen. Die Stadt hat in sichere Routen, zusätzliche Abstellplätze und bessere Verbindungen zwischen Wohnvierteln und Zentrum investiert. Frühere Autospuren wurden zu breiten Radwegen umgebaut, und Utrecht soll das größte Fahrradparkhaus der Welt besitzen. Das Ziel ist, Rad- und Autoverkehr zu trennen, statt Autos komplett zu verdrängen. Ein Vertreter des Radfahrerverbands Fietsersbond betont, dass dabei Details wie die Höhe der Bordsteine entscheiden, an denen Pedale hängen bleiben können. Unter den zehn besten Städten ist Münster die einzige deutsche, sie liegt auf Platz sieben.",
+      "source_name": "watson.de",
+      "source_url": "https://www.watson.de/nachhaltigkeit/good-news/304180266-nur-wenige-stunden-entfernt-diese-stadt-gilt-als-fahrradfreundlichste-der-welt",
+      "glossary": [
+        {
+          "form": "fahrradfreundlichste",
+          "lemma": "fahrradfreundlich",
+          "article": null,
+          "tr": "bisiklet dostu"
+        },
+        {
+          "form": "Einwohnern",
+          "lemma": "Einwohner",
+          "article": "der",
+          "tr": "sakin, nüfus"
+        },
+        {
+          "form": "Schätzungen",
+          "lemma": "Schätzung",
+          "article": "die",
+          "tr": "tahminler"
+        },
+        {
+          "form": "Landesweit",
+          "lemma": "landesweit",
+          "article": null,
+          "tr": "ülke genelinde"
+        },
+        {
+          "form": "Abstellplätze",
+          "lemma": "Abstellplatz",
+          "article": "der",
+          "tr": "park yerleri"
+        },
+        {
+          "form": "Verbindungen",
+          "lemma": "Verbindung",
+          "article": "die",
+          "tr": "bağlantılar"
+        },
+        {
+          "form": "Wohnvierteln",
+          "lemma": "Wohnviertel",
+          "article": "das",
+          "tr": "yerleşim mahalleri"
+        },
+        {
+          "form": "investiert",
+          "lemma": "investieren",
+          "article": null,
+          "tr": "yatırım yapmak"
+        },
+        {
+          "form": "Autospuren",
+          "lemma": "Autospur",
+          "article": "die",
+          "tr": "araç şeritleri"
+        },
+        {
+          "form": "umgebaut",
+          "lemma": "umbauen",
+          "article": null,
+          "tr": "yeniden düzenlemek"
+        },
+        {
+          "form": "Fahrradparkhaus",
+          "lemma": "Fahrradparkhaus",
+          "article": "das",
+          "tr": "bisiklet otoparkı"
+        },
+        {
+          "form": "trennen",
+          "lemma": "trennen",
+          "article": null,
+          "tr": "ayırmak"
+        },
+        {
+          "form": "verdrängen",
+          "lemma": "verdrängen",
+          "article": null,
+          "tr": "dışarı itmek, kovmak"
+        },
+        {
+          "form": "Radfahrerverbands",
+          "lemma": "Radfahrerverband",
+          "article": "der",
+          "tr": "bisikletliler derneği"
+        },
+        {
+          "form": "Bordsteine",
+          "lemma": "Bordstein",
+          "article": "der",
+          "tr": "kaldırım kenarı"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "in etwas investieren",
+          "article": null,
+          "tr": "bir şeye yatırım yapmak",
+          "example_de": "Die Stadt investiert viel Geld in neue Radwege."
+        },
+        {
+          "de": "Schätzung",
+          "article": "die",
+          "tr": "tahmin",
+          "example_de": "Nach einer Schätzung kommen 5.000 Besucher."
+        },
+        {
+          "de": "aufs Rad steigen",
+          "article": null,
+          "tr": "bisiklete binmek",
+          "example_de": "Bei gutem Wetter steige ich gern aufs Rad."
+        },
+        {
+          "de": "Platz belegen",
+          "article": null,
+          "tr": "(sıralamada) yer almak",
+          "example_de": "Unser Team belegt den dritten Platz."
+        },
+        {
+          "de": "Verbindung",
+          "article": "die",
+          "tr": "bağlantı",
+          "example_de": "Es gibt eine gute Verbindung zum Flughafen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Welche deutsche Stadt ist unter den Top 10?",
+          "options": [
+            "Berlin",
+            "Hamburg",
+            "Münster",
+            "Düsseldorf"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was will Utrecht erreichen?",
+          "options": [
+            "Autos komplett verbieten",
+            "Rad- und Autoverkehr trennen",
+            "Fahrräder abschaffen"
           ],
           "answer_index": 1
         }
       ]
     },
     {
-      "id": "2026-11-29-subnautica-2-tar-trek",
-      "category": "gaming",
-      "title_de": "Subnautica 2: Großes Update „Tar Trek“ kommt am 1. Dezember",
-      "summary_de": "Für das Survival-Spiel Subnautica 2 erscheint am 1. Dezember das große Update „Tar Trek“. Der Start ist laut Entwicklerstudio Unknown Worlds für 17 Uhr mitteleuropäischer Zeit angekündigt. Zuvor hatten die Entwickler das Update als „EA 2.0“ bezeichnet. Spielerinnen und Spieler erwartet eine Reihe neuer Gebiete, in denen Hinweise zu besonderen Orten führen. Zudem geht die Geschichte um die Kolonisten und den geheimnisvollen Axum weiter. Das Fahrzeug Tadpole bekommt ein neues FROG-Chassis mit Gliedmaßen und zusätzlichen Aktionen. Außerdem gibt es neue Biomods, Rohstoffe und gefährliche Tiefseewesen. In einem neuen Video verstärkt die Musik von Komponist Ben Prunty vor allem die bedrückende Stimmung der dunkleren Bereiche. Das Spiel erscheint für PC, Switch 2, Xbox Series X|S und PS5.",
-      "source_name": "PC Games",
-      "source_url": "https://www.pcgames.de/Subnautica-2-Spiel-75276/News/Tar-Trek-Update-Release-Video-1561254/",
+      "id": "2026-11-30-vw-v2g-elli",
+      "category": "tech",
+      "title_de": "VW-Tochter Elli: E-Auto als Stromspeicher für zu Hause",
+      "summary_de": "Die VW-Tochter Elli startet im Dezember ihr erstes Angebot für Privatkunden in Deutschland, bei dem E-Autos Strom ins Netz zurückspeisen können. Besitzer eines VW, Cupra oder Škoda können dann gespeicherte Energie aus dem Akku am Strommarkt verkaufen. Dafür gibt es die kompakte Wallbox „Elli BiDi Charger“ mit bis zu elf Kilowatt, die für 1.995 Euro angeboten wird. Dazu kommen zwei Stromtarife von Volkswagen Naturstrom mit zwölf Monaten Laufzeit. Im ersten Vertragsjahr zahlt Elli einen Bonus von 24 Cent für jede Stunde, in der das Auto angeschlossen ist, im besten Fall bis zu 720 Euro. Später soll es außerdem eine direkte Vergütung für eingespeisten Strom geben. Voraussetzung sind ein Smart Meter und ein geeignetes Modell, denn nicht jedes Auto beherrscht das bidirektionale Laden. Laut Volkswagen sind über eine Million Fahrzeuge der MEB-Plattform technisch vorbereitet, rund 360.000 davon in Deutschland.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/E-Auto-als-Stromspeicher-VW-Tochter-startet-V2G-Angebot-11541776.html",
       "glossary": [
         {
-          "form": "Survival-Spiel",
-          "lemma": "Survival-Spiel",
-          "article": "das",
-          "tr": "hayatta kalma oyunu"
+          "form": "Privatkunden",
+          "lemma": "Privatkunde",
+          "article": "der",
+          "tr": "bireysel müşteri"
         },
         {
-          "form": "Entwicklerstudio",
-          "lemma": "Entwicklerstudio",
+          "form": "zurückspeisen",
+          "lemma": "zurückspeisen",
+          "article": null,
+          "tr": "şebekeye geri vermek"
+        },
+        {
+          "form": "Besitzer",
+          "lemma": "Besitzer",
+          "article": "der",
+          "tr": "sahibi"
+        },
+        {
+          "form": "gespeicherte",
+          "lemma": "speichern",
+          "article": null,
+          "tr": "depolanmış"
+        },
+        {
+          "form": "Akku",
+          "lemma": "Akku",
+          "article": "der",
+          "tr": "batarya"
+        },
+        {
+          "form": "Strommarkt",
+          "lemma": "Strommarkt",
+          "article": "der",
+          "tr": "elektrik piyasası"
+        },
+        {
+          "form": "kompakte",
+          "lemma": "kompakt",
+          "article": null,
+          "tr": "kompakt"
+        },
+        {
+          "form": "Stromtarife",
+          "lemma": "Stromtarif",
+          "article": "der",
+          "tr": "elektrik tarifesi"
+        },
+        {
+          "form": "Laufzeit",
+          "lemma": "Laufzeit",
+          "article": "die",
+          "tr": "sözleşme süresi"
+        },
+        {
+          "form": "Vertragsjahr",
+          "lemma": "Vertragsjahr",
           "article": "das",
-          "tr": "geliştirme stüdyosu"
+          "tr": "sözleşme yılı"
+        },
+        {
+          "form": "angeschlossen",
+          "lemma": "anschließen",
+          "article": null,
+          "tr": "bağlı"
+        },
+        {
+          "form": "Vergütung",
+          "lemma": "Vergütung",
+          "article": "die",
+          "tr": "ücret, ödeme"
+        },
+        {
+          "form": "eingespeisten",
+          "lemma": "einspeisen",
+          "article": null,
+          "tr": "şebekeye verilmiş"
+        },
+        {
+          "form": "Voraussetzung",
+          "lemma": "Voraussetzung",
+          "article": "die",
+          "tr": "ön koşul"
+        },
+        {
+          "form": "geeignetes",
+          "lemma": "geeignet",
+          "article": null,
+          "tr": "uygun"
+        },
+        {
+          "form": "beherrscht",
+          "lemma": "beherrschen",
+          "article": null,
+          "tr": "becerebilmek, hâkim olmak"
+        },
+        {
+          "form": "bidirektionale",
+          "lemma": "bidirektional",
+          "article": null,
+          "tr": "çift yönlü"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Strom einspeisen",
+          "article": null,
+          "tr": "şebekeye elektrik vermek",
+          "example_de": "Unsere Solaranlage speist tagsüber Strom ein."
+        },
+        {
+          "de": "Akku",
+          "article": "der",
+          "tr": "batarya",
+          "example_de": "Mein Akku ist fast leer."
+        },
+        {
+          "de": "Laufzeit",
+          "article": "die",
+          "tr": "süre (sözleşme)",
+          "example_de": "Der Vertrag hat eine Laufzeit von zwölf Monaten."
+        },
+        {
+          "de": "zur Verfügung stehen",
+          "article": null,
+          "tr": "mevcut olmak",
+          "example_de": "Der Dienst steht ab Dezember zur Verfügung."
+        },
+        {
+          "de": "technisch vorbereitet sein",
+          "article": null,
+          "tr": "teknik olarak hazır olmak",
+          "example_de": "Viele neue Autos sind schon technisch vorbereitet."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist das Besondere an der Wallbox?",
+          "options": [
+            "Sie lädt nur Handys.",
+            "Sie kann laden und Strom zurückgeben.",
+            "Sie funktioniert nur mit Solarstrom."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was braucht man laut Text unbedingt?",
+          "options": [
+            "einen Smart Meter",
+            "ein Elektrofahrrad",
+            "eine Solaranlage",
+            "einen Führerschein"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-samsung-humanoider-roboter",
+      "category": "tech",
+      "title_de": "Samsung zeigt offenbar ersten humanoiden Roboter",
+      "summary_de": "Samsung will Anfang Januar auf der Technikmesse CES in Las Vegas offenbar seinen ersten humanoiden Roboter zeigen. Das berichtet die Nachrichtenagentur Reuters unter Berufung auf eine anonyme Quelle, und heise online gibt den Bericht wieder. Dem Vorstand sei der Prototyp in derselben Woche vorgeführt worden. Besonders beeindruckt habe die Manager die Geschicklichkeit der Hände, denn der Umgang mit vielen verschiedenen Gegenständen gilt als eine der schwierigsten Aufgaben für solche Maschinen. Der Roboter soll später im Haushalt helfen und Menschen mit Behinderungen unterstützen, wie der Leiter des Robotiklabors im September sagte. Im Juli gründete der Konzern dafür eine eigene Abteilung, die direkt dem Vorstand unterstellt ist. Außerdem hat Samsung stark in das koreanische Unternehmen Rainbow Robotics investiert und hält dort inzwischen den größten Anteil. Die Angaben stammen allerdings von nur einer anonymen Quelle.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Bericht-Samsung-will-humanoiden-Roboter-auf-der-CES-zeigen-11541880.html",
+      "glossary": [
+        {
+          "form": "humanoiden",
+          "lemma": "humanoid",
+          "article": null,
+          "tr": "insansı"
+        },
+        {
+          "form": "offenbar",
+          "lemma": "offenbar",
+          "article": null,
+          "tr": "görünüşe göre"
+        },
+        {
+          "form": "Technikmesse",
+          "lemma": "Technikmesse",
+          "article": "die",
+          "tr": "teknoloji fuarı"
+        },
+        {
+          "form": "Berufung",
+          "lemma": "Berufung",
+          "article": "die",
+          "tr": "atıf, dayanma"
+        },
+        {
+          "form": "anonyme",
+          "lemma": "anonym",
+          "article": null,
+          "tr": "isimsiz"
+        },
+        {
+          "form": "Vorstand",
+          "lemma": "Vorstand",
+          "article": "der",
+          "tr": "yönetim kurulu"
+        },
+        {
+          "form": "Prototyp",
+          "lemma": "Prototyp",
+          "article": "der",
+          "tr": "prototip"
+        },
+        {
+          "form": "vorgeführt",
+          "lemma": "vorführen",
+          "article": null,
+          "tr": "sergilemek, göstermek"
+        },
+        {
+          "form": "beeindruckt",
+          "lemma": "beeindrucken",
+          "article": null,
+          "tr": "etkilemek"
+        },
+        {
+          "form": "Geschicklichkeit",
+          "lemma": "Geschicklichkeit",
+          "article": "die",
+          "tr": "el becerisi"
+        },
+        {
+          "form": "Gegenständen",
+          "lemma": "Gegenstand",
+          "article": "der",
+          "tr": "nesne"
+        },
+        {
+          "form": "Behinderungen",
+          "lemma": "Behinderung",
+          "article": "die",
+          "tr": "engellilik"
+        },
+        {
+          "form": "Konzern",
+          "lemma": "Konzern",
+          "article": "der",
+          "tr": "holding, şirket grubu"
+        },
+        {
+          "form": "Abteilung",
+          "lemma": "Abteilung",
+          "article": "die",
+          "tr": "bölüm"
+        },
+        {
+          "form": "unterstellt",
+          "lemma": "unterstellen",
+          "article": null,
+          "tr": "bağlı olmak"
+        },
+        {
+          "form": "investiert",
+          "lemma": "investieren",
+          "article": null,
+          "tr": "yatırım yapmak"
+        },
+        {
+          "form": "Anteil",
+          "lemma": "Anteil",
+          "article": "der",
+          "tr": "hisse, pay"
+        },
+        {
+          "form": "Angaben",
+          "lemma": "Angabe",
+          "article": "die",
+          "tr": "bilgiler"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "unter Berufung auf",
+          "article": null,
+          "tr": "…e dayanarak / …in verdiği bilgiye göre",
+          "example_de": "Die Zeitung schreibt unter Berufung auf Insider über den Plan."
+        },
+        {
+          "de": "jemanden unterstützen",
+          "article": null,
+          "tr": "birini desteklemek",
+          "example_de": "Der Roboter soll ältere Menschen unterstützen."
+        },
+        {
+          "de": "Prototyp",
+          "article": "der",
+          "tr": "prototip",
+          "example_de": "Der Prototyp läuft schon ziemlich stabil."
+        },
+        {
+          "de": "Anteil halten",
+          "article": null,
+          "tr": "hisse sahibi olmak",
+          "example_de": "Er hält einen großen Anteil an der Firma."
+        },
+        {
+          "de": "eine Abteilung gründen",
+          "article": null,
+          "tr": "bölüm kurmak",
+          "example_de": "Die Firma gründet eine neue Abteilung für KI."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wo soll der Roboter gezeigt werden?",
+          "options": [
+            "auf der CES in Las Vegas",
+            "in Seoul",
+            "auf der IFA in Berlin"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was beeindruckte den Vorstand besonders?",
+          "options": [
+            "die Geschwindigkeit",
+            "die Sprache",
+            "die Hände des Roboters",
+            "der Preis"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-smartbrillen-verbot-oesterreich",
+      "category": "tech",
+      "title_de": "Österreich will Smartbrillen aus Schulen verbannen",
+      "summary_de": "Österreich will Smartbrillen aus den Schulen verbannen. Bildungsminister Christoph Wiederkehr kündigte das in einem Interview mit der „Kronen Zeitung“ an. Das Verbot soll mit dem kommenden Sommersemester beginnen und betrifft auch Lehrkräfte sowie vergleichbare, am Körper getragene Aufnahmegeräte. Als Grund nennt er die Angst vor heimlichen Aufnahmen: Manche Schüler scheuen Referate, und auf Toiletten fürchten sich Jugendliche vor Mitschnitten. Ein Fall aus Wien zeigt, wie schwierig die Lage ist, denn ein Schüler wurde trotz Verbots mit Brille im Unterricht mehrfach suspendiert, doch das Bundesverwaltungsgericht hob die Entscheidung auf. Es gab nämlich keinen Beweis, dass er jemanden heimlich gefilmt hatte. Ausgenommen vom Verbot sind medizinische Sehhilfen und Hilfsmittel wegen einer Behinderung. Eine Beraterin, die selbst Smartbrillen nutzt, betont, dass sie ihren Alltag stark erleichtern.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html",
+      "glossary": [
+        {
+          "form": "verbannen",
+          "lemma": "verbannen",
+          "article": null,
+          "tr": "yasaklamak, dışarı atmak"
+        },
+        {
+          "form": "Bildungsminister",
+          "lemma": "Bildungsminister",
+          "article": "der",
+          "tr": "eğitim bakanı"
+        },
+        {
+          "form": "kündigte",
+          "lemma": "ankündigen",
+          "article": null,
+          "tr": "duyurmak"
+        },
+        {
+          "form": "Verbot",
+          "lemma": "Verbot",
+          "article": "das",
+          "tr": "yasak"
+        },
+        {
+          "form": "Lehrkräfte",
+          "lemma": "Lehrkraft",
+          "article": "die",
+          "tr": "öğretmenler"
+        },
+        {
+          "form": "vergleichbare",
+          "lemma": "vergleichbar",
+          "article": null,
+          "tr": "benzer"
+        },
+        {
+          "form": "Aufnahmegeräte",
+          "lemma": "Aufnahmegerät",
+          "article": "das",
+          "tr": "kayıt cihazı"
+        },
+        {
+          "form": "heimlichen",
+          "lemma": "heimlich",
+          "article": null,
+          "tr": "gizli"
+        },
+        {
+          "form": "scheuen",
+          "lemma": "scheuen",
+          "article": null,
+          "tr": "çekinmek"
+        },
+        {
+          "form": "Referate",
+          "lemma": "Referat",
+          "article": "das",
+          "tr": "sunum"
+        },
+        {
+          "form": "fürchten",
+          "lemma": "fürchten",
+          "article": null,
+          "tr": "korkmak"
+        },
+        {
+          "form": "Mitschnitten",
+          "lemma": "Mitschnitt",
+          "article": "der",
+          "tr": "kayıt"
+        },
+        {
+          "form": "suspendiert",
+          "lemma": "suspendieren",
+          "article": null,
+          "tr": "uzaklaştırmak"
+        },
+        {
+          "form": "Bundesverwaltungsgericht",
+          "lemma": "Bundesverwaltungsgericht",
+          "article": "das",
+          "tr": "federal idare mahkemesi"
+        },
+        {
+          "form": "hob",
+          "lemma": "aufheben",
+          "article": null,
+          "tr": "iptal etmek"
+        },
+        {
+          "form": "Beweis",
+          "lemma": "Beweis",
+          "article": "der",
+          "tr": "kanıt"
+        },
+        {
+          "form": "Ausgenommen",
+          "lemma": "ausnehmen",
+          "article": null,
+          "tr": "istisna tutmak"
+        },
+        {
+          "form": "Sehhilfen",
+          "lemma": "Sehhilfe",
+          "article": "die",
+          "tr": "görme yardımcıları"
+        },
+        {
+          "form": "erleichtern",
+          "lemma": "erleichtern",
+          "article": null,
+          "tr": "kolaylaştırmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "ein Verbot verhängen",
+          "article": null,
+          "tr": "yasak koymak",
+          "example_de": "Die Schule hat ein Handyverbot verhängt."
+        },
+        {
+          "de": "heimlich filmen",
+          "article": null,
+          "tr": "gizlice kayda almak",
+          "example_de": "Heimlich zu filmen ist in vielen Fällen verboten."
+        },
+        {
+          "de": "Beweis",
+          "article": "der",
+          "tr": "kanıt",
+          "example_de": "Dafür gibt es keinen Beweis."
+        },
+        {
+          "de": "eine Entscheidung aufheben",
+          "article": null,
+          "tr": "bir kararı iptal etmek",
+          "example_de": "Das Gericht hob die Entscheidung auf."
+        },
+        {
+          "de": "Referat halten",
+          "article": null,
+          "tr": "sunum yapmak",
+          "example_de": "Morgen muss ich ein Referat halten."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wann soll das Verbot beginnen?",
+          "options": [
+            "sofort",
+            "im Sommersemester",
+            "erst in drei Jahren"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was gilt als Ausnahme?",
+          "options": [
+            "Hilfsmittel wegen einer Behinderung",
+            "Brillen für Lehrer",
+            "Brillen im Sportunterricht",
+            "Brillen in den Pausen"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-vitamin-c-erkaeltung",
+      "category": "health",
+      "title_de": "Vitamin C gegen Erkältung: Was bringt es wirklich?",
+      "summary_de": "Quarks hat zusammengetragen, was die Forschung tatsächlich über Vitamin C und Erkältungen weiß. Der Glaube an die Wirkung geht auf den Chemiker Linus Pauling zurück, der 1970 hohe Mengen empfahl. Eine Auswertung von rund 30 Studien mit mehr als 11.000 Teilnehmern ergab, dass Vitamin C Erkältungen nicht verhindert. Wer es schon vor der Krankheit täglich nahm, hatte allerdings etwas kürzere Beschwerden, bei Erwachsenen im Schnitt etwa acht Prozent. Nach Beginn der Symptome zeigte sich kein klarer Nutzen. Die meisten Studien nutzten ein Gramm oder mehr pro Tag, das ist ein Vielfaches der Menge, die das Bundesinstitut für Risikobewertung für Präparate empfiehlt. Hohe Dosen können außerdem Durchfall verursachen, und der Körper nimmt aus Tabletten weniger auf als aus Obst und Gemüse. Wer sich ausgewogen ernährt, braucht laut dem Artikel in der Regel kein zusätzliches Vitamin C. Zu beachten ist, dass einzelne Studien Grenzen haben und die Ergebnisse nur im Durchschnitt gelten.",
+      "source_name": "Quarks",
+      "source_url": "https://www.quarks.de/gesundheit/vitamin-c-erkaeltungen-evidenz/",
+      "glossary": [
+        {
+          "form": "zusammengetragen",
+          "lemma": "zusammentragen",
+          "article": null,
+          "tr": "derlemek, bir araya getirmek"
+        },
+        {
+          "form": "Forschung",
+          "lemma": "Forschung",
+          "article": "die",
+          "tr": "araştırma"
+        },
+        {
+          "form": "Erkältungen",
+          "lemma": "Erkältung",
+          "article": "die",
+          "tr": "soğuk algınlığı"
+        },
+        {
+          "form": "Wirkung",
+          "lemma": "Wirkung",
+          "article": "die",
+          "tr": "etki"
+        },
+        {
+          "form": "Chemiker",
+          "lemma": "Chemiker",
+          "article": "der",
+          "tr": "kimyager"
+        },
+        {
+          "form": "empfahl",
+          "lemma": "empfehlen",
+          "article": null,
+          "tr": "tavsiye etmek"
+        },
+        {
+          "form": "Auswertung",
+          "lemma": "Auswertung",
+          "article": "die",
+          "tr": "değerlendirme"
+        },
+        {
+          "form": "Teilnehmern",
+          "lemma": "Teilnehmer",
+          "article": "der",
+          "tr": "katılımcı"
+        },
+        {
+          "form": "verhindert",
+          "lemma": "verhindern",
+          "article": null,
+          "tr": "önlemek"
+        },
+        {
+          "form": "Beschwerden",
+          "lemma": "Beschwerde",
+          "article": "die",
+          "tr": "şikâyetler, rahatsızlık"
+        },
+        {
+          "form": "Symptome",
+          "lemma": "Symptom",
+          "article": "das",
+          "tr": "belirti"
+        },
+        {
+          "form": "Nutzen",
+          "lemma": "Nutzen",
+          "article": "der",
+          "tr": "fayda"
+        },
+        {
+          "form": "Vielfaches",
+          "lemma": "Vielfache",
+          "article": "das",
+          "tr": "kat, çok katı"
+        },
+        {
+          "form": "Präparate",
+          "lemma": "Präparat",
+          "article": "das",
+          "tr": "ilaç/takviye ürünü"
+        },
+        {
+          "form": "Dosen",
+          "lemma": "Dosis",
+          "article": "die",
+          "tr": "dozlar"
+        },
+        {
+          "form": "Durchfall",
+          "lemma": "Durchfall",
+          "article": "der",
+          "tr": "ishal"
+        },
+        {
+          "form": "ausgewogen",
+          "lemma": "ausgewogen",
+          "article": null,
+          "tr": "dengeli"
+        },
+        {
+          "form": "zusätzliches",
+          "lemma": "zusätzlich",
+          "article": null,
+          "tr": "ek"
+        },
+        {
+          "form": "Durchschnitt",
+          "lemma": "Durchschnitt",
+          "article": "der",
+          "tr": "ortalama"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "sich ausgewogen ernähren",
+          "article": null,
+          "tr": "dengeli beslenmek",
+          "example_de": "Ich versuche, mich ausgewogen zu ernähren."
+        },
+        {
+          "de": "Beschwerden haben",
+          "article": null,
+          "tr": "rahatsızlığı olmak",
+          "example_de": "Seit gestern habe ich Halsbeschwerden."
+        },
+        {
+          "de": "im Durchschnitt",
+          "article": null,
+          "tr": "ortalama olarak",
+          "example_de": "Im Durchschnitt schlafe ich sieben Stunden."
+        },
+        {
+          "de": "Nutzen",
+          "article": "der",
+          "tr": "fayda",
+          "example_de": "Der Nutzen dieser App ist gering."
+        },
+        {
+          "de": "eine Erkältung verhindern",
+          "article": null,
+          "tr": "soğuk algınlığını önlemek",
+          "example_de": "Warme Kleidung kann eine Erkältung verhindern, aber nicht garantiert."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was zeigt die Auswertung der Studien?",
+          "options": [
+            "Vitamin C verhindert Erkältungen zuverlässig.",
+            "Vitamin C verhindert Erkältungen nicht.",
+            "Vitamin C macht Erkältungen schlimmer."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was kann bei hohen Dosen passieren?",
+          "options": [
+            "Verstopfung",
+            "Schlafstörungen",
+            "Durchfall",
+            "Haarausfall"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-balik-ekmek-herkunftsangabe",
+      "category": "tr",
+      "title_de": "Istanbuls Fischbrötchen „Balık Ekmek“ bekommt Schutzstatus",
+      "summary_de": "Istanbuls berühmtes Fischbrötchen hat jetzt einen geschützten Status: Das türkische Patent- und Markenamt hat dem „Eminönü Balık Ekmek“ eine geografische Herkunftsangabe zuerkannt. Beantragt hatte sie die Istanbuler Handelsbörse, um die traditionelle Zubereitung und Präsentation zu bewahren. Bei einer Feier auf dem Eminönü-Platz überreichten der Gouverneur und weitere Gäste die Urkunden an drei Betriebe. Schauspieler stellten dabei Kontrollen von Fischständen aus dem 19. Jahrhundert nach, danach wurden Fischbrötchen an Einheimische und Touristen verteilt. Die Kriterien für Fischsorte, Zubereitung, Brot und Anrichten stützen sich auf historische Dokumente und Gespräche mit erfahrenen Zubereitern. Das Gericht soll im 19. Jahrhundert auf Fischerbooten im Goldenen Horn entstanden sein. Der Gouverneur betonte, dass die Einhaltung der Standards noch wichtiger sei als ihre Festlegung. Der Vorsitzende der Börse hofft, dass hochwertiges Streetfood auch die Einnahmen aus dem Tourismus steigert.",
+      "source_name": "Hürriyet Deutschland",
+      "source_url": "https://www.hurriyet.de/news/essen-trinken/istanbuls-kult-fischbroetchen-erhaelt-geschuetzte-herkunftsbezeichnung-133744352",
+      "glossary": [
+        {
+          "form": "Fischbrötchen",
+          "lemma": "Fischbrötchen",
+          "article": "das",
+          "tr": "balık ekmek"
+        },
+        {
+          "form": "geschützten",
+          "lemma": "schützen",
+          "article": null,
+          "tr": "korumalı"
+        },
+        {
+          "form": "Markenamt",
+          "lemma": "Markenamt",
+          "article": "das",
+          "tr": "marka dairesi"
+        },
+        {
+          "form": "Herkunftsangabe",
+          "lemma": "Herkunftsangabe",
+          "article": "die",
+          "tr": "menşe işareti"
+        },
+        {
+          "form": "zuerkannt",
+          "lemma": "zuerkennen",
+          "article": null,
+          "tr": "tanımak, vermek"
+        },
+        {
+          "form": "Beantragt",
+          "lemma": "beantragen",
+          "article": null,
+          "tr": "başvurmak"
+        },
+        {
+          "form": "Handelsbörse",
+          "lemma": "Handelsbörse",
+          "article": "die",
+          "tr": "ticaret borsası"
+        },
+        {
+          "form": "Zubereitung",
+          "lemma": "Zubereitung",
+          "article": "die",
+          "tr": "hazırlama"
+        },
+        {
+          "form": "bewahren",
+          "lemma": "bewahren",
+          "article": null,
+          "tr": "korumak"
+        },
+        {
+          "form": "Urkunden",
+          "lemma": "Urkunde",
+          "article": "die",
+          "tr": "belgeler, sertifikalar"
+        },
+        {
+          "form": "Betriebe",
+          "lemma": "Betrieb",
+          "article": "der",
+          "tr": "işletmeler"
+        },
+        {
+          "form": "Einheimische",
+          "lemma": "Einheimische",
+          "article": "der",
+          "tr": "yerel halk"
+        },
+        {
+          "form": "Kriterien",
+          "lemma": "Kriterium",
+          "article": "das",
+          "tr": "ölçütler"
+        },
+        {
+          "form": "Einhaltung",
+          "lemma": "Einhaltung",
+          "article": "die",
+          "tr": "uyulması"
+        },
+        {
+          "form": "Festlegung",
+          "lemma": "Festlegung",
+          "article": "die",
+          "tr": "belirleme"
+        },
+        {
+          "form": "Vorsitzende",
+          "lemma": "Vorsitzende",
+          "article": "der",
+          "tr": "başkan"
+        },
+        {
+          "form": "hochwertiges",
+          "lemma": "hochwertig",
+          "article": null,
+          "tr": "kaliteli"
+        },
+        {
+          "form": "Einnahmen",
+          "lemma": "Einnahme",
+          "article": "die",
+          "tr": "gelir"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Tradition bewahren",
+          "article": null,
+          "tr": "geleneği korumak",
+          "example_de": "Die Familie bewahrt alte Rezepte."
+        },
+        {
+          "de": "auf etwas stützen",
+          "article": null,
+          "tr": "bir şeye dayandırmak",
+          "example_de": "Die Studie stützt sich auf viele Daten."
+        },
+        {
+          "de": "Einnahmen",
+          "article": "die",
+          "tr": "gelirler",
+          "example_de": "Die Einnahmen aus dem Tourismus steigen."
+        },
+        {
+          "de": "etwas betonen",
+          "article": null,
+          "tr": "vurgulamak",
+          "example_de": "Er betonte, dass Qualität wichtig ist."
+        },
+        {
+          "de": "Zubereitung",
+          "article": "die",
+          "tr": "hazırlama",
+          "example_de": "Die Zubereitung dauert nur zehn Minuten."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wer hat den Schutzstatus beantragt?",
+          "options": [
+            "der Gouverneur",
+            "die Istanbuler Handelsbörse",
+            "ein Restaurant in Berlin"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „Herkunftsangabe“?",
+          "options": [
+            "Hinweis auf den Ort, aus dem ein Produkt stammt",
+            "ein Rezept",
+            "ein Preisschild",
+            "eine Reiseempfehlung"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fable-2-pc-fanprojekt",
+      "category": "gaming",
+      "title_de": "Fable 2 kommt per Fan-Projekt auf den PC",
+      "summary_de": "Fans haben mit „Fable: Return to Albion“ ein Open-Source-Projekt veröffentlicht, das Fable 2 auf den PC bringt. Das Rollenspiel erschien 2008 für die Xbox 360 und war am PC bisher nur über Cloud-Gaming spielbar. Technisch wird der Xbox-Code neu kompiliert, während die Godot-Engine große Teile der Darstellung übernimmt. Zu den Verbesserungen zählen bessere Beleuchtung, Ultrawide-Unterstützung, höhere Bildraten sowie Steuerung per Maus und Tastatur. Außerdem gibt es einen Fotomodus, einen überarbeiteten Koop-Modus und Mod-Unterstützung, mit der Spieler bereits eine Minimap oder sogar eine Portal Gun ergänzt haben. Das Projekt ist noch eine Betaversion, daher sind Fehler wahrscheinlich. Man braucht zudem die eigenen, legal gekauften Originaldateien des Spiels, denn mitgeliefert wird davon nichts. Ob Microsoft das inoffizielle Projekt dulden wird, ist offen.",
+      "source_name": "PC Games",
+      "source_url": "https://www.pcgames.de/Fable-2-Spiel-182/News/PC-Remaster-Fan-Projekt-1561051/",
+      "glossary": [
+        {
+          "form": "Rollenspiel",
+          "lemma": "Rollenspiel",
+          "article": "das",
+          "tr": "rol yapma oyunu"
+        },
+        {
+          "form": "erschien",
+          "lemma": "erscheinen",
+          "article": null,
+          "tr": "çıkmak (yayınlanmak)"
+        },
+        {
+          "form": "kompiliert",
+          "lemma": "kompilieren",
+          "article": null,
+          "tr": "derlemek"
+        },
+        {
+          "form": "Darstellung",
+          "lemma": "Darstellung",
+          "article": "die",
+          "tr": "görüntüleme"
+        },
+        {
+          "form": "übernimmt",
+          "lemma": "übernehmen",
+          "article": null,
+          "tr": "üstlenmek"
+        },
+        {
+          "form": "Verbesserungen",
+          "lemma": "Verbesserung",
+          "article": "die",
+          "tr": "iyileştirmeler"
+        },
+        {
+          "form": "Beleuchtung",
+          "lemma": "Beleuchtung",
+          "article": "die",
+          "tr": "aydınlatma"
+        },
+        {
+          "form": "Bildraten",
+          "lemma": "Bildrate",
+          "article": "die",
+          "tr": "kare hızı"
+        },
+        {
+          "form": "Steuerung",
+          "lemma": "Steuerung",
+          "article": "die",
+          "tr": "kontrol"
+        },
+        {
+          "form": "überarbeiteten",
+          "lemma": "überarbeiten",
+          "article": null,
+          "tr": "elden geçirilmiş"
+        },
+        {
+          "form": "ergänzt",
+          "lemma": "ergänzen",
+          "article": null,
+          "tr": "eklemek"
+        },
+        {
+          "form": "Betaversion",
+          "lemma": "Betaversion",
+          "article": "die",
+          "tr": "beta sürüm"
+        },
+        {
+          "form": "wahrscheinlich",
+          "lemma": "wahrscheinlich",
+          "article": null,
+          "tr": "muhtemel"
+        },
+        {
+          "form": "mitgeliefert",
+          "lemma": "mitliefern",
+          "article": null,
+          "tr": "birlikte verilmek"
+        },
+        {
+          "form": "inoffizielle",
+          "lemma": "inoffiziell",
+          "article": null,
+          "tr": "gayriresmî"
+        },
+        {
+          "form": "dulden",
+          "lemma": "dulden",
+          "article": null,
+          "tr": "göz yummak, tolere etmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "auf den Markt kommen",
+          "article": null,
+          "tr": "piyasaya çıkmak",
+          "example_de": "Das Spiel kommt nächste Woche auf den Markt."
+        },
+        {
+          "de": "Steuerung",
+          "article": "die",
+          "tr": "kontrol",
+          "example_de": "Die Steuerung ist mit Controller einfacher."
+        },
+        {
+          "de": "etwas ergänzen",
+          "article": null,
+          "tr": "bir şey eklemek",
+          "example_de": "Spieler ergänzen das Spiel mit Mods."
+        },
+        {
+          "de": "Fehler beheben",
+          "article": null,
+          "tr": "hata gidermek",
+          "example_de": "Die Entwickler beheben noch einige Fehler."
+        },
+        {
+          "de": "Original",
+          "article": "das",
+          "tr": "orijinal",
+          "example_de": "Ich mag das Original lieber als das Remake."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Für welche Konsole erschien Fable 2 ursprünglich?",
+          "options": [
+            "PlayStation 3",
+            "Xbox 360",
+            "Nintendo Wii"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was braucht man für das Fan-Projekt?",
+          "options": [
+            "ein neues Abo",
+            "eine Xbox",
+            "die legal gekauften Originaldateien",
+            "einen Mac"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-forza-horizon-6-moderation",
+      "category": "gaming",
+      "title_de": "Forza Horizon 6: Streit um Anime-Designs",
+      "summary_de": "Playground Games räumt ein, dass die Moderation von Spielerinhalten in Forza Horizon 6 nicht rund gelaufen ist. Viele Spieler bekleben ihre Autos mit Figuren aus Anime, Manga und anderen Spielen, ein Stil, der Itasha genannt wird. Moderatoren entfernten zahlreiche dieser Designs und sperrten einige Spieler, was in der Community für Ärger sorgte. Das Studio nennt Zahlen: Zwischen dem 16. September und dem 15. Oktober entstanden rund 12,5 Millionen Inhalte, von denen etwa 14.000 gemeldet wurden. Es gab 250 Verwarnungen, 90 vorübergehende und 60 dauerhafte Sperren, die sich auf alle Inhalte und nicht nur auf Itasha beziehen. Laut dem Studio entscheiden Menschen und keine KI, und sie bewerten ein Design immer als Ganzes. Auch private Designs sind nicht ausgenommen, weil andere Spieler dem Auto als Drivatar begegnen können. Künftig soll der Verhaltenskodex klarer werden, und wer eine Sperre für ungerecht hält, kann Einspruch einlegen.",
+      "source_name": "PC Games",
+      "source_url": "https://www.pcgames.de/Forza-Horizon-6-Spiel-75404/News/anime-autos-bann-entwickler-1561389/",
+      "glossary": [
+        {
+          "form": "räumt",
+          "lemma": "einräumen",
+          "article": null,
+          "tr": "kabul etmek, itiraf etmek"
+        },
+        {
+          "form": "Moderation",
+          "lemma": "Moderation",
+          "article": "die",
+          "tr": "moderasyon"
+        },
+        {
+          "form": "Spielerinhalten",
+          "lemma": "Spielerinhalt",
+          "article": "der",
+          "tr": "oyuncu içerikleri"
+        },
+        {
+          "form": "bekleben",
+          "lemma": "bekleben",
+          "article": null,
+          "tr": "yapıştırmak, kaplamak"
+        },
+        {
+          "form": "Figuren",
+          "lemma": "Figur",
+          "article": "die",
+          "tr": "karakter, figür"
+        },
+        {
+          "form": "entfernten",
+          "lemma": "entfernen",
+          "article": null,
+          "tr": "kaldırmak"
+        },
+        {
+          "form": "sperrten",
+          "lemma": "sperren",
+          "article": null,
+          "tr": "engellemek, yasaklamak"
+        },
+        {
+          "form": "Ärger",
+          "lemma": "Ärger",
+          "article": "der",
+          "tr": "öfke, sorun"
+        },
+        {
+          "form": "entstanden",
+          "lemma": "entstehen",
+          "article": null,
+          "tr": "ortaya çıkmak"
+        },
+        {
+          "form": "gemeldet",
+          "lemma": "melden",
+          "article": null,
+          "tr": "bildirmek"
+        },
+        {
+          "form": "Verwarnungen",
+          "lemma": "Verwarnung",
+          "article": "die",
+          "tr": "uyarılar"
+        },
+        {
+          "form": "vorübergehende",
+          "lemma": "vorübergehend",
+          "article": null,
+          "tr": "geçici"
+        },
+        {
+          "form": "dauerhafte",
+          "lemma": "dauerhaft",
+          "article": null,
+          "tr": "kalıcı"
+        },
+        {
+          "form": "bewerten",
+          "lemma": "bewerten",
+          "article": null,
+          "tr": "değerlendirmek"
+        },
+        {
+          "form": "ausgenommen",
+          "lemma": "ausnehmen",
+          "article": null,
+          "tr": "istisna tutmak"
+        },
+        {
+          "form": "Verhaltenskodex",
+          "lemma": "Verhaltenskodex",
+          "article": "der",
+          "tr": "davranış kuralları"
+        },
+        {
+          "form": "Einspruch",
+          "lemma": "Einspruch",
+          "article": "der",
+          "tr": "itiraz"
+        },
+        {
+          "form": "einlegen",
+          "lemma": "einlegen",
+          "article": null,
+          "tr": "(itiraz) yapmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Einspruch einlegen",
+          "article": null,
+          "tr": "itiraz etmek",
+          "example_de": "Er legte gegen die Sperre Einspruch ein."
+        },
+        {
+          "de": "für Ärger sorgen",
+          "article": null,
+          "tr": "sorun/öfke yaratmak",
+          "example_de": "Das Update sorgte bei vielen Spielern für Ärger."
+        },
+        {
+          "de": "Zahlen nennen",
+          "article": null,
+          "tr": "rakam vermek",
+          "example_de": "Das Studio nennt konkrete Zahlen."
+        },
+        {
+          "de": "sich beziehen auf",
+          "article": null,
+          "tr": "…e ilişkin olmak",
+          "example_de": "Die Zahlen beziehen sich auf alle Inhalte."
+        },
+        {
+          "de": "etwas einräumen",
+          "article": null,
+          "tr": "bir şeyi kabul etmek",
+          "example_de": "Der Chef räumte seinen Fehler ein."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele Spieler wurden dauerhaft gesperrt?",
+          "options": [
+            "14.000",
+            "250",
+            "90",
+            "60"
+          ],
+          "answer_index": 3
+        },
+        {
+          "question_de": "Wer entscheidet laut Studio über die Designs?",
+          "options": [
+            "eine KI",
+            "Menschen",
+            "die Spieler selbst"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-no-mans-sky-qssr",
+      "category": "gaming",
+      "title_de": "No Man's Sky bekommt Sonys QSSR auf der normalen PS5",
+      "summary_de": "Hello Games rüstet No Man's Sky technisch auf: Das Spiel soll auf der normalen PS5 künftig Sonys KI-gestütztes Hochskalieren namens QSSR nutzen und nicht mehr nur AMDs FSR. Beim Hochskalieren wird das Bild in niedrigerer Auflösung berechnet und danach vergrößert, was Rechenleistung spart, aber feine Details unscharf machen kann. QSSR basiert auf derselben Technik wie PSSR bei der PS5 Pro, die Sony zusammen mit AMD entwickelt hat. Programmierer Martin Griffiths schrieb auf X, der Unterschied sei dramatisch, ungefähr wie Tag und Nacht. Entfernte Landschaften sollen schärfer wirken, und flackernde Kanten sollen seltener werden. Mitgründer Sean Murray kündigte an, dass es in den kommenden Wochen Neuigkeiten gibt. Offen ist noch, wie stark sich die Bildrate verbessert. Sony hat QSSR auch für Titel wie Arc Raiders und Marvel's Spider-Man 2 angekündigt.",
+      "source_name": "PC Games",
+      "source_url": "https://www.pcgames.de/No-Mans-Sky-Spiel-16108/News/PlayStation-5-Performance-Update-1561402/",
+      "glossary": [
+        {
+          "form": "rüstet",
+          "lemma": "aufrüsten",
+          "article": null,
+          "tr": "yükseltmek, donatmak"
+        },
+        {
+          "form": "technisch",
+          "lemma": "technisch",
+          "article": null,
+          "tr": "teknik olarak"
+        },
+        {
+          "form": "KI-gestütztes",
+          "lemma": "gestützt",
+          "article": null,
+          "tr": "yapay zekâ destekli"
+        },
+        {
+          "form": "Hochskalieren",
+          "lemma": "hochskalieren",
+          "article": null,
+          "tr": "yükseltilmiş ölçekleme"
+        },
+        {
+          "form": "Auflösung",
+          "lemma": "Auflösung",
+          "article": "die",
+          "tr": "çözünürlük"
+        },
+        {
+          "form": "berechnet",
+          "lemma": "berechnen",
+          "article": null,
+          "tr": "hesaplamak, render etmek"
+        },
+        {
+          "form": "vergrößert",
+          "lemma": "vergrößern",
+          "article": null,
+          "tr": "büyütmek"
+        },
+        {
+          "form": "Rechenleistung",
+          "lemma": "Rechenleistung",
+          "article": "die",
+          "tr": "işlem gücü"
+        },
+        {
+          "form": "unscharf",
+          "lemma": "unscharf",
+          "article": null,
+          "tr": "bulanık"
+        },
+        {
+          "form": "basiert",
+          "lemma": "basieren",
+          "article": null,
+          "tr": "dayanmak"
+        },
+        {
+          "form": "entwickelt",
+          "lemma": "entwickeln",
+          "article": null,
+          "tr": "geliştirmek"
+        },
+        {
+          "form": "Entfernte",
+          "lemma": "entfernt",
+          "article": null,
+          "tr": "uzak"
+        },
+        {
+          "form": "Landschaften",
+          "lemma": "Landschaft",
+          "article": "die",
+          "tr": "manzaralar"
+        },
+        {
+          "form": "flackernde",
+          "lemma": "flackern",
+          "article": null,
+          "tr": "titreyen"
+        },
+        {
+          "form": "Kanten",
+          "lemma": "Kante",
+          "article": "die",
+          "tr": "kenarlar"
+        },
+        {
+          "form": "Mitgründer",
+          "lemma": "Mitgründer",
+          "article": "der",
+          "tr": "kurucu ortak"
+        },
+        {
+          "form": "Bildrate",
+          "lemma": "Bildrate",
+          "article": "die",
+          "tr": "kare hızı"
         },
         {
           "form": "angekündigt",
           "lemma": "ankündigen",
           "article": null,
           "tr": "duyurmak"
-        },
-        {
-          "form": "bezeichnet",
-          "lemma": "bezeichnen",
-          "article": null,
-          "tr": "adlandırmak"
-        },
-        {
-          "form": "Gebiete",
-          "lemma": "Gebiet",
-          "article": "das",
-          "tr": "bölgeler"
-        },
-        {
-          "form": "Hinweise",
-          "lemma": "Hinweis",
-          "article": "der",
-          "tr": "ipuçları"
-        },
-        {
-          "form": "Kolonisten",
-          "lemma": "Kolonist",
-          "article": "der",
-          "tr": "kolonistler"
-        },
-        {
-          "form": "geheimnisvollen",
-          "lemma": "geheimnisvoll",
-          "article": null,
-          "tr": "gizemli"
-        },
-        {
-          "form": "Gliedmaßen",
-          "lemma": "Gliedmaße",
-          "article": "die",
-          "tr": "uzuvlar"
-        },
-        {
-          "form": "Rohstoffe",
-          "lemma": "Rohstoff",
-          "article": "der",
-          "tr": "hammaddeler"
-        },
-        {
-          "form": "Tiefseewesen",
-          "lemma": "Tiefseewesen",
-          "article": "das",
-          "tr": "derin deniz canlıları"
-        },
-        {
-          "form": "Komponist",
-          "lemma": "Komponist",
-          "article": "der",
-          "tr": "besteci"
-        },
-        {
-          "form": "verstärkt",
-          "lemma": "verstärken",
-          "article": null,
-          "tr": "güçlendirmek"
-        },
-        {
-          "form": "bedrückende",
-          "lemma": "bedrückend",
-          "article": null,
-          "tr": "bunaltıcı"
-        },
-        {
-          "form": "Stimmung",
-          "lemma": "Stimmung",
-          "article": "die",
-          "tr": "atmosfer, ruh hali"
         }
       ],
       "vocabulary": [
         {
-          "de": "ein Update erscheint",
+          "de": "basieren auf",
           "article": null,
-          "tr": "bir güncelleme çıkar",
-          "example_de": "Das Update erscheint am Dienstag."
+          "tr": "…e dayanmak",
+          "example_de": "Der Film basiert auf einer wahren Geschichte."
         },
         {
-          "de": "die Stimmung",
+          "de": "Rechenleistung",
           "article": "die",
-          "tr": "atmosfer",
-          "example_de": "Die Stimmung im Team ist super."
+          "tr": "işlem gücü",
+          "example_de": "Für das Spiel braucht man viel Rechenleistung."
         },
         {
-          "de": "ein Spiel ankündigen",
+          "de": "auf dem neuesten Stand",
           "article": null,
-          "tr": "bir oyunu duyurmak",
-          "example_de": "Das Studio kündigt ein neues Spiel an."
+          "tr": "güncel",
+          "example_de": "Mein Handy ist immer auf dem neuesten Stand."
         },
         {
-          "de": "Hinweise führen zu etwas",
+          "de": "wie Tag und Nacht",
           "article": null,
-          "tr": "ipuçları bir yere götürür",
-          "example_de": "Die Hinweise führen zu einem versteckten Raum."
+          "tr": "gece gündüz gibi (çok farklı)",
+          "example_de": "Die beiden Versionen sind wie Tag und Nacht."
+        },
+        {
+          "de": "Auflösung",
+          "article": "die",
+          "tr": "çözünürlük",
+          "example_de": "Der Monitor hat eine hohe Auflösung."
         }
       ],
       "exercises": [
         {
-          "question_de": "Wann startet das Update?",
+          "question_de": "Wofür steht QSSR hier?",
           "options": [
-            "Am 1. Dezember um 17 Uhr MEZ",
-            "Am 5. Dezember um 20 Uhr",
-            "Am 28. November um 12 Uhr"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question_de": "Was bekommt das Fahrzeug Tadpole?",
-          "options": [
-            "Ein FROG-Chassis",
-            "Einen Düsenantrieb",
-            "Eine Kamera"
-          ],
-          "answer_index": 0
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-fortnite-out-of-time",
-      "category": "gaming",
-      "title_de": "Fortnite: Kapitel 7 endet mit Live-Event „Out of Time“",
-      "summary_de": "Fortnite beendet das Kapitel 7 am 5. Dezember mit dem Live-Event „Out of Time“. Es beginnt um 20 Uhr, der Vorab-Einlass öffnet bereits um 19:20 Uhr. Während des Events sind die regulären Spielmodi abgeschaltet, man kommt über das Discover-Menü hinein. Im Mittelpunkt steht ein Auftritt, bei dem die Identität der maskierten Figur Captain X gelüftet werden dürfte. Wer am Event teilnimmt, bekommt einen zufälligen goldenen Captain-Skin, den er noch nicht besitzt. Zur Auswahl stehen unter anderem A$AP Rocky, Lil Uzi Vert und Captain Hatsune Miku. Wer sich am 5. Dezember zwischen 15 und 21 Uhr einloggt, erhält außerdem einen goldenen Schirm und weitere Kosmetik-Items. Auch das Zuschauen bei Twitch-Streamern bringt einen Gratis-Skin, sofern das Epic-Konto verknüpft ist.",
-      "source_name": "MeinMMO",
-      "source_url": "https://mein-mmo.de/fortnite-out-of-time-event/",
-      "glossary": [
-        {
-          "form": "Live-Event",
-          "lemma": "Live-Event",
-          "article": "das",
-          "tr": "canlı etkinlik"
-        },
-        {
-          "form": "Vorab-Einlass",
-          "lemma": "Vorab-Einlass",
-          "article": "der",
-          "tr": "erken giriş"
-        },
-        {
-          "form": "Spielmodi",
-          "lemma": "Spielmodus",
-          "article": "der",
-          "tr": "oyun modları"
-        },
-        {
-          "form": "abgeschaltet",
-          "lemma": "abschalten",
-          "article": null,
-          "tr": "kapatmak"
-        },
-        {
-          "form": "Mittelpunkt",
-          "lemma": "Mittelpunkt",
-          "article": "der",
-          "tr": "merkez"
-        },
-        {
-          "form": "Auftritt",
-          "lemma": "Auftritt",
-          "article": "der",
-          "tr": "performans, sahne çıkışı"
-        },
-        {
-          "form": "Identität",
-          "lemma": "Identität",
-          "article": "die",
-          "tr": "kimlik"
-        },
-        {
-          "form": "maskierten",
-          "lemma": "maskiert",
-          "article": null,
-          "tr": "maskeli"
-        },
-        {
-          "form": "gelüftet",
-          "lemma": "lüften",
-          "article": null,
-          "tr": "(sırrı) açığa çıkarmak"
-        },
-        {
-          "form": "zufälligen",
-          "lemma": "zufällig",
-          "article": null,
-          "tr": "rastgele"
-        },
-        {
-          "form": "Auswahl",
-          "lemma": "Auswahl",
-          "article": "die",
-          "tr": "seçenek"
-        },
-        {
-          "form": "einloggt",
-          "lemma": "einloggen",
-          "article": null,
-          "tr": "giriş yapmak"
-        },
-        {
-          "form": "Kosmetik-Items",
-          "lemma": "Kosmetik-Item",
-          "article": "das",
-          "tr": "kozmetik öğeler"
-        },
-        {
-          "form": "Gratis-Skin",
-          "lemma": "Gratis-Skin",
-          "article": "der",
-          "tr": "ücretsiz kostüm"
-        },
-        {
-          "form": "verknüpft",
-          "lemma": "verknüpfen",
-          "article": null,
-          "tr": "bağlamak"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "ein Geheimnis lüften",
-          "article": null,
-          "tr": "bir sırrı açığa çıkarmak",
-          "example_de": "Der Regisseur will nichts lüften."
-        },
-        {
-          "de": "sich einloggen",
-          "article": null,
-          "tr": "giriş yapmak",
-          "example_de": "Ich logge mich um acht ein."
-        },
-        {
-          "de": "im Mittelpunkt stehen",
-          "article": null,
-          "tr": "odak noktası olmak",
-          "example_de": "Bei der Feier steht die Familie im Mittelpunkt."
-        },
-        {
-          "de": "zur Auswahl stehen",
-          "article": null,
-          "tr": "seçenek olarak sunulmak",
-          "example_de": "Drei Modelle stehen zur Auswahl."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Wann endet Kapitel 7?",
-          "options": [
-            "Am 5. Dezember",
-            "Am 1. Dezember",
-            "Am 24. Dezember"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question_de": "Was wird bei dem Event voraussichtlich enthüllt?",
-          "options": [
-            "Der Name eines neuen Spiels",
-            "Die Identität von Captain X",
-            "Der Preis des Battle Pass",
-            "Ein neuer Spielmodus"
-          ],
-          "answer_index": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-mymems-will-wright",
-      "category": "gaming",
-      "title_de": "„MyMems“: Sims-Erfinder plant KI-Spiel mit echten Erinnerungen",
-      "summary_de": "Will Wright, der Erfinder von „Die Sims“, kündigt mit „MyMems“ eine neue Simulation an, die sich um das echte Leben der Spielenden dreht. Sein Studio Gallium setzt dabei stark auf künstliche Intelligenz. Erinnerungen, Freundschaften und Familiengeschichten werden zu Spielinhalten, echte Personen dienen als Vorbilder für Figuren namens „Mems“. Als Beispiel nennt der Bericht eine Oma, die gegen Serena Williams Tennis spielt. Die Figuren sollen miteinander, mit dem Spieler und mit ihrer Umgebung interagieren. Dahinter stehen die Verhaltens-Engine von Artificial Agency und ein eigenes Modell namens memDNA, damit nicht jede Begegnung vorgeschrieben werden muss. Ein erster Community-Start ist für 2027 geplant, Termin, Plattformen und Preis sind offen. Unklar bleibt auch, wie die persönlichen Erinnerungen verarbeitet und geschützt werden.",
-      "source_name": "PC Games",
-      "source_url": "https://www.pcgames.de/Spiele-Thema-239104/News/MyMems-Die-Sims-Erfinder-Neues-KI-Spiel-1561346/",
-      "glossary": [
-        {
-          "form": "Erfinder",
-          "lemma": "Erfinder",
-          "article": "der",
-          "tr": "mucit"
-        },
-        {
-          "form": "Simulation",
-          "lemma": "Simulation",
-          "article": "die",
-          "tr": "simülasyon"
-        },
-        {
-          "form": "setzt",
-          "lemma": "setzen",
-          "article": null,
-          "tr": "(auf) güvenmek, ağırlık vermek"
-        },
-        {
-          "form": "Erinnerungen",
-          "lemma": "Erinnerung",
-          "article": "die",
-          "tr": "anılar"
-        },
-        {
-          "form": "Spielinhalte",
-          "lemma": "Spielinhalt",
-          "article": "der",
-          "tr": "oyun içeriği"
-        },
-        {
-          "form": "Vorbilder",
-          "lemma": "Vorbild",
-          "article": "das",
-          "tr": "model, örnek"
-        },
-        {
-          "form": "Figuren",
-          "lemma": "Figur",
-          "article": "die",
-          "tr": "karakterler"
-        },
-        {
-          "form": "interagieren",
-          "lemma": "interagieren",
-          "article": null,
-          "tr": "etkileşim kurmak"
-        },
-        {
-          "form": "Umgebung",
-          "lemma": "Umgebung",
-          "article": "die",
-          "tr": "çevre"
-        },
-        {
-          "form": "Begegnung",
-          "lemma": "Begegnung",
-          "article": "die",
-          "tr": "karşılaşma"
-        },
-        {
-          "form": "vorgeschrieben",
-          "lemma": "vorschreiben",
-          "article": null,
-          "tr": "önceden belirlemek"
-        },
-        {
-          "form": "verarbeitet",
-          "lemma": "verarbeiten",
-          "article": null,
-          "tr": "işlemek"
-        },
-        {
-          "form": "geschützt",
-          "lemma": "schützen",
-          "article": null,
-          "tr": "korumak"
-        },
-        {
-          "form": "Plattformen",
-          "lemma": "Plattform",
-          "article": "die",
-          "tr": "platformlar"
-        },
-        {
-          "form": "Verhaltens-Engine",
-          "lemma": "Verhaltens-Engine",
-          "article": "die",
-          "tr": "davranış motoru"
-        }
-      ],
-      "vocabulary": [
-        {
-          "de": "auf etwas setzen",
-          "article": null,
-          "tr": "bir şeye güvenmek/yönelmek",
-          "example_de": "Die Firma setzt auf erneuerbare Energien."
-        },
-        {
-          "de": "die Erinnerung",
-          "article": "die",
-          "tr": "anı",
-          "example_de": "Das Foto weckt schöne Erinnerungen."
-        },
-        {
-          "de": "Daten verarbeiten",
-          "article": null,
-          "tr": "veri işlemek",
-          "example_de": "Die App verarbeitet viele Daten."
-        },
-        {
-          "de": "etwas ist offen",
-          "article": null,
-          "tr": "bir şey belirsiz",
-          "example_de": "Der Preis ist noch offen."
-        }
-      ],
-      "exercises": [
-        {
-          "question_de": "Worum dreht sich „MyMems“?",
-          "options": [
-            "Um Autorennen",
-            "Um das echte Leben der Spielenden",
-            "Um Weltraumforschung"
+            "ein neues Spiel",
+            "Sonys KI-gestütztes Hochskalieren",
+            "ein Controller",
+            "ein Online-Dienst"
           ],
           "answer_index": 1
         },
         {
-          "question_de": "Was ist laut Text noch unklar?",
+          "question_de": "Worauf läuft QSSR künftig auch?",
           "options": [
-            "Der Name des Studios",
-            "Der Umgang mit persönlichen Daten",
-            "Das Genre",
-            "Der Entwickler"
+            "nur auf der PS5 Pro",
+            "auf der normalen PS5",
+            "nur am PC"
           ],
           "answer_index": 1
         }

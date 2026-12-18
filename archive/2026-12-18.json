@@ -1,0 +1,1641 @@
+{
+  "date": "2026-12-18",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Gold hat das chemische Symbol Au, weil sich dieses Kürzel vom lateinischen Wort „aurum“ ableitet.",
+      "tr": "Altının kimyasal sembolü Au'dur; bu kısaltma Latince „aurum“ kelimesinden gelir.",
+      "source_url": "https://de.wikipedia.org/wiki/Gold"
+    },
+    {
+      "de": "Diamant und Graphit bestehen beide nur aus Kohlenstoff, unterscheiden sich aber in der Anordnung der Atome und damit in Härte und Aussehen.",
+      "tr": "Elmas ve grafit yalnızca karbondan oluşur, ancak atomların dizilişi farklıdır; bu yüzden sertlikleri ve görünümleri de farklıdır.",
+      "source_url": "https://de.wikipedia.org/wiki/Kohlenstoff"
+    },
+    {
+      "de": "Schnee wirkt weiß, weil die vielen kleinen Eiskristalle das Licht in alle Richtungen streuen und dabei alle Farben des Lichts zurückwerfen.",
+      "tr": "Kar beyaz görünür, çünkü çok sayıdaki küçük buz kristali ışığı her yöne saçar ve ışığın tüm renklerini geri yansıtır.",
+      "source_url": "https://de.wikipedia.org/wiki/Schnee"
+    }
+  ],
+  "idiom": {
+    "de": "Jemandem reinen Wein einschenken.",
+    "meaning_tr": "Birine tamamen açık ve dürüst bir şekilde gerçeği söylemek.",
+    "literal_tr": "Birine saf şarap doldurmak.",
+    "equivalent_tr": "Birine açık yüreklilikle gerçeği söylemek / Kartları açık oynamak.",
+    "example_de": "Ich muss dir reinen Wein einschenken: Ich habe den Termin beim Amt völlig vergessen.",
+    "example_tr": "Sana açık konuşmam lazım: Dairedeki randevuyu tamamen unuttum."
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "Viele Städte stellen Leihfahrräder bereit, damit weniger Menschen mit dem Auto in die Innenstadt fahren. Eine Befragung zeigt jedoch, dass die Räder vor allem von Menschen genutzt werden, die sonst zu Fuß oder mit der Bahn gefahren wären. Autofahrer steigen dagegen selten um, weil ihre Wege meist länger sind und sie oft Gepäck dabeihaben. Der erhoffte Effekt auf den Autoverkehr bleibt deshalb gering, auch wenn die Angebote bei den Nutzern beliebt sind.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Leihfahrräder sind unbeliebt und werden deshalb kaum genutzt.",
+        "Autofahrer lehnen Leihfahrräder grundsätzlich ab, weil sie Gepäck mitnehmen müssen.",
+        "Leihfahrräder sind beliebt, entlasten den Autoverkehr aber kaum, weil sie vor allem andere Verkehrsmittel ersetzen.",
+        "Städte sollten Leihfahrräder abschaffen, weil Fußgänger und Bahnfahrer darunter leiden."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Metin, kiralık bisikletlerin sevildiğini ama çoğunlukla yürüyüş ve tren kullanıcılarının tercih ettiğini, bu yüzden araba trafiğine etkisinin az olduğunu söyler (C). B yanlış: „grundsätzlich“ aşırı genelleme; metin sadece araba kullanıcılarının nadiren geçtiğini söylüyor."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "In vielen Büros gilt das Großraumbüro als modern, weil es den Austausch fördern soll. Studien deuten allerdings darauf hin, dass Mitarbeiter dort weniger miteinander sprechen als erwartet, denn sie fühlen sich beobachtet und tragen öfter Kopfhörer. Zugleich sinkt die Konzentration, wenn ständig jemand telefoniert. Manche Firmen richten deshalb ruhige Zonen ein, in die man sich zurückziehen kann.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Die meisten Firmen haben das Großraumbüro inzwischen wieder abgeschafft.",
+        "Das Großraumbüro soll eigentlich den Austausch unter Kollegen verbessern.",
+        "Im Großraumbüro wird oft weniger gesprochen, als man vermutet.",
+        "Einige Firmen reagieren mit ruhigen Zonen auf Konzentrationsprobleme."
+      ],
+      "answer_index": 0,
+      "explanation_tr": "Metinde yalnızca „bazı firmaların“ sessiz alanlar kurduğu yazıyor; çoğu firmanın açık ofisi kaldırdığı söylenmiyor (A). B, C ve D metinden doğrudan çıkarılabilir."
+    },
+    {
+      "type": "deginilmemis",
+      "text_de": "Die Stadtbibliothek hat im vergangenen Jahr ihre Öffnungszeiten verlängert und bietet nun auch sonntags Lesesäle an. Die Besucherzahl stieg um ein Fünftel, vor allem Studierende nutzen die ruhigen Arbeitsplätze vor Prüfungen. Dagegen leihen weniger Menschen gedruckte Bücher aus, während digitale Medien stärker gefragt sind. Die Leitung betont, dass die Bibliothek trotzdem kein Café einplant, um die Ruhe zu schützen.",
+      "question_de": "Worauf wird im Text NICHT eingegangen?",
+      "options": [
+        "Wer die längeren Öffnungszeiten besonders nutzt",
+        "Wie sich die Ausleihe gedruckter Bücher entwickelt",
+        "Warum die Bibliothek auf ein Café verzichtet",
+        "Wie viel die Verlängerung der Öffnungszeiten gekostet hat"
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Kütüphanenin uzatılan çalışma saatlerinin maliyeti metinde geçmiyor (D). A (öğrenciler), B (basılı kitap ödünçleri azalıyor) ve C (sessizliği korumak için kafe yok) metinde açıkça var."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Wer morgens als Erstes aufs Handy schaut, startet den Tag meist gestresst. ___ Viele Menschen laden ihr Telefon deshalb bewusst außerhalb des Schlafzimmers auf. So bleibt der Kopf zumindest in der ersten Stunde frei für das, was wirklich wichtig ist.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Der Wecker auf dem Handy sorgt außerdem dafür, dass man pünktlich aufsteht.",
+        "Trotzdem verbessern die ersten Nachrichten am Morgen die Laune der meisten Nutzer.",
+        "Schon die ersten Nachrichten lenken die Gedanken auf Pflichten, bevor man richtig wach ist.",
+        "Digitale Geräte sind grundsätzlich schädlich für den Schlaf."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Boşluktan sonra „deshalb“ ile telefonun yatak odasının dışında şarj edilmesi anlatılıyor; bunun nedeni sabah ilk mesajların stres yaratmasıdır (C). A, telefonun yakında olmasını gerektirir, yani sonrasıyla çelişir; D ise sabah stresini açıklamayan aşırı genelleme."
+    },
+    {
+      "type": "anlam",
+      "text_de": "Der Verein wollte beim Stadtfest unbedingt „das Rad neu erfinden“, schreibt ein Kritiker. Statt bewährter Stände mit Würstchen und Musik gab es ein Programm mit Experimenten, das kaum jemand kannte. Am Ende kamen nur wenige Besucher, und die Organisatoren räumten ein, dass sie die Wünsche der Anwohner unterschätzt hatten. Beliebt bleibt eben oft das, was schon immer funktioniert hat.",
+      "question_de": "Was ist mit „das Rad neu erfinden“ gemeint?",
+      "options": [
+        "Ein Fahrgeschäft für das Stadtfest aufbauen",
+        "Etwas völlig Neues versuchen, obwohl es bewährte Lösungen gibt",
+        "Eine technische Erfindung auf dem Fest vorstellen",
+        "Ein altes Konzept ohne jede Änderung wiederholen"
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Deyim, zaten işleyen çözümler varken tamamen yeni bir şey denemek anlamına gelir (C); metin de bunu bewährte Stände'ye karşı deneysel program olarak gösterir. A düz anlama takılır, D ise tam tersini söyler."
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-18-winter-village-koenigsallee",
+      "category": "nrw",
+      "title_de": "Winter Village auf der Königsallee: Essen, Design und Pop-up-Shops",
+      "summary_de": "Auf der Königsallee gibt es in diesem Winter ein neues Weihnachtsangebot: das Winter Village. Es verbindet Gastronomie, Design und zeitlich begrenzte Verkaufsflächen an einem Ort. Laut der Interessengemeinschaft Königsallee werden saisonale Getränke, Spezialitäten und moderne Varianten klassischer Gerichte angeboten. Wer in einer größeren Gruppe kommt, kann Tische reservieren oder sogar ein privates Chalet mieten. Der Eintritt ist frei, geöffnet ist täglich von 11 bis 22 Uhr. An Heiligabend schließt das Dorf schon um 15 Uhr, am 25. Dezember bleibt es geschlossen, und am 26. Dezember ist von 14 bis 20 Uhr geöffnet. Bis zum 30. Dezember 2026 kann man dort noch vorbeischauen. Die Preise für Essen und Getränke nennt der Bericht allerdings nicht.",
+      "source_name": "StreamD",
+      "source_url": "https://streamd.de/winter-village-duesseldorf-2026-gastronomie-auf-der-koenigsallee/",
+      "glossary": [
+        {
+          "form": "Gastronomie",
+          "lemma": "Gastronomie",
+          "article": "die",
+          "tr": "Gastronomie, Restaurant- und Getränkeangebot"
+        },
+        {
+          "form": "zeitlich begrenzte",
+          "lemma": "zeitlich begrenzt",
+          "article": null,
+          "tr": "zeitlich befristet"
+        },
+        {
+          "form": "Verkaufsflächen",
+          "lemma": "Verkaufsfläche",
+          "article": "die",
+          "tr": "Verkaufsfläche, Stand"
+        },
+        {
+          "form": "Interessengemeinschaft",
+          "lemma": "Interessengemeinschaft",
+          "article": "die",
+          "tr": "Interessenvertretung, Zusammenschluss"
+        },
+        {
+          "form": "saisonale",
+          "lemma": "saisonal",
+          "article": null,
+          "tr": "saisonal, jahreszeitlich"
+        },
+        {
+          "form": "Spezialitäten",
+          "lemma": "Spezialität",
+          "article": "die",
+          "tr": "Spezialität"
+        },
+        {
+          "form": "Varianten",
+          "lemma": "Variante",
+          "article": "die",
+          "tr": "varyant, çeşit"
+        },
+        {
+          "form": "Gerichte",
+          "lemma": "Gericht",
+          "article": "das",
+          "tr": "yemek"
+        },
+        {
+          "form": "reservieren",
+          "lemma": "reservieren",
+          "article": null,
+          "tr": "rezerve etmek"
+        },
+        {
+          "form": "Chalet",
+          "lemma": "Chalet",
+          "article": "das",
+          "tr": "şale, dağ evi"
+        },
+        {
+          "form": "mieten",
+          "lemma": "mieten",
+          "article": null,
+          "tr": "kiralamak"
+        },
+        {
+          "form": "Eintritt",
+          "lemma": "Eintritt",
+          "article": "der",
+          "tr": "giriş (ücreti)"
+        },
+        {
+          "form": "Heiligabend",
+          "lemma": "Heiligabend",
+          "article": "der",
+          "tr": "Noel arifesi"
+        },
+        {
+          "form": "vorbeischauen",
+          "lemma": "vorbeischauen",
+          "article": null,
+          "tr": "uğramak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Tische reservieren",
+          "article": null,
+          "tr": "masa ayırtmak",
+          "example_de": "Ich habe für Samstagabend einen Tisch reserviert."
+        },
+        {
+          "de": "freier Eintritt",
+          "article": null,
+          "tr": "ücretsiz giriş",
+          "example_de": "Im Museum ist der Eintritt donnerstags frei."
+        },
+        {
+          "de": "vorbeischauen",
+          "article": null,
+          "tr": "uğramak",
+          "example_de": "Schau doch nach der Uni kurz bei uns vorbei!"
+        },
+        {
+          "de": "Öffnungszeit",
+          "article": "die",
+          "tr": "açılış saati",
+          "example_de": "Die Öffnungszeiten stehen auf der Webseite."
+        },
+        {
+          "de": "Spezialität",
+          "article": "die",
+          "tr": "yöresel/özel lezzet",
+          "example_de": "Currywurst ist eine Spezialität im Ruhrgebiet."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viel kostet der Eintritt zum Winter Village?",
+          "options": [
+            "10 Euro",
+            "Nichts",
+            "5 Euro"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „vorbeischauen“?",
+          "options": [
+            "lange warten",
+            "etwas verkaufen",
+            "kurz besuchen",
+            "wegschauen"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-burgermeister-altstadt",
+      "category": "nrw",
+      "title_de": "Burgermeister eröffnet in der Düsseldorfer Altstadt",
+      "summary_de": "In der Düsseldorfer Altstadt soll noch vor Weihnachten eine neue Filiale der Burgerkette Burgermeister aufmachen. Als Adresse wird die Mertensgasse 12 genannt, ganz in der Nähe der Bolkerstraße. Ursprünglich war die Eröffnung für November vorgesehen, doch der Termin wurde auf Freitag, den 18. Dezember 2026, verschoben. Bisher ist das Lokal also noch nicht offiziell geöffnet. Auf der Webseite des Unternehmens stehen Essen im Restaurant, Lieferung und Vorbestellung zum Abholen. Wann Lieferdienst und Vorbestellung starten, ist allerdings noch nicht bestätigt. Auch feste Öffnungszeiten sind noch nicht veröffentlicht. Wer in der Altstadt gern Burger isst, sollte in den nächsten Tagen also die Augen offen halten.",
+      "source_name": "StreamD",
+      "source_url": "https://streamd.de/burgermeister-duesseldorf-altstadt-neueroeffnung-dezember-2026/",
+      "glossary": [
+        {
+          "form": "Filiale",
+          "lemma": "Filiale",
+          "article": "die",
+          "tr": "şube"
+        },
+        {
+          "form": "Burgerkette",
+          "lemma": "Burgerkette",
+          "article": "die",
+          "tr": "burger zinciri"
+        },
+        {
+          "form": "aufmachen",
+          "lemma": "aufmachen",
+          "article": null,
+          "tr": "açılmak, açmak"
+        },
+        {
+          "form": "Eröffnung",
+          "lemma": "Eröffnung",
+          "article": "die",
+          "tr": "açılış"
+        },
+        {
+          "form": "Ursprünglich",
+          "lemma": "ursprünglich",
+          "article": null,
+          "tr": "aslında, başlangıçta"
+        },
+        {
+          "form": "vorgesehen",
+          "lemma": "vorsehen",
+          "article": null,
+          "tr": "planlanmak"
+        },
+        {
+          "form": "verschoben",
+          "lemma": "verschieben",
+          "article": null,
+          "tr": "ertelemek"
+        },
+        {
+          "form": "Lokal",
+          "lemma": "Lokal",
+          "article": "das",
+          "tr": "işletme, lokanta"
+        },
+        {
+          "form": "Lieferung",
+          "lemma": "Lieferung",
+          "article": "die",
+          "tr": "teslimat"
+        },
+        {
+          "form": "Vorbestellung",
+          "lemma": "Vorbestellung",
+          "article": "die",
+          "tr": "ön sipariş"
+        },
+        {
+          "form": "Lieferdienst",
+          "lemma": "Lieferdienst",
+          "article": "der",
+          "tr": "kurye/teslimat servisi"
+        },
+        {
+          "form": "bestätigt",
+          "lemma": "bestätigen",
+          "article": null,
+          "tr": "onaylamak"
+        },
+        {
+          "form": "Öffnungszeiten",
+          "lemma": "Öffnungszeit",
+          "article": "die",
+          "tr": "çalışma saatleri"
+        },
+        {
+          "form": "veröffentlicht",
+          "lemma": "veröffentlichen",
+          "article": null,
+          "tr": "yayımlamak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "eine Filiale eröffnen",
+          "article": null,
+          "tr": "şube açmak",
+          "example_de": "Die Bäckerei eröffnet nächste Woche eine Filiale."
+        },
+        {
+          "de": "einen Termin verschieben",
+          "article": null,
+          "tr": "randevuyu ertelemen",
+          "example_de": "Können wir den Termin auf Montag verschieben?"
+        },
+        {
+          "de": "Vorbestellung",
+          "article": "die",
+          "tr": "ön sipariş",
+          "example_de": "Mit einer Vorbestellung musst du nicht warten."
+        },
+        {
+          "de": "etwas bestätigen",
+          "article": null,
+          "tr": "onaylamak",
+          "example_de": "Der Vermieter hat den Termin bestätigt."
+        },
+        {
+          "de": "die Augen offen halten",
+          "article": null,
+          "tr": "gözünü açık tutmak",
+          "example_de": "Halt die Augen offen, vielleicht siehst du ihn."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wohin soll die neue Filiale?",
+          "options": [
+            "Nach Neuss",
+            "In den Hafen",
+            "In die Altstadt"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was bedeutet „verschieben“ im Text?",
+          "options": [
+            "vergessen",
+            "später ansetzen",
+            "früher ansetzen",
+            "absagen"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-eiswelt-scharbeutz",
+      "category": "de",
+      "title_de": "Deutschlands größte mobile Eisbahn liegt an der Ostsee",
+      "summary_de": "An der Ostsee liegt laut Watson Deutschlands größte mobile Eisbahn: die Eiswelt Scharbeutz im Kurpark des Ortes in Schleswig-Holstein. Mehr als 3.000 Quadratmeter echtes Eis stehen dort zur Verfügung. Mehrere Flächen sind miteinander verbunden, und eine beleuchtete Runde führt durch den Park, sogar über eine Brücke am Teich. Für diese Saison wurde außerdem ein beleuchteter Tunnel ergänzt. In einer überdachten Halle können Besucher Eisstock spielen, eine Art Curling. An Hütten und in einem Winterzelt gibt es warme Getränke und kleine Gerichte, an manchen Abenden auch Musik und Après-Ski. Zwei Stunden Eislaufen kosten für Erwachsene zehn Euro, Kinder bis zwölf zahlen acht Euro, Leihschlittschuhe kosten fünf Euro. Geöffnet ist bis zum 14. Februar 2027.",
+      "source_name": "Watson",
+      "source_url": "https://www.watson.de/leben/urlaub-freizeit/867871250-ueber-3000-quadratmeter-eis-hier-liegt-deutschlands-groesste-mobile-eisbahn",
+      "glossary": [
+        {
+          "form": "mobile",
+          "lemma": "mobil",
+          "article": null,
+          "tr": "taşınabilir, geçici"
+        },
+        {
+          "form": "Eisbahn",
+          "lemma": "Eisbahn",
+          "article": "die",
+          "tr": "buz pisti"
+        },
+        {
+          "form": "Kurpark",
+          "lemma": "Kurpark",
+          "article": "der",
+          "tr": "kür parkı"
+        },
+        {
+          "form": "Quadratmeter",
+          "lemma": "Quadratmeter",
+          "article": "der",
+          "tr": "metrekare"
+        },
+        {
+          "form": "beleuchtete",
+          "lemma": "beleuchtet",
+          "article": null,
+          "tr": "aydınlatılmış"
+        },
+        {
+          "form": "Teich",
+          "lemma": "Teich",
+          "article": "der",
+          "tr": "gölet"
+        },
+        {
+          "form": "Saison",
+          "lemma": "Saison",
+          "article": "die",
+          "tr": "sezon"
+        },
+        {
+          "form": "ergänzt",
+          "lemma": "ergänzen",
+          "article": null,
+          "tr": "eklemek"
+        },
+        {
+          "form": "überdachten",
+          "lemma": "überdacht",
+          "article": null,
+          "tr": "çatılı, üstü kapalı"
+        },
+        {
+          "form": "Besucher",
+          "lemma": "Besucher",
+          "article": "der",
+          "tr": "ziyaretçi"
+        },
+        {
+          "form": "Eisstock",
+          "lemma": "Eisstock",
+          "article": "der",
+          "tr": "buz bastonu oyunu"
+        },
+        {
+          "form": "Hütten",
+          "lemma": "Hütte",
+          "article": "die",
+          "tr": "kulübe"
+        },
+        {
+          "form": "Winterzelt",
+          "lemma": "Winterzelt",
+          "article": "das",
+          "tr": "kış çadırı"
+        },
+        {
+          "form": "Leihschlittschuhe",
+          "lemma": "Leihschlittschuh",
+          "article": "der",
+          "tr": "kiralık patenler"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Schlittschuh laufen",
+          "article": null,
+          "tr": "buz pateni yapmak",
+          "example_de": "Am Wochenende laufen wir Schlittschuh."
+        },
+        {
+          "de": "Eintritt zahlen",
+          "article": null,
+          "tr": "giriş ücreti ödemek",
+          "example_de": "Kinder zahlen weniger Eintritt."
+        },
+        {
+          "de": "die Saison",
+          "article": "die",
+          "tr": "sezon",
+          "example_de": "Die Saison endet im Februar."
+        },
+        {
+          "de": "Schlittschuhe leihen",
+          "article": null,
+          "tr": "paten kiralamak",
+          "example_de": "Ich muss mir Schlittschuhe leihen."
+        },
+        {
+          "de": "überdacht",
+          "article": null,
+          "tr": "üstü kapalı",
+          "example_de": "Die Terrasse ist überdacht, es regnet nicht rein."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie lange kann man für zehn Euro Eis laufen?",
+          "options": [
+            "Den ganzen Tag",
+            "Eine Stunde",
+            "Zwei Stunden"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was ist Eisstock?",
+          "options": [
+            "Ein Eis am Stiel",
+            "Ein Spiel ähnlich wie Curling",
+            "Ein Schuhmodell",
+            "Ein Wintergetränk"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-ki-studien-blacklight",
+      "category": "de",
+      "title_de": "KI-Analyse stellt Hunderte Studien unter Verdacht",
+      "summary_de": "Das Start-up Blacklight Science hat eine Liste von 500 wissenschaftlichen Studien veröffentlicht, deren Zahlen angeblich nicht echt sind. Gründer Derik Kauffman hatte im Oktober einen anonymen Kommentar gelesen, der die Abbildungen einer Arbeit anzweifelte. Er vermutete, dass die Werte von einem Zufallsgenerator am Computer stammen, denn solche Generatoren erzeugen Zahlen mit einem erkennbaren Muster. Mit KI prüfte er danach mehr als eine Million Artikel und stieß auf die 500 auffälligen Fälle. Unter den Betroffenen sollen auch bekannte Forscher und Fachzeitschriften wie Nature sein. Kritiker bemängeln allerdings, der Bericht sei dünn und erkläre nicht, ob Menschen die Funde überprüft haben. Zudem ist ein solcher Treffer nur ein Hinweis, der untersucht werden muss, und noch kein Beweis für Betrug. Der Chemie-Nobelpreisträger David Baker kündigte an, die Vorwürfe zu prüfen.",
+      "source_name": "t3n",
+      "source_url": "https://t3n.de/news/ki-analyse-forschungsarbeiten-verdacht-1779082/",
+      "glossary": [
+        {
+          "form": "Studien",
+          "lemma": "Studie",
+          "article": "die",
+          "tr": "çalışma, araştırma"
+        },
+        {
+          "form": "veröffentlicht",
+          "lemma": "veröffentlichen",
+          "article": null,
+          "tr": "yayımlamak"
+        },
+        {
+          "form": "angeblich",
+          "lemma": "angeblich",
+          "article": null,
+          "tr": "iddiaya göre"
+        },
+        {
+          "form": "Gründer",
+          "lemma": "Gründer",
+          "article": "der",
+          "tr": "kurucu"
+        },
+        {
+          "form": "Abbildungen",
+          "lemma": "Abbildung",
+          "article": "die",
+          "tr": "şekil, grafik"
+        },
+        {
+          "form": "anzweifelte",
+          "lemma": "anzweifeln",
+          "article": null,
+          "tr": "şüphe etmek"
+        },
+        {
+          "form": "Zufallsgenerator",
+          "lemma": "Zufallsgenerator",
+          "article": "der",
+          "tr": "rastgele sayı üreteci"
+        },
+        {
+          "form": "erkennbaren",
+          "lemma": "erkennbar",
+          "article": null,
+          "tr": "fark edilebilir"
+        },
+        {
+          "form": "Muster",
+          "lemma": "Muster",
+          "article": "das",
+          "tr": "örüntü"
+        },
+        {
+          "form": "auffälligen",
+          "lemma": "auffällig",
+          "article": null,
+          "tr": "dikkat çekici"
+        },
+        {
+          "form": "Fachzeitschriften",
+          "lemma": "Fachzeitschrift",
+          "article": "die",
+          "tr": "bilimsel dergi"
+        },
+        {
+          "form": "Kritiker",
+          "lemma": "Kritiker",
+          "article": "der",
+          "tr": "eleştirmen"
+        },
+        {
+          "form": "bemängeln",
+          "lemma": "bemängeln",
+          "article": null,
+          "tr": "eleştirmek, kusur bulmak"
+        },
+        {
+          "form": "Hinweis",
+          "lemma": "Hinweis",
+          "article": "der",
+          "tr": "ipucu"
+        },
+        {
+          "form": "Beweis",
+          "lemma": "Beweis",
+          "article": "der",
+          "tr": "kanıt"
+        },
+        {
+          "form": "Betrug",
+          "lemma": "Betrug",
+          "article": "der",
+          "tr": "sahtekârlık"
+        },
+        {
+          "form": "Vorwürfe",
+          "lemma": "Vorwurf",
+          "article": "der",
+          "tr": "suçlama"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "etwas anzweifeln",
+          "article": null,
+          "tr": "şüphe duymak",
+          "example_de": "Ich zweifle die Zahlen an."
+        },
+        {
+          "de": "ein Hinweis",
+          "article": "der",
+          "tr": "ipucu",
+          "example_de": "Das ist nur ein Hinweis, kein Beweis."
+        },
+        {
+          "de": "einen Beweis liefern",
+          "article": null,
+          "tr": "kanıt sunmak",
+          "example_de": "Kannst du dafür einen Beweis liefern?"
+        },
+        {
+          "de": "Vorwürfe prüfen",
+          "article": null,
+          "tr": "suçlamaları incelemek",
+          "example_de": "Die Uni prüft die Vorwürfe."
+        },
+        {
+          "de": "angeblich",
+          "article": null,
+          "tr": "sözde, iddiaya göre",
+          "example_de": "Er hat angeblich nichts gewusst."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist laut Text ein Treffer der Analyse?",
+          "options": [
+            "Ein sicherer Beweis für Betrug",
+            "Ein Hinweis, der geprüft werden muss",
+            "Ein Preis für Forschung"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wie wurden die 500 Fälle gefunden?",
+          "options": [
+            "Durch eine KI-Prüfung von über einer Million Artikeln",
+            "Durch eine Umfrage unter Forschern",
+            "Durch eine Polizeiaktion",
+            "Durch Zufall in einer Bibliothek"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-google-30-treffer",
+      "category": "tech",
+      "title_de": "Google zeigt ohne Login nur noch 30 Treffer",
+      "summary_de": "Google zeigt Nutzern, die nicht eingeloggt sind, bei der Desktop-Suche nur noch maximal 30 Treffer an. Ab der vierten Ergebnisseite erscheint nichts mehr, stattdessen verlangt ein Hinweis eine Anmeldung, um zu bestätigen, dass ein Mensch sucht. Die mobile Version ohne Seitenaufteilung ist bisher nicht betroffen. Besonders trifft die Änderung Anbieter von SEO-Analysen wie Sistrix, die beobachten, wie Webseiten in den Ergebnissen abschneiden, sowie große Scraper, die Daten sammeln, auch für KI-Modelle. Sistrix vermutet, dass Google vor allem Konkurrenten wie ChatGPT den Zugriff auf den Suchindex erschweren will. Bing und DuckDuckGo haben ähnliche Beschränkungen laut dem Bericht bisher nicht eingeführt. Datenschutzbewusste Nutzer, die ohne Konto suchen, verlieren nun den Zugang zu weiteren Seiten. Für normale Nutzer ist es die erste Änderung dieser Art, die sie direkt spüren.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html",
+      "glossary": [
+        {
+          "form": "eingeloggt",
+          "lemma": "eingeloggt",
+          "article": null,
+          "tr": "giriş yapmış"
+        },
+        {
+          "form": "Treffer",
+          "lemma": "Treffer",
+          "article": "der",
+          "tr": "sonuç, isabet"
+        },
+        {
+          "form": "Ergebnisseite",
+          "lemma": "Ergebnisseite",
+          "article": "die",
+          "tr": "sonuç sayfası"
+        },
+        {
+          "form": "Hinweis",
+          "lemma": "Hinweis",
+          "article": "der",
+          "tr": "uyarı, not"
+        },
+        {
+          "form": "Anmeldung",
+          "lemma": "Anmeldung",
+          "article": "die",
+          "tr": "oturum açma, kayıt"
+        },
+        {
+          "form": "bestätigen",
+          "lemma": "bestätigen",
+          "article": null,
+          "tr": "doğrulamak"
+        },
+        {
+          "form": "Seitenaufteilung",
+          "lemma": "Seitenaufteilung",
+          "article": "die",
+          "tr": "sayfalama"
+        },
+        {
+          "form": "betroffen",
+          "lemma": "betroffen",
+          "article": null,
+          "tr": "etkilenmiş"
+        },
+        {
+          "form": "Anbieter",
+          "lemma": "Anbieter",
+          "article": "der",
+          "tr": "sağlayıcı"
+        },
+        {
+          "form": "abschneiden",
+          "lemma": "abschneiden",
+          "article": null,
+          "tr": "(sonuçta) başarılı/başarısız olmak"
+        },
+        {
+          "form": "Konkurrenten",
+          "lemma": "Konkurrent",
+          "article": "der",
+          "tr": "rakip"
+        },
+        {
+          "form": "Zugriff",
+          "lemma": "Zugriff",
+          "article": "der",
+          "tr": "erişim"
+        },
+        {
+          "form": "erschweren",
+          "lemma": "erschweren",
+          "article": null,
+          "tr": "zorlaştırmak"
+        },
+        {
+          "form": "Beschränkungen",
+          "lemma": "Beschränkung",
+          "article": "die",
+          "tr": "kısıtlama"
+        },
+        {
+          "form": "Datenschutzbewusste",
+          "lemma": "datenschutzbewusst",
+          "article": null,
+          "tr": "veri gizliliğine önem veren"
+        },
+        {
+          "form": "Zugang",
+          "lemma": "Zugang",
+          "article": "der",
+          "tr": "erişim, giriş"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "sich anmelden",
+          "article": null,
+          "tr": "giriş yapmak",
+          "example_de": "Du musst dich zuerst anmelden."
+        },
+        {
+          "de": "Zugriff auf etwas haben",
+          "article": null,
+          "tr": "bir şeye erişimi olmak",
+          "example_de": "Ich habe keinen Zugriff auf die Datei."
+        },
+        {
+          "de": "von etwas betroffen sein",
+          "article": null,
+          "tr": "etkilenmek",
+          "example_de": "Viele Nutzer sind von der Änderung betroffen."
+        },
+        {
+          "de": "Beschränkung",
+          "article": "die",
+          "tr": "kısıtlama",
+          "example_de": "Es gibt eine Beschränkung auf 30 Treffer."
+        },
+        {
+          "de": "Konkurrent",
+          "article": "der",
+          "tr": "rakip",
+          "example_de": "Der Konkurrent hat den Preis gesenkt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Ab welcher Seite sehen ausgeloggte Nutzer nichts mehr?",
+          "options": [
+            "Ab Seite 4",
+            "Ab Seite 10",
+            "Ab Seite 2"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wen betrifft die Änderung laut Text besonders?",
+          "options": [
+            "Nur Google-Mitarbeiter",
+            "Alle Bing-Nutzer",
+            "Nur Smartphone-Nutzer",
+            "Anbieter von SEO-Analysen und große Scraper"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-twingo-ncap",
+      "category": "tech",
+      "title_de": "Renault Twingo: nur zwei Sterne beim Euro-NCAP-Crashtest",
+      "summary_de": "Euro NCAP hat zum Jahresende sieben neue Elektro- und Hybridautos getestet, und ein Modell fällt deutlich aus der Reihe: Der Renault Twingo erhält nur zwei Sterne. Audi A2 e-tron, Hongqi EHS4, Jaecoo 8 und Leapmotor B03 schaffen dagegen fünf Sterne, Skoda Epiq und VW ID.Cross vier Sterne, mit optionalen Assistenzsystemen ebenfalls fünf. Beim Twingo wurden nur die gesetzlich vorgeschriebenen Assistenzsysteme eingebaut, deshalb sind die Werte bei Unfallvermeidung mit 43 Prozent und beim sicheren Fahren mit 33 Prozent niedrig. Ein Renault-Manager erklärte, man habe aktive Sicherheitstechnik bewusst weggelassen, um den Einstiegspreis niedrig zu halten. Bei einem Seitenaufpralltest des ADAC sprang außerdem eine hintere Tür auf. Der Twingo kostet in Deutschland ab 19.990 Euro. Der Test zeigt, wie eng Ausstattung und Preis zusammenhängen.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/17/renault-twingo-zwei-sterne-euro-ncap/",
+      "glossary": [
+        {
+          "form": "getestet",
+          "lemma": "testen",
+          "article": null,
+          "tr": "test etmek"
+        },
+        {
+          "form": "aus der Reihe",
+          "lemma": "Reihe",
+          "article": "die",
+          "tr": "diğerlerinden farklı"
+        },
+        {
+          "form": "optionalen",
+          "lemma": "optional",
+          "article": null,
+          "tr": "isteğe bağlı"
+        },
+        {
+          "form": "Assistenzsystemen",
+          "lemma": "Assistenzsystem",
+          "article": "das",
+          "tr": "sürücü destek sistemi"
+        },
+        {
+          "form": "vorgeschriebenen",
+          "lemma": "vorschreiben",
+          "article": null,
+          "tr": "zorunlu kılmak"
+        },
+        {
+          "form": "eingebaut",
+          "lemma": "einbauen",
+          "article": null,
+          "tr": "takmak, monte etmek"
+        },
+        {
+          "form": "Unfallvermeidung",
+          "lemma": "Unfallvermeidung",
+          "article": "die",
+          "tr": "kaza önleme"
+        },
+        {
+          "form": "bewusst",
+          "lemma": "bewusst",
+          "article": null,
+          "tr": "bilinçli olarak"
+        },
+        {
+          "form": "weggelassen",
+          "lemma": "weglassen",
+          "article": null,
+          "tr": "çıkarmak, koymamak"
+        },
+        {
+          "form": "Einstiegspreis",
+          "lemma": "Einstiegspreis",
+          "article": "der",
+          "tr": "başlangıç fiyatı"
+        },
+        {
+          "form": "Seitenaufpralltest",
+          "lemma": "Seitenaufpralltest",
+          "article": "der",
+          "tr": "yan çarpma testi"
+        },
+        {
+          "form": "sprang",
+          "lemma": "aufspringen",
+          "article": null,
+          "tr": "aniden açılmak"
+        },
+        {
+          "form": "Ausstattung",
+          "lemma": "Ausstattung",
+          "article": "die",
+          "tr": "donanım"
+        },
+        {
+          "form": "zusammenhängen",
+          "lemma": "zusammenhängen",
+          "article": null,
+          "tr": "ilişkili olmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "aus der Reihe fallen",
+          "article": null,
+          "tr": "diğerlerinden sıyrılmak",
+          "example_de": "Sein Ergebnis fällt aus der Reihe."
+        },
+        {
+          "de": "Sicherheitstechnik",
+          "article": "die",
+          "tr": "güvenlik teknolojisi",
+          "example_de": "Moderne Autos haben viel Sicherheitstechnik."
+        },
+        {
+          "de": "Einstiegspreis",
+          "article": "der",
+          "tr": "giriş fiyatı",
+          "example_de": "Der Einstiegspreis liegt bei 19.990 Euro."
+        },
+        {
+          "de": "einen Test bestehen",
+          "article": null,
+          "tr": "testi geçmek",
+          "example_de": "Das Auto hat den Test bestanden."
+        },
+        {
+          "de": "etwas weglassen",
+          "article": null,
+          "tr": "bir şeyi atlamak/çıkarmak",
+          "example_de": "Lass die Zwiebeln bitte weg."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele Sterne bekommt der Renault Twingo?",
+          "options": [
+            "Fünf",
+            "Zwei",
+            "Drei"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Warum sind die Assistenz-Werte beim Twingo niedrig?",
+          "options": [
+            "Zu kleine Reifen",
+            "Zu wenig Testfahrer",
+            "Nur gesetzliches Minimum an Assistenzsystemen",
+            "Zu hoher Preis"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-retrokonsole-skiva",
+      "category": "tech",
+      "title_de": "Vater baut Retrokonsole mit NFC-Karten und Zeitlimit",
+      "summary_de": "Simon Ewardsson, der bei dem KI-Unternehmen V7 arbeitet, hat sich eine eigene Retrokonsole namens Skiva gebaut. Er wollte Klassiker wie Ocarina of Time selbst wieder spielen und seinen Kindern einen einfachen Zugang ermöglichen. Im Inneren steckt ein Raspberry Pi 5, auf der Oberseite sitzen zwei NFC-Leser. Jedes Kind hat eine 3D-gedruckte Profilkarte, die den eigenen Spielstand lädt, und die Spiele werden durch gedruckte Spielmarken dargestellt. Legt man Karte und Spielmarke auf die Leser, startet das Spiel, und wer die Karte wegnimmt, speichert automatisch. Damit gibt es keine Diskussionen mehr über den nächsten Speicherpunkt. Eltern legen zudem ein tägliches Zeitlimit fest, nach dessen Ablauf sich die Konsole für den Rest des Tages nicht mehr benutzen lässt. Ein farbiger Ring zeigt die verbleibende Zeit an. Hardware und Druck kosteten zusammen etwa 250 Euro.",
+      "source_name": "t3n",
+      "source_url": "https://t3n.de/news/retrokonsole-moderne-features-vater-eigenbau-1779100/",
+      "glossary": [
+        {
+          "form": "Retrokonsole",
+          "lemma": "Retrokonsole",
+          "article": "die",
+          "tr": "retro konsol"
+        },
+        {
+          "form": "Klassiker",
+          "lemma": "Klassiker",
+          "article": "der",
+          "tr": "klasik (oyun)"
+        },
+        {
+          "form": "Zugang",
+          "lemma": "Zugang",
+          "article": "der",
+          "tr": "erişim"
+        },
+        {
+          "form": "ermöglichen",
+          "lemma": "ermöglichen",
+          "article": null,
+          "tr": "mümkün kılmak"
+        },
+        {
+          "form": "NFC-Leser",
+          "lemma": "NFC-Leser",
+          "article": "der",
+          "tr": "NFC okuyucu"
+        },
+        {
+          "form": "Profilkarte",
+          "lemma": "Profilkarte",
+          "article": "die",
+          "tr": "profil kartı"
+        },
+        {
+          "form": "Spielstand",
+          "lemma": "Spielstand",
+          "article": "der",
+          "tr": "oyun kaydı/durumu"
+        },
+        {
+          "form": "Spielmarken",
+          "lemma": "Spielmarke",
+          "article": "die",
+          "tr": "oyun jetonu"
+        },
+        {
+          "form": "dargestellt",
+          "lemma": "darstellen",
+          "article": null,
+          "tr": "temsil etmek"
+        },
+        {
+          "form": "speichert",
+          "lemma": "speichern",
+          "article": null,
+          "tr": "kaydetmek"
+        },
+        {
+          "form": "Speicherpunkt",
+          "lemma": "Speicherpunkt",
+          "article": "der",
+          "tr": "kayıt noktası"
+        },
+        {
+          "form": "Zeitlimit",
+          "lemma": "Zeitlimit",
+          "article": "das",
+          "tr": "süre sınırı"
+        },
+        {
+          "form": "Ablauf",
+          "lemma": "Ablauf",
+          "article": "der",
+          "tr": "bitiş, sona erme"
+        },
+        {
+          "form": "verbleibende",
+          "lemma": "verbleiben",
+          "article": null,
+          "tr": "kalan"
+        },
+        {
+          "form": "benutzen",
+          "lemma": "benutzen",
+          "article": null,
+          "tr": "kullanmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "den Spielstand speichern",
+          "article": null,
+          "tr": "oyunu kaydetmek",
+          "example_de": "Vergiss nicht, den Spielstand zu speichern!"
+        },
+        {
+          "de": "ein Zeitlimit festlegen",
+          "article": null,
+          "tr": "süre sınırı koymak",
+          "example_de": "Meine Eltern haben ein Zeitlimit festgelegt."
+        },
+        {
+          "de": "Zugang haben",
+          "article": null,
+          "tr": "erişimi olmak",
+          "example_de": "Hast du Zugang zum WLAN?"
+        },
+        {
+          "de": "verbleibende Zeit",
+          "article": "die",
+          "tr": "kalan süre",
+          "example_de": "Die verbleibende Zeit reicht noch für ein Match."
+        },
+        {
+          "de": "etwas ermöglichen",
+          "article": null,
+          "tr": "bir şeyi mümkün kılmak",
+          "example_de": "Das Stipendium ermöglicht mir das Studium."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was startet das Spiel bei Skiva?",
+          "options": [
+            "Ein Passwort",
+            "Ein Controller-Code",
+            "Ein Knopf",
+            "Profilkarte und Spielmarke auf den NFC-Lesern"
+          ],
+          "answer_index": 3
+        },
+        {
+          "question_de": "Was passiert, wenn das Zeitlimit abgelaufen ist?",
+          "options": [
+            "Die Konsole ist für den Tag gesperrt",
+            "Das Spiel läuft weiter",
+            "Die Eltern bekommen Geld",
+            "Alles wird gelöscht"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-marathon-starter-edition",
+      "category": "gaming",
+      "title_de": "Marathon bekommt 2027 eine kostenlose Starter Edition",
+      "summary_de": "Bungie plant eine kostenlose Starter Edition von Marathon, die im März 2027 mit dem Evolution-Update erscheinen soll. Damit können Spieler gratis mit Freunden spielen, Beute sammeln und viele Systeme des Spiels auf Tau Ceti IV ausprobieren; später lässt sich jederzeit auf die Vollversion wechseln. Wer das Spiel schon besitzt, muss nichts tun. Bisher kostet Marathon auf Steam 40 Euro, zuletzt war es kurzzeitig auf 20 Euro reduziert. Beim Start spielten mehr als 88.000 Menschen gleichzeitig, im August waren es laut SteamDB kaum noch 5.000. Ein Update und ein kostenloses Wochenende ließen die Zahl zeitweise wieder über 50.000 steigen. Welche Inhalte die kostenlose Version einschränkt, hat Bungie noch nicht verraten. Dass Mein-MMO darin den Versuch sieht, die Spielerbasis zu stabilisieren, ist eine Einschätzung der Redaktion und keine Aussage von Bungie.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/marathon-kostenlose-starter-edition/",
+      "glossary": [
+        {
+          "form": "Beute",
+          "lemma": "Beute",
+          "article": "die",
+          "tr": "ganimet, loot"
+        },
+        {
+          "form": "ausprobieren",
+          "lemma": "ausprobieren",
+          "article": null,
+          "tr": "denemek"
+        },
+        {
+          "form": "Vollversion",
+          "lemma": "Vollversion",
+          "article": "die",
+          "tr": "tam sürüm"
+        },
+        {
+          "form": "wechseln",
+          "lemma": "wechseln",
+          "article": null,
+          "tr": "geçmek, değiştirmek"
+        },
+        {
+          "form": "besitzt",
+          "lemma": "besitzen",
+          "article": null,
+          "tr": "sahip olmak"
+        },
+        {
+          "form": "kurzzeitig",
+          "lemma": "kurzzeitig",
+          "article": null,
+          "tr": "kısa süreliğine"
+        },
+        {
+          "form": "reduziert",
+          "lemma": "reduzieren",
+          "article": null,
+          "tr": "indirmek, düşürmek"
+        },
+        {
+          "form": "gleichzeitig",
+          "lemma": "gleichzeitig",
+          "article": null,
+          "tr": "aynı anda"
+        },
+        {
+          "form": "kaum",
+          "lemma": "kaum",
+          "article": null,
+          "tr": "neredeyse hiç, ancak"
+        },
+        {
+          "form": "zeitweise",
+          "lemma": "zeitweise",
+          "article": null,
+          "tr": "zaman zaman"
+        },
+        {
+          "form": "einschränkt",
+          "lemma": "einschränken",
+          "article": null,
+          "tr": "kısıtlamak"
+        },
+        {
+          "form": "verraten",
+          "lemma": "verraten",
+          "article": null,
+          "tr": "açıklamak, ele vermek"
+        },
+        {
+          "form": "Spielerbasis",
+          "lemma": "Spielerbasis",
+          "article": "die",
+          "tr": "oyuncu kitlesi"
+        },
+        {
+          "form": "stabilisieren",
+          "lemma": "stabilisieren",
+          "article": null,
+          "tr": "dengelemek"
+        },
+        {
+          "form": "Einschätzung",
+          "lemma": "Einschätzung",
+          "article": "die",
+          "tr": "değerlendirme"
+        },
+        {
+          "form": "Redaktion",
+          "lemma": "Redaktion",
+          "article": "die",
+          "tr": "yayın ekibi"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "auf die Vollversion wechseln",
+          "article": null,
+          "tr": "tam sürüme geçmek",
+          "example_de": "Ich wechsle bald auf die Vollversion."
+        },
+        {
+          "de": "gleichzeitig",
+          "article": null,
+          "tr": "aynı anda",
+          "example_de": "Wir können nicht gleichzeitig reden."
+        },
+        {
+          "de": "zeitweise",
+          "article": null,
+          "tr": "ara sıra",
+          "example_de": "Zeitweise war der Server überlastet."
+        },
+        {
+          "de": "eine Einschätzung",
+          "article": "die",
+          "tr": "değerlendirme",
+          "example_de": "Das ist nur meine persönliche Einschätzung."
+        },
+        {
+          "de": "etwas ausprobieren",
+          "article": null,
+          "tr": "denemek",
+          "example_de": "Probier das neue Spiel doch mal aus!"
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wann soll die Starter Edition erscheinen?",
+          "options": [
+            "Im März 2027",
+            "Im August 2026",
+            "Im Januar 2027"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was ist laut Text eine Einschätzung der Redaktion?",
+          "options": [
+            "Die Starter Edition könnte die Spielerbasis stabilisieren",
+            "Das Erscheinungsdatum",
+            "Die Spielerzahl im August",
+            "Der Steam-Preis"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-palfarm-romanzen",
+      "category": "gaming",
+      "title_de": "Palfarm: Romanzen ja, aber nicht mit Pals",
+      "summary_de": "Die Macher von Palworld, das Studio Pocketpair, arbeiten an einem Ableger namens Palfarm, einem gemütlichen Spiel zum Sammeln von Kreaturen. Im ersten Entwickler-Vlog im Dezember wurde gezeigt, dass man darin menschliche Figuren daten und sogar heiraten kann, darunter bekannte Gesichter aus Palworld und neue Charaktere. Ein Erscheinungsdatum nennt das Studio nicht, es sagt nur, die Entwicklung laufe gut. Viele Fans sind davon nicht begeistert, denn sie hatten sich Romanzen mit den Pals selbst gewünscht und nennen Lieblingskandidaten wie Sekhmet, Lovander und Katress. Sie erinnern an einen Aprilscherz von 2024: ein Dating-Spiel mit Pals, das so beliebt wurde, dass daraus ein echtes Steam-Projekt entstand. Ein Leser fand die Vorstellung dagegen verstörend und lehnt es ab, die Pals zu sexualisieren. Der Autor weist darauf hin, dass Pocketpair oft auf Wünsche der Community eingeht, und ausgeschlossen sind Pal-Romanzen in Palfarm nicht.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/palfarm-bringt-romazen-ins-palworld-universum-aber-nicht-mit-pals/",
+      "glossary": [
+        {
+          "form": "Ableger",
+          "lemma": "Ableger",
+          "article": "der",
+          "tr": "yan ürün, spin-off"
+        },
+        {
+          "form": "gemütlichen",
+          "lemma": "gemütlich",
+          "article": null,
+          "tr": "rahat, huzurlu"
+        },
+        {
+          "form": "Kreaturen",
+          "lemma": "Kreatur",
+          "article": "die",
+          "tr": "yaratık"
+        },
+        {
+          "form": "Entwickler-Vlog",
+          "lemma": "Entwickler-Vlog",
+          "article": "der",
+          "tr": "geliştirici vlog'u"
+        },
+        {
+          "form": "Figuren",
+          "lemma": "Figur",
+          "article": "die",
+          "tr": "karakter"
+        },
+        {
+          "form": "heiraten",
+          "lemma": "heiraten",
+          "article": null,
+          "tr": "evlenmek"
+        },
+        {
+          "form": "Erscheinungsdatum",
+          "lemma": "Erscheinungsdatum",
+          "article": "das",
+          "tr": "çıkış tarihi"
+        },
+        {
+          "form": "begeistert",
+          "lemma": "begeistert",
+          "article": null,
+          "tr": "heyecanlı, memnun"
+        },
+        {
+          "form": "Romanzen",
+          "lemma": "Romanze",
+          "article": "die",
+          "tr": "aşk ilişkisi"
+        },
+        {
+          "form": "Aprilscherz",
+          "lemma": "Aprilscherz",
+          "article": "der",
+          "tr": "1 Nisan şakası"
+        },
+        {
+          "form": "entstand",
+          "lemma": "entstehen",
+          "article": null,
+          "tr": "ortaya çıkmak"
+        },
+        {
+          "form": "verstörend",
+          "lemma": "verstörend",
+          "article": null,
+          "tr": "rahatsız edici"
+        },
+        {
+          "form": "Community",
+          "lemma": "Community",
+          "article": "die",
+          "tr": "topluluk"
+        },
+        {
+          "form": "eingeht",
+          "lemma": "eingehen",
+          "article": null,
+          "tr": "(isteklere) yanıt vermek"
+        },
+        {
+          "form": "ausgeschlossen",
+          "lemma": "ausschließen",
+          "article": null,
+          "tr": "hariç tutmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "ein Ableger",
+          "article": "der",
+          "tr": "yan oyun/ürün",
+          "example_de": "Das Spiel hat einen neuen Ableger bekommen."
+        },
+        {
+          "de": "auf Wünsche eingehen",
+          "article": null,
+          "tr": "isteklere yanıt vermek",
+          "example_de": "Der Support geht auf Wünsche der Spieler ein."
+        },
+        {
+          "de": "begeistert sein",
+          "article": null,
+          "tr": "heyecanlı olmak",
+          "example_de": "Ich bin von dem Trailer begeistert."
+        },
+        {
+          "de": "das Erscheinungsdatum",
+          "article": "das",
+          "tr": "çıkış tarihi",
+          "example_de": "Das Erscheinungsdatum ist noch unbekannt."
+        },
+        {
+          "de": "heiraten",
+          "article": null,
+          "tr": "evlenmek",
+          "example_de": "Im Spiel kann man heiraten."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist Palfarm?",
+          "options": [
+            "Ein Rennspiel",
+            "Ein Shooter",
+            "Ein gemütlicher Ableger von Palworld"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was wünschen sich viele Fans?",
+          "options": [
+            "Ein früheres Erscheinungsdatum",
+            "Weniger Figuren",
+            "Mehr Waffen",
+            "Romanzen mit den Pals selbst"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-warhammer-mutter",
+      "category": "gaming",
+      "title_de": "Mutter rettet Warhammer-Armee nach Hundeattacke",
+      "summary_de": "Ein Warhammer-Fan hat auf Reddit erzählt, dass ein Hund seine Grey-Knights-Armee angegriffen hat und mehrere Miniaturen dabei kaputtgegangen sind. Seine Mutter war über die Feiertage zu Besuch, sah den Schaden und beschloss, die Figuren zu reparieren. Sie klebte sie wieder zusammen und hatte nach eigener Aussage riesigen Spaß dabei. Weil einige Teile nicht an der vorgesehenen Stelle saßen, entstanden zufällig ganz neue Varianten, was die Community Kitbashing nennt. Der Sohn will die Figuren genau so behalten, weil sie später eine schöne Erinnerung sein werden. Besonders beliebt war ein Großmeister, der nun einen Hammer in Form eines Buches trägt. Die Kommentare fielen warm aus, manche Leser schrieben, sie wären neidisch auf einen solchen Moment mit den eigenen Eltern. Der Bericht von Mein-MMO versteht die Geschichte als schönes Beispiel dafür, wie Familie ein Hobby unterstützen kann.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/mutter-rettet-warhammer-armee-des-sohnes/",
+      "glossary": [
+        {
+          "form": "Armee",
+          "lemma": "Armee",
+          "article": "die",
+          "tr": "ordu"
+        },
+        {
+          "form": "angegriffen",
+          "lemma": "angreifen",
+          "article": null,
+          "tr": "saldırmak"
+        },
+        {
+          "form": "Miniaturen",
+          "lemma": "Miniatur",
+          "article": "die",
+          "tr": "minyatür figür"
+        },
+        {
+          "form": "kaputtgegangen",
+          "lemma": "kaputtgehen",
+          "article": null,
+          "tr": "bozulmak, kırılmak"
+        },
+        {
+          "form": "Feiertage",
+          "lemma": "Feiertag",
+          "article": "der",
+          "tr": "tatil günleri"
+        },
+        {
+          "form": "Schaden",
+          "lemma": "Schaden",
+          "article": "der",
+          "tr": "hasar"
+        },
+        {
+          "form": "reparieren",
+          "lemma": "reparieren",
+          "article": null,
+          "tr": "onarmak"
+        },
+        {
+          "form": "klebte",
+          "lemma": "zusammenkleben",
+          "article": null,
+          "tr": "yapıştırmak"
+        },
+        {
+          "form": "vorgesehenen",
+          "lemma": "vorsehen",
+          "article": null,
+          "tr": "öngörülen"
+        },
+        {
+          "form": "zufällig",
+          "lemma": "zufällig",
+          "article": null,
+          "tr": "tesadüfen"
+        },
+        {
+          "form": "Varianten",
+          "lemma": "Variante",
+          "article": "die",
+          "tr": "varyant"
+        },
+        {
+          "form": "behalten",
+          "lemma": "behalten",
+          "article": null,
+          "tr": "saklamak, korumak"
+        },
+        {
+          "form": "Erinnerung",
+          "lemma": "Erinnerung",
+          "article": "die",
+          "tr": "anı"
+        },
+        {
+          "form": "beliebt",
+          "lemma": "beliebt",
+          "article": null,
+          "tr": "sevilen"
+        },
+        {
+          "form": "neidisch",
+          "lemma": "neidisch",
+          "article": null,
+          "tr": "kıskanç"
+        },
+        {
+          "form": "unterstützen",
+          "lemma": "unterstützen",
+          "article": null,
+          "tr": "desteklemek"
+        },
+        {
+          "form": "Hobby",
+          "lemma": "Hobby",
+          "article": "das",
+          "tr": "hobi"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Spaß an etwas haben",
+          "article": null,
+          "tr": "bir şeyden keyif almak",
+          "example_de": "Ich habe viel Spaß am Basteln."
+        },
+        {
+          "de": "einen Schaden reparieren",
+          "article": null,
+          "tr": "hasarı onarmak",
+          "example_de": "Der Handwerker repariert den Schaden."
+        },
+        {
+          "de": "neidisch auf jemanden sein",
+          "article": null,
+          "tr": "birini kıskanmak",
+          "example_de": "Ich bin neidisch auf deinen Urlaub."
+        },
+        {
+          "de": "eine schöne Erinnerung",
+          "article": "die",
+          "tr": "güzel bir anı",
+          "example_de": "Das Konzert bleibt eine schöne Erinnerung."
+        },
+        {
+          "de": "ein Hobby unterstützen",
+          "article": null,
+          "tr": "hobiyi desteklemek",
+          "example_de": "Meine Eltern unterstützen mein Hobby."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist mit den Figuren passiert?",
+          "options": [
+            "Sie wurden verkauft",
+            "Ein Hund hat sie beschädigt",
+            "Sie wurden gestohlen"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Warum behält der Sohn die Figuren so?",
+          "options": [
+            "Er mag den Hund nicht",
+            "Sie sind besonders wertvoll",
+            "Sie sind später eine schöne Erinnerung",
+            "Er hat keinen Kleber"
+          ],
+          "answer_index": 2
+        }
+      ]
+    }
+  ]
+}

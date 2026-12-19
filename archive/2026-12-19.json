@@ -1,0 +1,1590 @@
+{
+  "date": "2026-12-19",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Oktopusse haben drei Herzen: Zwei pumpen das Blut durch die Kiemen, das dritte versorgt den übrigen Körper.",
+      "tr": "Ahtapotların üç kalbi vardır: İkisi kanı solungaçlara pompalar, üçüncüsü vücudun geri kalanını besler.",
+      "source_url": "https://de.wikipedia.org/wiki/Kraken"
+    },
+    {
+      "de": "Der Eiffelturm besteht aus Eisen und dehnt sich bei Hitze aus, sodass er im Sommer um bis zu etwa 15 Zentimeter höher werden kann.",
+      "tr": "Eyfel Kulesi demirden yapılmıştır ve sıcakta genleşir; bu yüzden yazın yaklaşık 15 santimetreye kadar yükselebilir.",
+      "source_url": "https://de.wikipedia.org/wiki/Eiffelturm"
+    },
+    {
+      "de": "Istanbul liegt auf zwei Kontinenten, denn der Bosporus trennt den europäischen vom asiatischen Teil der Stadt.",
+      "tr": "İstanbul iki kıtada yer alır, çünkü Boğaz şehrin Avrupa ve Asya yakalarını birbirinden ayırır.",
+      "source_url": "https://de.wikipedia.org/wiki/Istanbul"
+    }
+  ],
+  "idiom": {
+    "de": "Auf dem Schlauch stehen.",
+    "meaning_tr": "Bir şeyi çabuk kavrayamamak, anlamamak; kafası basmamak.",
+    "literal_tr": "Hortumun üzerinde durmak.",
+    "equivalent_tr": "Kafası basmamak",
+    "example_de": "Tut mir leid, ich stehe gerade total auf dem Schlauch – kannst du die Aufgabe bitte noch einmal erklären?",
+    "example_tr": "Üzgünüm, şu an kafam hiç basmıyor; ödevi bir kez daha açıklar mısın?"
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "Viele Menschen glauben, dass Multitasking sie produktiver macht. Tatsächlich wechselt das Gehirn bei mehreren Aufgaben jedoch nur schnell zwischen ihnen, und jeder Wechsel kostet Zeit und Konzentration. Wer also gleichzeitig Mails beantwortet und telefoniert, macht meist mehr Fehler. Das heißt allerdings nicht, dass man nie zwei Dinge zugleich tun kann, etwa Musik hören und Wäsche falten.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Multitasking funktioniert bei einfachen Tätigkeiten immer besser als bei komplexen.",
+        "Gleichzeitiges Arbeiten wirkt effizient, belastet aber das Gehirn und führt bei anspruchsvollen Aufgaben oft zu Fehlern.",
+        "Das Gehirn kann mehrere Aufgaben parallel bearbeiten, braucht dafür aber mehr Zeit.",
+        "Wer Fehler vermeiden will, sollte grundsätzlich nur eine Sache auf einmal tun."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Metin, Multitasking'in verimli göründüğünü ama aslında hızlı görev değiştirme olduğunu ve hataya yol açtığını anlatır; doğru cevap B. A metinde yok, C 'paralel' diyerek metne ters düşer, D 'grundsätzlich' ile aşırı genelleme yapar ve son cümleyle çelişir."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "Die Stadtbibliothek hat im vergangenen Jahr ihre Öffnungszeiten verlängert und bietet nun auch sonntags Lernplätze an. Zwar nutzen viele Studierende das Angebot, doch ein Teil der älteren Besucher beschwert sich über den Lärm. Die Leitung will deshalb im Frühjahr einen ruhigen Bereich einrichten. Die Kosten dafür trägt die Stadt.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Die Bibliothek ist heute länger geöffnet als vor einem Jahr.",
+        "Die Stadt finanziert den geplanten ruhigen Bereich.",
+        "Ein Teil der Besucher ist mit der Geräuschkulisse nicht zufrieden.",
+        "Die Stadt hat Sonntagsöffnungen eingeführt, weil Studierende dies gefordert hatten."
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Metin, Pazar günü çalışma alanlarının öğrenci talebiyle açıldığını söylemez; bu çıkarım metinde yoktur (D). A (uzatılan saatler), B (son cümle) ve C (gürültü şikâyeti) doğrudan metne dayanır; D en çekici seçenektir çünkü öğrenci kullanımından yola çıkarak makul görünür ama gerekçe verilmemiştir."
+    },
+    {
+      "type": "anlam",
+      "text_de": "Beim Schach gilt der Läufer als wertvoller als der Bauer, doch im Endspiel kann ein einzelner Bauer das Spiel entscheiden. Erreicht er nämlich die letzte Reihe, darf er sich in eine Dame verwandeln. Deshalb opfern erfahrene Spieler manchmal eine starke Figur, um einen Bauern durchzubringen. Anfänger unterschätzen diese Möglichkeit häufig.",
+      "question_de": "Was ist mit „einen Bauern durchzubringen“ gemeint?",
+      "options": [
+        "den Bauern bis zur gegnerischen Grundreihe zu führen",
+        "den Bauern vor dem Schlagen durch den Gegner zu schützen",
+        "den Bauern gegen eine wertvollere Figur zu tauschen",
+        "den Bauern im Endspiel möglichst lange stehen zu lassen"
+      ],
+      "answer_index": 0,
+      "explanation_tr": "Metne göre piyon son sıraya ulaşırsa vezire dönüşür; 'durchbringen' bu yüzden son sıraya ulaştırmak demektir (A). B sadece korumak anlamına gelir ama hedef terfi; C takas hedefi değildir."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Immer mehr Städte testen, den Lieferverkehr in der Innenstadt auf Lastenräder zu verlagern. Befürworter verweisen auf weniger Lärm und Abgase. ___ Kritiker geben zu bedenken, dass schwere oder sperrige Waren damit nicht zu transportieren sind.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Daher werden Lastenräder bald alle Lieferwagen ersetzen.",
+        "Dennoch gibt es in keiner Stadt ein solches Projekt.",
+        "Außerdem sparen die Fahrzeuge Parkplätze und sind oft schneller im Stau.",
+        "Deshalb lehnen alle Händler die Idee ab."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Boşluk, avantajları sıralayan cümleyi tamamlamalı ve sonraki 'Kritiker' cümlesiyle karşıtlık kurmalı; C ek bir avantaj ekler (doğru). A aşırı genelleme, B ilk cümleyle çelişir, D ise 'alle' ile metinde olmayan bir iddiadır."
+    },
+    {
+      "type": "tutum",
+      "text_de": "Wer nach dem Aufstehen sofort zum Smartphone greift, startet den Tag mit Eindrücken, die er nicht selbst gewählt hat. Zwar erscheint der kurze Blick auf Nachrichten harmlos, doch er lenkt die Aufmerksamkeit auf fremde Themen. Manche Schlafforscher raten daher, die erste halbe Stunde bewusst offline zu bleiben. Ob das tatsächlich die Laune verbessert, ist wissenschaftlich allerdings noch nicht eindeutig geklärt.",
+      "question_de": "Welche Haltung vertritt der Autor?",
+      "options": [
+        "Er lehnt Smartphones am Morgen entschieden ab.",
+        "Er ist überzeugt, dass Offline-Zeit die Laune sicher verbessert.",
+        "Er macht sich über Schlafforscher lustig.",
+        "Er ist vorsichtig skeptisch und weist auf offene Fragen hin."
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Yazar sorunu ciddiye alır ama son cümlede kanıtın net olmadığını söyler: temkinli ve ölçülü (D). A 'entschieden' fazla güçlü; B son cümleyle çelişir; C hiç ima edilmez."
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-19-mobilitaetsstation-golzheim",
+      "category": "nrw",
+      "title_de": "Neue Mobilitätsstation in Golzheim eröffnet",
+      "summary_de": "In Düsseldorf-Golzheim ist an der Ecke Rolandstraße und Schwerinstraße die 38. Mobilitätsstation der Stadt in Betrieb gegangen. Sie bündelt mehrere Angebote an einem Ort: Es gibt eine Fahrradstation mit zwölf Stellplätzen, 22 Bügel und eine Reparatur- und Luftpumpenstation. Außerdem sind zwei Stellplätze für Carsharing-Autos sowie eine Fläche für Leihräder und E-Scooter vorgesehen. Die Kreuzung wurde umgebaut, sodass Fußgänger die Straßen nun auf allen vier Seiten leichter überqueren können. Dazu kommen neue Sitzgelegenheiten und zwei frisch gepflanzte Bäume. Die Gesamtkosten liegen bei rund 439.000 Euro, wobei das Land Nordrhein-Westfalen bis zu 240.000 Euro beisteuert. Das Projekt gehört zu einem Programm für die Stadtteile Pempelfort, Derendorf und Golzheim.",
+      "source_name": "StreamD (nach Mitteilung der Stadt Düsseldorf)",
+      "source_url": "https://streamd.de/duesseldorf-golzheim-neue-mobilitaetsstation-an-der-rolandstrasse/",
+      "glossary": [
+        {
+          "form": "Mobilitätsstation",
+          "lemma": "Mobilitätsstation",
+          "article": "die",
+          "tr": "Verkehrsknotenpunkt mit mehreren Angeboten"
+        },
+        {
+          "form": "bündelt",
+          "lemma": "bündeln",
+          "article": null,
+          "tr": "bündeln, zusammenfassen"
+        },
+        {
+          "form": "Stellplätzen",
+          "lemma": "Stellplatz",
+          "article": "der",
+          "tr": "Stellplatz"
+        },
+        {
+          "form": "Bügel",
+          "lemma": "Bügel",
+          "article": "der",
+          "tr": "Fahrradbügel (Anlehnbügel)"
+        },
+        {
+          "form": "Reparatur-",
+          "lemma": "Reparatur",
+          "article": "die",
+          "tr": "Reparatur"
+        },
+        {
+          "form": "Carsharing-Autos",
+          "lemma": "Carsharing-Auto",
+          "article": "das",
+          "tr": "Carsharing-Fahrzeug"
+        },
+        {
+          "form": "Leihräder",
+          "lemma": "Leihrad",
+          "article": "das",
+          "tr": "Leihfahrrad"
+        },
+        {
+          "form": "umgebaut",
+          "lemma": "umbauen",
+          "article": null,
+          "tr": "umbauen"
+        },
+        {
+          "form": "überqueren",
+          "lemma": "überqueren",
+          "article": null,
+          "tr": "überqueren"
+        },
+        {
+          "form": "Sitzgelegenheiten",
+          "lemma": "Sitzgelegenheit",
+          "article": "die",
+          "tr": "Sitzgelegenheit"
+        },
+        {
+          "form": "frisch gepflanzte",
+          "lemma": "pflanzen",
+          "article": null,
+          "tr": "frisch gepflanzt"
+        },
+        {
+          "form": "Gesamtkosten",
+          "lemma": "Gesamtkosten",
+          "article": "die",
+          "tr": "Gesamtkosten"
+        },
+        {
+          "form": "beisteuert",
+          "lemma": "beisteuern",
+          "article": null,
+          "tr": "(finanziell) beisteuern"
+        },
+        {
+          "form": "Stadtteile",
+          "lemma": "Stadtteil",
+          "article": "der",
+          "tr": "Stadtteil, Viertel"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "in Betrieb gehen",
+          "article": null,
+          "tr": "hizmete girmek",
+          "example_de": "Die neue Straßenbahnlinie geht nächsten Monat in Betrieb."
+        },
+        {
+          "de": "etwas beisteuern",
+          "article": null,
+          "tr": "katkıda bulunmak",
+          "example_de": "Jeder von uns steuert zehn Euro zum Geschenk bei."
+        },
+        {
+          "de": "der Stellplatz",
+          "article": "der",
+          "tr": "park/yer yeri",
+          "example_de": "Hier gibt es leider keinen freien Stellplatz für mein Fahrrad."
+        },
+        {
+          "de": "die Kreuzung",
+          "article": "die",
+          "tr": "kavşak",
+          "example_de": "An der Kreuzung musst du links abbiegen."
+        },
+        {
+          "de": "zur Verfügung stehen",
+          "article": null,
+          "tr": "kullanıma açık olmak",
+          "example_de": "In der Bibliothek stehen kostenlose Laptops zur Verfügung."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Die wievielte Mobilitätsstation ist die neue Station in Golzheim?",
+          "options": [
+            "Die 22.",
+            "Die 38.",
+            "Die 12.",
+            "Die 240."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „beisteuern“?",
+          "options": [
+            "etwas zurückgeben",
+            "einen Beitrag leisten",
+            "etwas verbieten"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-duesseldorf-advent-verkehr",
+      "category": "nrw",
+      "title_de": "Düsseldorf im Advent: volle Innenstadt und Staus",
+      "summary_de": "Am Samstag vor dem dritten Advent war die Düsseldorfer Innenstadt sehr gut besucht. Nach Angaben der Polizei waren die Einkaufsstraßen und Weihnachtsmärkte schon am Vormittag voll. Weil immer mehr Menschen in die Stadt strömten, mussten Verkehrsmaßnahmen ergriffen werden. Der Rheinufertunnel wurde zeitweise gesperrt, und auf wichtigen Straßen bildeten sich Staus. Am selben Tag fanden außerdem mehrere angemeldete Versammlungen statt, die nach Polizeiangaben friedlich verliefen. Die meisten Sperrungen wurden am Nachmittag wieder aufgehoben. Besucher sollen möglichst mit Bus und Bahn anreisen, die Märkte in der Innenstadt sind noch bis zum 30. Dezember geöffnet.",
+      "source_name": "StreamD (nach Polizei Düsseldorf)",
+      "source_url": "https://streamd.de/duesseldorf-dritter-advent-weihnachtsmarkt-verkehr-2026/",
+      "glossary": [
+        {
+          "form": "Innenstadt",
+          "lemma": "Innenstadt",
+          "article": "die",
+          "tr": "şehir merkezi"
+        },
+        {
+          "form": "Einkaufsstraßen",
+          "lemma": "Einkaufsstraße",
+          "article": "die",
+          "tr": "alışveriş caddesi"
+        },
+        {
+          "form": "strömten",
+          "lemma": "strömen",
+          "article": null,
+          "tr": "akın etmek"
+        },
+        {
+          "form": "Verkehrsmaßnahmen",
+          "lemma": "Verkehrsmaßnahme",
+          "article": "die",
+          "tr": "trafik önlemi"
+        },
+        {
+          "form": "ergriffen",
+          "lemma": "ergreifen",
+          "article": null,
+          "tr": "(önlem) almak"
+        },
+        {
+          "form": "zeitweise",
+          "lemma": "zeitweise",
+          "article": null,
+          "tr": "geçici olarak"
+        },
+        {
+          "form": "gesperrt",
+          "lemma": "sperren",
+          "article": null,
+          "tr": "kapatmak"
+        },
+        {
+          "form": "bildeten",
+          "lemma": "bilden",
+          "article": null,
+          "tr": "oluşmak"
+        },
+        {
+          "form": "angemeldete",
+          "lemma": "anmelden",
+          "article": null,
+          "tr": "kayıtlı, bildirilmiş"
+        },
+        {
+          "form": "Versammlungen",
+          "lemma": "Versammlung",
+          "article": "die",
+          "tr": "toplantı, gösteri"
+        },
+        {
+          "form": "friedlich",
+          "lemma": "friedlich",
+          "article": null,
+          "tr": "barışçıl"
+        },
+        {
+          "form": "Sperrungen",
+          "lemma": "Sperrung",
+          "article": "die",
+          "tr": "yol kapatma"
+        },
+        {
+          "form": "aufgehoben",
+          "lemma": "aufheben",
+          "article": null,
+          "tr": "kaldırmak"
+        },
+        {
+          "form": "anreisen",
+          "lemma": "anreisen",
+          "article": null,
+          "tr": "(bir yere) gelmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Maßnahmen ergreifen",
+          "article": null,
+          "tr": "önlem almak",
+          "example_de": "Die Stadt ergreift Maßnahmen gegen den Lärm."
+        },
+        {
+          "de": "einen Stau bilden",
+          "article": null,
+          "tr": "trafik sıkışıklığı oluşmak",
+          "example_de": "Bei Regen bilden sich auf der A46 oft lange Staus."
+        },
+        {
+          "de": "die Sperrung",
+          "article": "die",
+          "tr": "kapatma",
+          "example_de": "Wegen der Sperrung brauche ich eine halbe Stunde länger."
+        },
+        {
+          "de": "anreisen",
+          "article": null,
+          "tr": "gelmek (yolculukla)",
+          "example_de": "Wir reisen am Freitagabend mit dem Zug an."
+        },
+        {
+          "de": "friedlich verlaufen",
+          "article": null,
+          "tr": "sakin geçmek",
+          "example_de": "Das Fest ist friedlich verlaufen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was passierte mit dem Rheinufertunnel?",
+          "options": [
+            "Er wurde zeitweise gesperrt.",
+            "Er wurde neu eröffnet.",
+            "Er wurde abgerissen."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wie verliefen die Versammlungen laut Polizei?",
+          "options": [
+            "gewalttätig",
+            "friedlich",
+            "gar nicht",
+            "unklar"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-pelham-kraftwerk-sampling",
+      "category": "de",
+      "title_de": "Pelham und Kraftwerk: Sampling-Streit geht weiter",
+      "summary_de": "Seit über 25 Jahren streiten sich der Musikproduzent Moses Pelham und die Band Kraftwerk vor Gericht um eine Rhythmussequenz von nur zwei Sekunden. Pelham hatte 1997 einen Teil des Kraftwerk-Stücks „Metall auf Metall“ von 1977 digital kopiert und in dem Song „Nur mir“ als Schleife verwendet. Weil sich die Rechtslage im Lauf der Jahre veränderte, entschieden die Gerichte für drei Zeiträume getrennt. Im November 2026 nahm das Bundesverfassungsgericht eine Verfassungsbeschwerde nicht an, weil sie formal nicht ausreichend begründet gewesen sei. Pelhams Anwalt kritisiert diese Strenge, will den Fall nun aber vor den Europäischen Gerichtshof für Menschenrechte bringen. Er findet es schwer erklärbar, dass dieselbe Aufnahme 1997 erlaubt, später verboten und heute wieder zulässig sein soll. Im Kern geht es um die Frage, wie weit künstlerische Freiheit reicht und wo das Urheberrecht beginnt.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Metall-auf-Metall-Pelham-gibt-Sampling-Streit-mit-Kraftwerk-nicht-auf-11566241.html",
+      "glossary": [
+        {
+          "form": "Rhythmussequenz",
+          "lemma": "Rhythmussequenz",
+          "article": "die",
+          "tr": "ritim dizisi"
+        },
+        {
+          "form": "Schleife",
+          "lemma": "Schleife",
+          "article": "die",
+          "tr": "döngü"
+        },
+        {
+          "form": "Rechtslage",
+          "lemma": "Rechtslage",
+          "article": "die",
+          "tr": "hukuki durum"
+        },
+        {
+          "form": "Zeiträume",
+          "lemma": "Zeitraum",
+          "article": "der",
+          "tr": "zaman dilimi"
+        },
+        {
+          "form": "Verfassungsbeschwerde",
+          "lemma": "Verfassungsbeschwerde",
+          "article": "die",
+          "tr": "anayasa şikâyeti"
+        },
+        {
+          "form": "formal",
+          "lemma": "formal",
+          "article": null,
+          "tr": "şekli olarak"
+        },
+        {
+          "form": "begründet",
+          "lemma": "begründen",
+          "article": null,
+          "tr": "gerekçelendirmek"
+        },
+        {
+          "form": "Strenge",
+          "lemma": "Strenge",
+          "article": "die",
+          "tr": "katılık"
+        },
+        {
+          "form": "Menschenrechte",
+          "lemma": "Menschenrecht",
+          "article": "das",
+          "tr": "insan hakları"
+        },
+        {
+          "form": "Aufnahme",
+          "lemma": "Aufnahme",
+          "article": "die",
+          "tr": "kayıt"
+        },
+        {
+          "form": "zulässig",
+          "lemma": "zulässig",
+          "article": null,
+          "tr": "izin verilen"
+        },
+        {
+          "form": "Kern",
+          "lemma": "Kern",
+          "article": "der",
+          "tr": "öz, esas"
+        },
+        {
+          "form": "künstlerische",
+          "lemma": "künstlerisch",
+          "article": null,
+          "tr": "sanatsal"
+        },
+        {
+          "form": "Urheberrecht",
+          "lemma": "Urheberrecht",
+          "article": "das",
+          "tr": "telif hakkı"
+        },
+        {
+          "form": "kritisiert",
+          "lemma": "kritisieren",
+          "article": null,
+          "tr": "eleştirmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "vor Gericht streiten",
+          "article": null,
+          "tr": "mahkemede çekişmek",
+          "example_de": "Die Nachbarn streiten seit Jahren vor Gericht."
+        },
+        {
+          "de": "das Urheberrecht",
+          "article": "das",
+          "tr": "telif hakkı",
+          "example_de": "Das Urheberrecht schützt Musik und Texte."
+        },
+        {
+          "de": "eine Beschwerde einlegen",
+          "article": null,
+          "tr": "itiraz/şikâyet sunmak",
+          "example_de": "Er legte Beschwerde gegen den Bescheid ein."
+        },
+        {
+          "de": "im Kern",
+          "article": null,
+          "tr": "özünde",
+          "example_de": "Im Kern geht es um Fairness."
+        },
+        {
+          "de": "zulässig sein",
+          "article": null,
+          "tr": "izinli olmak",
+          "example_de": "Handys sind in der Prüfung nicht zulässig."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie lang ist die umstrittene Sequenz?",
+          "options": [
+            "zwei Sekunden",
+            "zwei Minuten",
+            "25 Sekunden",
+            "zwei Stunden"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wohin will Pelham den Fall jetzt bringen?",
+          "options": [
+            "zum Bundesgerichtshof",
+            "zum Europäischen Gerichtshof für Menschenrechte",
+            "vor ein Schiedsgericht"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-spielsperre-gebrauchte-cpu",
+      "category": "de",
+      "title_de": "Spielsperre durch gebrauchte CPU: Reddit-Story war erfunden",
+      "summary_de": "Im September ging ein Reddit-Beitrag um die Welt, in dem es hieß, ein Valorant-Spieler sei wegen eines gebrauchten Prozessors gesperrt worden. Der Chip habe zuvor einem Cheater gehört, und der Anti-Cheat-Schutz habe ihn im neuen PC wiedererkannt. Inzwischen hat der Verfasser zugegeben, die Geschichte erfunden zu haben, und heise räumt ein, die Behauptung hätte sorgfältiger geprüft werden müssen. Riot bestritt nur Details: Eine Hardware-Sperre dauere höchstens vier Monate und gelte nur für das Spiel, in dem betrogen wurde. Technisch möglich wäre so etwas dennoch, da der Schutz tief im Windows-System läuft. Moderne Prozessoren haben zwar keine auslesbare Seriennummer, doch jeder Chip verhält sich minimal anders. Wer gebrauchte Hardware kauft, sollte das Risiko deshalb zumindest im Hinterkopf behalten.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Spielsperre-durch-gebrauchte-CPU-So-nicht-passiert-aber-trotzdem-moeglich-11566193.html",
+      "glossary": [
+        {
+          "form": "Prozessors",
+          "lemma": "Prozessor",
+          "article": "der",
+          "tr": "işlemci"
+        },
+        {
+          "form": "gesperrt",
+          "lemma": "sperren",
+          "article": null,
+          "tr": "(hesabı) engellemek"
+        },
+        {
+          "form": "Anti-Cheat-Schutz",
+          "lemma": "Anti-Cheat-Schutz",
+          "article": "der",
+          "tr": "hile önleme koruması"
+        },
+        {
+          "form": "wiedererkannt",
+          "lemma": "wiedererkennen",
+          "article": null,
+          "tr": "yeniden tanımak"
+        },
+        {
+          "form": "Verfasser",
+          "lemma": "Verfasser",
+          "article": "der",
+          "tr": "yazar"
+        },
+        {
+          "form": "erfunden",
+          "lemma": "erfinden",
+          "article": null,
+          "tr": "uydurmak"
+        },
+        {
+          "form": "räumt",
+          "lemma": "einräumen",
+          "article": null,
+          "tr": "kabul etmek (räumt … ein)"
+        },
+        {
+          "form": "sorgfältiger",
+          "lemma": "sorgfältig",
+          "article": null,
+          "tr": "daha özenli"
+        },
+        {
+          "form": "bestritt",
+          "lemma": "bestreiten",
+          "article": null,
+          "tr": "reddetmek, itiraz etmek"
+        },
+        {
+          "form": "Details",
+          "lemma": "Detail",
+          "article": "das",
+          "tr": "ayrıntı"
+        },
+        {
+          "form": "betrogen",
+          "lemma": "betrügen",
+          "article": null,
+          "tr": "hile yapmak"
+        },
+        {
+          "form": "auslesbare",
+          "lemma": "auslesbar",
+          "article": null,
+          "tr": "okunabilir"
+        },
+        {
+          "form": "Seriennummer",
+          "lemma": "Seriennummer",
+          "article": "die",
+          "tr": "seri numarası"
+        },
+        {
+          "form": "minimal",
+          "lemma": "minimal",
+          "article": null,
+          "tr": "çok az"
+        },
+        {
+          "form": "Hinterkopf",
+          "lemma": "Hinterkopf",
+          "article": "der",
+          "tr": "kafanın arkası"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "etwas im Hinterkopf behalten",
+          "article": null,
+          "tr": "aklında tutmak",
+          "example_de": "Behalte im Hinterkopf, dass der Laden früh schließt."
+        },
+        {
+          "de": "etwas zugeben",
+          "article": null,
+          "tr": "itiraf etmek",
+          "example_de": "Er gab zu, die Geschichte erfunden zu haben."
+        },
+        {
+          "de": "gebraucht kaufen",
+          "article": null,
+          "tr": "ikinci el almak",
+          "example_de": "Ich habe meine Grafikkarte gebraucht gekauft."
+        },
+        {
+          "de": "der Cheater",
+          "article": "der",
+          "tr": "hileci",
+          "example_de": "Im Ranked-Modus trifft man leider manchmal auf Cheater."
+        },
+        {
+          "de": "die Behauptung",
+          "article": "die",
+          "tr": "iddia",
+          "example_de": "Die Behauptung stellte sich als falsch heraus."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was gab der Verfasser des Reddit-Beitrags zu?",
+          "options": [
+            "Die Geschichte war erfunden.",
+            "Er hatte gecheatet.",
+            "Er hat Riot verklagt."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wie lange dauert laut Riot eine Hardware-Sperre höchstens?",
+          "options": [
+            "einen Monat",
+            "vier Monate",
+            "ein Jahr",
+            "für immer"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-gluehende-gurke",
+      "category": "de",
+      "title_de": "Warum die Gurke glüht: Ein Physiker sucht die Erklärung",
+      "summary_de": "In vielen Schulen und Universitäten gehört die leuchtende Gurke zu den beliebtesten Experimenten. Man steckt zwei Elektroden in eine Salzgurke und legt Strom an, worauf die Gurke zu kochen beginnt und ein Ende orange glüht. Warum genau das passiert, ist bis heute nicht abschließend geklärt. Der Elektroingenieur Joshua Méndez Harper von der Portland State University hat sich bisher mit Blitzen in Vulkanaschewolken beschäftigt. Dort laden sich Teilchen durch Zusammenstöße statisch auf, bis die Luft plötzlich leitfähig wird. Ähnliche Effekte vermutet er hinter der Gurke. Auch beim Kaffeemahlen entstehen winzige Funken, und ein Trick von Baristas, die Bohnen leicht zu befeuchten, verhindert Klumpen durch statische Aufladung.",
+      "source_name": "t3n (MIT Technology Review)",
+      "source_url": "https://t3n.de/news/bis-die-gurke-glueht-forscher-ist-der-erklaerung-des-beliebten-physik-experiments-auf-der-spur-1778792/",
+      "glossary": [
+        {
+          "form": "leuchtende",
+          "lemma": "leuchtend",
+          "article": null,
+          "tr": "parlayan"
+        },
+        {
+          "form": "Elektroden",
+          "lemma": "Elektrode",
+          "article": "die",
+          "tr": "elektrot"
+        },
+        {
+          "form": "Salzgurke",
+          "lemma": "Salzgurke",
+          "article": "die",
+          "tr": "salamura salatalık"
+        },
+        {
+          "form": "glüht",
+          "lemma": "glühen",
+          "article": null,
+          "tr": "kor gibi parlamak"
+        },
+        {
+          "form": "abschließend",
+          "lemma": "abschließend",
+          "article": null,
+          "tr": "kesin olarak"
+        },
+        {
+          "form": "geklärt",
+          "lemma": "klären",
+          "article": null,
+          "tr": "açıklığa kavuşturmak"
+        },
+        {
+          "form": "Elektroingenieur",
+          "lemma": "Elektroingenieur",
+          "article": "der",
+          "tr": "elektrik mühendisi"
+        },
+        {
+          "form": "Blitzen",
+          "lemma": "Blitz",
+          "article": "der",
+          "tr": "yıldırım"
+        },
+        {
+          "form": "Vulkanaschewolken",
+          "lemma": "Vulkanaschewolke",
+          "article": "die",
+          "tr": "volkanik kül bulutu"
+        },
+        {
+          "form": "statisch",
+          "lemma": "statisch",
+          "article": null,
+          "tr": "statik"
+        },
+        {
+          "form": "leitfähig",
+          "lemma": "leitfähig",
+          "article": null,
+          "tr": "iletken"
+        },
+        {
+          "form": "Funken",
+          "lemma": "Funke",
+          "article": "der",
+          "tr": "kıvılcım"
+        },
+        {
+          "form": "befeuchten",
+          "lemma": "befeuchten",
+          "article": null,
+          "tr": "nemlendirmek"
+        },
+        {
+          "form": "Klumpen",
+          "lemma": "Klumpen",
+          "article": "der",
+          "tr": "topak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Strom anlegen",
+          "article": null,
+          "tr": "akım/gerilim uygulamak",
+          "example_de": "Man legt eine Spannung an die Elektroden an."
+        },
+        {
+          "de": "sich aufladen",
+          "article": null,
+          "tr": "yüklenmek",
+          "example_de": "Beim Pulloverausziehen lädt man sich statisch auf."
+        },
+        {
+          "de": "der Funke",
+          "article": "der",
+          "tr": "kıvılcım",
+          "example_de": "Ein Funke genügte, um das Papier zu entzünden."
+        },
+        {
+          "de": "bis heute",
+          "article": null,
+          "tr": "bugüne kadar",
+          "example_de": "Das Rätsel ist bis heute ungelöst."
+        },
+        {
+          "de": "etwas vermuten",
+          "article": null,
+          "tr": "tahmin etmek",
+          "example_de": "Ich vermute, dass der Akku defekt ist."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Welches Ende der Gurke glüht meist?",
+          "options": [
+            "beide Enden",
+            "ein Ende",
+            "die Mitte"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wie verhindern Baristas laut Text Klumpen beim Mahlen?",
+          "options": [
+            "Sie kühlen den Kaffee.",
+            "Sie befeuchten die Bohnen leicht.",
+            "Sie mahlen schneller.",
+            "Sie erden die Hände."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-denza-z-nordschleife-rekord",
+      "category": "tech",
+      "title_de": "Denza Z Racing knackt Elektro-Rekord auf der Nordschleife",
+      "summary_de": "Die BYD-Premiummarke Denza hat einen neuen Rundenrekord für Elektro-Serienfahrzeuge auf der Nürburgring-Nordschleife gemeldet. Der Denza Z Racing absolvierte die gut 20 Kilometer lange Strecke in 6:50,964 Minuten, gefahren von Frank Stippler. Die Zeit stammt vom September, wurde aber erst jetzt veröffentlicht. Damit ist das Auto rund viereinhalb Sekunden schneller als der bisherige Bestwert eines Porsche Taycan Turbo GT. Drei Elektromotoren leisten zusammen etwa 1.180 Kilowatt, und von null auf hundert soll der Wagen in unter zwei Sekunden beschleunigen. Eine Besonderheit ist die Ladetechnik: Mit bis zu 1.500 Kilowatt soll die Batterie in wenigen Minuten wieder gut gefüllt sein. In Deutschland soll das Modell 2027 erscheinen, einen Preis nennt der Hersteller noch nicht.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/18/denza-z-racing-nuerburgring-rekord/",
+      "glossary": [
+        {
+          "form": "Rundenrekord",
+          "lemma": "Rundenrekord",
+          "article": "der",
+          "tr": "tur rekoru"
+        },
+        {
+          "form": "Serienfahrzeuge",
+          "lemma": "Serienfahrzeug",
+          "article": "das",
+          "tr": "seri üretim araç"
+        },
+        {
+          "form": "absolvierte",
+          "lemma": "absolvieren",
+          "article": null,
+          "tr": "tamamlamak"
+        },
+        {
+          "form": "Strecke",
+          "lemma": "Strecke",
+          "article": "die",
+          "tr": "parkur, yol"
+        },
+        {
+          "form": "stammt",
+          "lemma": "stammen",
+          "article": null,
+          "tr": "-den gelmek"
+        },
+        {
+          "form": "veröffentlicht",
+          "lemma": "veröffentlichen",
+          "article": null,
+          "tr": "yayımlamak"
+        },
+        {
+          "form": "Bestwert",
+          "lemma": "Bestwert",
+          "article": "der",
+          "tr": "en iyi değer"
+        },
+        {
+          "form": "leisten",
+          "lemma": "leisten",
+          "article": null,
+          "tr": "(güç) üretmek"
+        },
+        {
+          "form": "beschleunigen",
+          "lemma": "beschleunigen",
+          "article": null,
+          "tr": "hızlanmak"
+        },
+        {
+          "form": "Besonderheit",
+          "lemma": "Besonderheit",
+          "article": "die",
+          "tr": "özellik"
+        },
+        {
+          "form": "Ladetechnik",
+          "lemma": "Ladetechnik",
+          "article": "die",
+          "tr": "şarj teknolojisi"
+        },
+        {
+          "form": "Batterie",
+          "lemma": "Batterie",
+          "article": "die",
+          "tr": "batarya"
+        },
+        {
+          "form": "erscheinen",
+          "lemma": "erscheinen",
+          "article": null,
+          "tr": "piyasaya çıkmak"
+        },
+        {
+          "form": "Hersteller",
+          "lemma": "Hersteller",
+          "article": "der",
+          "tr": "üretici"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "einen Rekord aufstellen",
+          "article": null,
+          "tr": "rekor kırmak",
+          "example_de": "Sie stellte einen neuen Rekord im Schwimmen auf."
+        },
+        {
+          "de": "auf den Markt kommen",
+          "article": null,
+          "tr": "piyasaya çıkmak",
+          "example_de": "Das Modell kommt im Frühjahr auf den Markt."
+        },
+        {
+          "de": "die Beschleunigung",
+          "article": "die",
+          "tr": "hızlanma",
+          "example_de": "Die Beschleunigung eines E-Autos ist beeindruckend."
+        },
+        {
+          "de": "die Reichweite",
+          "article": "die",
+          "tr": "menzil",
+          "example_de": "Die Reichweite reicht locker für den Weg nach Köln."
+        },
+        {
+          "de": "schneller als",
+          "article": null,
+          "tr": "-den daha hızlı",
+          "example_de": "Der Zug ist schneller als das Auto."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wer fuhr den Rekord?",
+          "options": [
+            "Frank Stippler",
+            "Moses Pelham",
+            "Ralf Hütter",
+            "Joshua Harper"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wann soll das Modell in Deutschland erscheinen?",
+          "options": [
+            "2026",
+            "2027",
+            "2029"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-openai-astra-faktencheck",
+      "category": "tech",
+      "title_de": "Faktencheck: Kann OpenAIs Astra wirklich so viel?",
+      "summary_de": "Im Netz kursieren Videos, die zeigen sollen, was das neue KI-Modell Astra von OpenAI alles kann. Die c't hat mehrere dieser Behauptungen mit der Variante Astra 6.3 nachgestellt. Beim Erkennen von Handschrift schnitt das Modell überraschend gut ab, denn es las alle sechs Beispiele korrekt. Die Nachbildung der Schrift war jedoch kaum lesbar, weshalb Sorgen vor perfekt gefälschten Unterschriften übertrieben wirken. Beim Raten von Handy-PINs verweigerte die KI zunächst die Auskunft, und mit mehreren Versuchen kam sie bei zwei von drei Codes in weniger als zehn Anläufen ans Ziel. Der Autor findet das beunruhigend und vermutet, dass OpenAI die Funktion inzwischen eingeschränkt hat. Die Würfel-unter-dem-Becher-Demonstration konnte die Redaktion überhaupt nicht reproduzieren.",
+      "source_name": "heise online (c't)",
+      "source_url": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html",
+      "glossary": [
+        {
+          "form": "kursieren",
+          "lemma": "kursieren",
+          "article": null,
+          "tr": "dolaşmak"
+        },
+        {
+          "form": "Behauptungen",
+          "lemma": "Behauptung",
+          "article": "die",
+          "tr": "iddia"
+        },
+        {
+          "form": "nachgestellt",
+          "lemma": "nachstellen",
+          "article": null,
+          "tr": "yeniden canlandırmak"
+        },
+        {
+          "form": "Handschrift",
+          "lemma": "Handschrift",
+          "article": "die",
+          "tr": "el yazısı"
+        },
+        {
+          "form": "Nachbildung",
+          "lemma": "Nachbildung",
+          "article": "die",
+          "tr": "taklit, kopya"
+        },
+        {
+          "form": "lesbar",
+          "lemma": "lesbar",
+          "article": null,
+          "tr": "okunabilir"
+        },
+        {
+          "form": "gefälschten",
+          "lemma": "fälschen",
+          "article": null,
+          "tr": "taklit etmek"
+        },
+        {
+          "form": "Unterschriften",
+          "lemma": "Unterschrift",
+          "article": "die",
+          "tr": "imza"
+        },
+        {
+          "form": "übertrieben",
+          "lemma": "übertreiben",
+          "article": null,
+          "tr": "abartmak"
+        },
+        {
+          "form": "verweigerte",
+          "lemma": "verweigern",
+          "article": null,
+          "tr": "reddetmek"
+        },
+        {
+          "form": "Anläufen",
+          "lemma": "Anlauf",
+          "article": "der",
+          "tr": "deneme"
+        },
+        {
+          "form": "beunruhigend",
+          "lemma": "beunruhigend",
+          "article": null,
+          "tr": "endişe verici"
+        },
+        {
+          "form": "eingeschränkt",
+          "lemma": "einschränken",
+          "article": null,
+          "tr": "kısıtlamak"
+        },
+        {
+          "form": "reproduzieren",
+          "lemma": "reproduzieren",
+          "article": null,
+          "tr": "yeniden üretmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "gut abschneiden",
+          "article": null,
+          "tr": "iyi sonuç almak",
+          "example_de": "Unser Team hat beim Turnier gut abgeschnitten."
+        },
+        {
+          "de": "eine Behauptung prüfen",
+          "article": null,
+          "tr": "bir iddiayı kontrol etmek",
+          "example_de": "Bevor du das teilst, solltest du die Behauptung prüfen."
+        },
+        {
+          "de": "der Faktencheck",
+          "article": "der",
+          "tr": "doğrulama",
+          "example_de": "Der Faktencheck zeigte, dass das Video gefälscht war."
+        },
+        {
+          "de": "etwas einschränken",
+          "article": null,
+          "tr": "kısıtlamak",
+          "example_de": "Die App schränkt den Zugriff auf Fotos ein."
+        },
+        {
+          "de": "übertrieben wirken",
+          "article": null,
+          "tr": "abartılı görünmek",
+          "example_de": "Die Werbung wirkt etwas übertrieben."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele Handschrift-Beispiele erkannte Astra korrekt?",
+          "options": [
+            "drei",
+            "vier",
+            "alle sechs",
+            "keines"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was bedeutet „übertrieben“?",
+          "options": [
+            "zu stark dargestellt",
+            "gut versteckt",
+            "sehr genau"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-starlink-1000-verglühen",
+      "category": "tech",
+      "title_de": "SpaceX lässt 1.000 Starlink-Satelliten verglühen",
+      "summary_de": "SpaceX will rund 1.000 seiner Starlink-Satelliten gezielt in die Erdatmosphäre lenken, wo sie verglühen sollen. Das Unternehmen hat den Schritt auf der Plattform X bestätigt. Der Grund: Diese Satelliten erfüllen die neuen Sicherheitsanforderungen nicht mehr, weil sie sich nicht dauerhaft von der Bodenkontrolle erreichen lassen. Unkontrolliert im Orbit treibende Geräte gelten als Gefahr. Die Wiedereintritte sollen über Ozeanen stattfinden, damit mögliche Trümmer keine Menschen treffen. Wann es losgeht, ist offen. Ende 2026 kreisen laut Schätzungen etwa 16.700 funktionierende Satelliten um die Erde, über 11.000 davon betreibt SpaceX. Dazu kommen rund 10.000 verfolgte Trümmerteile, die die Startplanung berücksichtigen muss.",
+      "source_name": "t3n",
+      "source_url": "https://t3n.de/news/spacex-laesst-1-000-starlink-satelliten-vergluehen-das-ist-der-grund-1779240/",
+      "glossary": [
+        {
+          "form": "gezielt",
+          "lemma": "gezielt",
+          "article": null,
+          "tr": "bilinçli olarak"
+        },
+        {
+          "form": "lenken",
+          "lemma": "lenken",
+          "article": null,
+          "tr": "yönlendirmek"
+        },
+        {
+          "form": "verglühen",
+          "lemma": "verglühen",
+          "article": null,
+          "tr": "yanıp kül olmak"
+        },
+        {
+          "form": "bestätigt",
+          "lemma": "bestätigen",
+          "article": null,
+          "tr": "doğrulamak"
+        },
+        {
+          "form": "Sicherheitsanforderungen",
+          "lemma": "Sicherheitsanforderung",
+          "article": "die",
+          "tr": "güvenlik gereksinimi"
+        },
+        {
+          "form": "Bodenkontrolle",
+          "lemma": "Bodenkontrolle",
+          "article": "die",
+          "tr": "yer kontrolü"
+        },
+        {
+          "form": "Unkontrolliert",
+          "lemma": "unkontrolliert",
+          "article": null,
+          "tr": "kontrolsüz"
+        },
+        {
+          "form": "treibende",
+          "lemma": "treiben",
+          "article": null,
+          "tr": "sürüklenmek"
+        },
+        {
+          "form": "Wiedereintritte",
+          "lemma": "Wiedereintritt",
+          "article": "der",
+          "tr": "atmosfere yeniden giriş"
+        },
+        {
+          "form": "Trümmer",
+          "lemma": "Trümmer",
+          "article": "die",
+          "tr": "enkaz, parça"
+        },
+        {
+          "form": "kreisen",
+          "lemma": "kreisen",
+          "article": null,
+          "tr": "yörüngede dönmek"
+        },
+        {
+          "form": "Schätzungen",
+          "lemma": "Schätzung",
+          "article": "die",
+          "tr": "tahmin"
+        },
+        {
+          "form": "betreibt",
+          "lemma": "betreiben",
+          "article": null,
+          "tr": "işletmek"
+        },
+        {
+          "form": "verfolgte",
+          "lemma": "verfolgen",
+          "article": null,
+          "tr": "izlemek"
+        },
+        {
+          "form": "berücksichtigen",
+          "lemma": "berücksichtigen",
+          "article": null,
+          "tr": "dikkate almak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "etwas bestätigen",
+          "article": null,
+          "tr": "doğrulamak",
+          "example_de": "Der Hersteller hat den Fehler bestätigt."
+        },
+        {
+          "de": "Gefahr darstellen",
+          "article": null,
+          "tr": "tehlike oluşturmak",
+          "example_de": "Glatteis stellt eine Gefahr für Radfahrer dar."
+        },
+        {
+          "de": "der Orbit",
+          "article": "der",
+          "tr": "yörünge",
+          "example_de": "Die Station kreist im Orbit um die Erde."
+        },
+        {
+          "de": "offen sein",
+          "article": null,
+          "tr": "belirsiz olmak",
+          "example_de": "Wann das Update kommt, ist noch offen."
+        },
+        {
+          "de": "etwas berücksichtigen",
+          "article": null,
+          "tr": "hesaba katmak",
+          "example_de": "Bitte berücksichtige die Wartezeit."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Warum werden die Satelliten abgesenkt?",
+          "options": [
+            "Sie sind zu teuer.",
+            "Sie sind nicht mehr von der Bodenkontrolle erreichbar.",
+            "Sie sind zu langsam."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wo sollen die Wiedereintritte stattfinden?",
+          "options": [
+            "über Städten",
+            "über Ozeanen",
+            "über Wäldern"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-lol-aram-chaos-statistik",
+      "category": "gaming",
+      "title_de": "League of Legends: ARAM Chaos schlägt Ranked",
+      "summary_de": "Die Jahresstatistik YearIn.lol zeigt, dass der beliebteste Modus in League of Legends gar nicht die Rangliste ist. Ausgewertet wurden mehr als 1,1 Milliarden Matches zwischen November 2025 und November 2026. Rund 500 Millionen davon entfielen auf ARAM: Chaos, das erst seit Oktober 2025 existiert. Solo/Duo kam auf gut 300 Millionen Partien, normale Spiele auf etwa 85 Millionen. Insgesamt kommt die Community auf fast 484.000 Jahre Spielzeit, von denen rund 19 Prozent auf das Tot-Sein entfielen. Lillia hatte 2026 mit gut 54 Prozent die höchste Siegrate, Caitlyn war die meistgespielte Championin. Der Autor vermutet, dass viele Spieler dem Stress der Rangliste lieber aus dem Weg gehen.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/lol-die-meisten-matches-lieber-chillen/",
+      "glossary": [
+        {
+          "form": "Jahresstatistik",
+          "lemma": "Jahresstatistik",
+          "article": "die",
+          "tr": "yıllık istatistik"
+        },
+        {
+          "form": "Rangliste",
+          "lemma": "Rangliste",
+          "article": "die",
+          "tr": "sıralama"
+        },
+        {
+          "form": "Ausgewertet",
+          "lemma": "auswerten",
+          "article": null,
+          "tr": "değerlendirmek"
+        },
+        {
+          "form": "entfielen",
+          "lemma": "entfallen",
+          "article": null,
+          "tr": "düşmek (pay olarak)"
+        },
+        {
+          "form": "existiert",
+          "lemma": "existieren",
+          "article": null,
+          "tr": "var olmak"
+        },
+        {
+          "form": "Partien",
+          "lemma": "Partie",
+          "article": "die",
+          "tr": "maç, oyun"
+        },
+        {
+          "form": "Insgesamt",
+          "lemma": "insgesamt",
+          "article": null,
+          "tr": "toplam olarak"
+        },
+        {
+          "form": "Community",
+          "lemma": "Community",
+          "article": "die",
+          "tr": "topluluk"
+        },
+        {
+          "form": "Spielzeit",
+          "lemma": "Spielzeit",
+          "article": "die",
+          "tr": "oyun süresi"
+        },
+        {
+          "form": "Siegrate",
+          "lemma": "Siegrate",
+          "article": "die",
+          "tr": "kazanma oranı"
+        },
+        {
+          "form": "meistgespielte",
+          "lemma": "meistgespielt",
+          "article": null,
+          "tr": "en çok oynanan"
+        },
+        {
+          "form": "vermutet",
+          "lemma": "vermuten",
+          "article": null,
+          "tr": "tahmin etmek"
+        },
+        {
+          "form": "aus dem Weg gehen",
+          "lemma": "aus dem Weg gehen",
+          "article": null,
+          "tr": "kaçınmak"
+        },
+        {
+          "form": "Stress",
+          "lemma": "Stress",
+          "article": "der",
+          "tr": "stres"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "auf etwas entfallen",
+          "article": null,
+          "tr": "payına düşmek",
+          "example_de": "Die Hälfte der Kosten entfällt auf die Miete."
+        },
+        {
+          "de": "einer Sache aus dem Weg gehen",
+          "article": null,
+          "tr": "bir şeyden kaçınmak",
+          "example_de": "Er geht Diskussionen lieber aus dem Weg."
+        },
+        {
+          "de": "die Siegrate",
+          "article": "die",
+          "tr": "kazanma oranı",
+          "example_de": "Meine Siegrate im Ranked ist leider unter 50 Prozent."
+        },
+        {
+          "de": "insgesamt",
+          "article": null,
+          "tr": "toplamda",
+          "example_de": "Insgesamt haben wir fünf Stunden gespielt."
+        },
+        {
+          "de": "beliebt sein",
+          "article": null,
+          "tr": "popüler olmak",
+          "example_de": "ARAM ist bei vielen Spielern beliebt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Welcher Modus wurde 2026 am häufigsten gespielt?",
+          "options": [
+            "Solo/Duo",
+            "ARAM: Chaos",
+            "Flex",
+            "Normal"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Welche Championin hatte die höchste Siegrate?",
+          "options": [
+            "Caitlyn",
+            "Lillia",
+            "K'Sante"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-witcher-4-lady-gaga",
+      "category": "gaming",
+      "title_de": "The Witcher 4: Welches Monster ist Lady Gagas Rolle?",
+      "summary_de": "Im neuen Trailer von The Witcher 4, gezeigt bei den Game Awards, tritt Lady Gaga als Aurelia Vanderhoff auf, die Gouverneurin von Cintra. Sie wirkt wie eine elegante Adelige und wischt sich im Video Blut aus dem Gesicht. Spielleiter Sebastian Kalemba stellte gegenüber Variety klar, dass sie kein Vampir ist. Das Wesen sei sehr intelligent, strategisch und habe die Angewohnheit, Menschen zu verspeisen. Außerdem sei es weder aus den Büchern von Andrzej Sapkowski noch aus früheren Spielen bekannt. Mein-MMO spielt deshalb mehrere Theorien durch, etwa Wiedergänger aus der slawischen Folklore, Wassergeister oder die Lamia aus der griechischen Mythologie. Diese Ideen sind jedoch reine Spekulation, bestätigt ist bislang nichts.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/witcher-4-lady-gaga-was-koennte-sie-sein/",
+      "glossary": [
+        {
+          "form": "Gouverneurin",
+          "lemma": "Gouverneurin",
+          "article": "die",
+          "tr": "vali (kadın)"
+        },
+        {
+          "form": "elegante",
+          "lemma": "elegant",
+          "article": null,
+          "tr": "zarif"
+        },
+        {
+          "form": "Adelige",
+          "lemma": "Adelige",
+          "article": "die",
+          "tr": "soylu kadın"
+        },
+        {
+          "form": "wischt",
+          "lemma": "wischen",
+          "article": null,
+          "tr": "silmek"
+        },
+        {
+          "form": "klar",
+          "lemma": "klarstellen",
+          "article": null,
+          "tr": "açıklığa kavuşturmak"
+        },
+        {
+          "form": "Wesen",
+          "lemma": "Wesen",
+          "article": "das",
+          "tr": "yaratık"
+        },
+        {
+          "form": "strategisch",
+          "lemma": "strategisch",
+          "article": null,
+          "tr": "stratejik"
+        },
+        {
+          "form": "Angewohnheit",
+          "lemma": "Angewohnheit",
+          "article": "die",
+          "tr": "alışkanlık"
+        },
+        {
+          "form": "verspeisen",
+          "lemma": "verspeisen",
+          "article": null,
+          "tr": "yemek"
+        },
+        {
+          "form": "bekannt",
+          "lemma": "bekannt",
+          "article": null,
+          "tr": "bilinen"
+        },
+        {
+          "form": "Wiedergänger",
+          "lemma": "Wiedergänger",
+          "article": "der",
+          "tr": "hortlak"
+        },
+        {
+          "form": "Wassergeister",
+          "lemma": "Wassergeist",
+          "article": "der",
+          "tr": "su ruhu"
+        },
+        {
+          "form": "Mythologie",
+          "lemma": "Mythologie",
+          "article": "die",
+          "tr": "mitoloji"
+        },
+        {
+          "form": "Spekulation",
+          "lemma": "Spekulation",
+          "article": "die",
+          "tr": "spekülasyon"
+        },
+        {
+          "form": "bestätigt",
+          "lemma": "bestätigen",
+          "article": null,
+          "tr": "doğrulamak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "klarstellen",
+          "article": null,
+          "tr": "açıklığa kavuşturmak",
+          "example_de": "Ich möchte klarstellen, dass das ein Missverständnis war."
+        },
+        {
+          "de": "eine Theorie durchspielen",
+          "article": null,
+          "tr": "bir teoriyi gözden geçirmek",
+          "example_de": "Wir spielen alle Möglichkeiten einmal durch."
+        },
+        {
+          "de": "die Spekulation",
+          "article": "die",
+          "tr": "spekülasyon",
+          "example_de": "Das ist bisher nur Spekulation."
+        },
+        {
+          "de": "bislang",
+          "article": null,
+          "tr": "şimdiye kadar",
+          "example_de": "Bislang gibt es keine offizielle Aussage."
+        },
+        {
+          "de": "die Angewohnheit",
+          "article": "die",
+          "tr": "alışkanlık",
+          "example_de": "Spätes Aufstehen ist keine gute Angewohnheit."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wen spielt Lady Gaga in The Witcher 4?",
+          "options": [
+            "Aurelia Vanderhoff",
+            "Ciri",
+            "Triss"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was sagte der Spielleiter über das Wesen?",
+          "options": [
+            "Es ist ein Vampir.",
+            "Es ist kein Vampir.",
+            "Es ist ein Mensch."
+          ],
+          "answer_index": 1
+        }
+      ]
+    }
+  ]
+}

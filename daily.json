@@ -247,22 +247,22 @@
         {
           "question_de": "Wer hat die NHL-Vertreter im Rathaus empfangen?",
           "options": [
-            "Tim Stützle",
             "Oberbürgermeister Stephan Keller",
+            "Tim Stützle",
             "Gary Bettman",
             "Marty Walsh"
           ],
-          "answer_index": 1
+          "answer_index": 0
         },
         {
           "question_de": "Was bedeutet „eigens“ im Text?",
           "options": [
             "zufällig",
-            "extra für diesen Zweck",
             "sehr spät",
+            "extra für diesen Zweck",
             "mit Verspätung"
           ],
-          "answer_index": 1
+          "answer_index": 2
         }
       ]
     },
@@ -426,21 +426,21 @@
           "question_de": "Wie viele Büros kommen in die nächste Planungsrunde?",
           "options": [
             "zwei",
-            "vier",
             "acht",
-            "zwölf"
+            "zwölf",
+            "vier"
           ],
-          "answer_index": 1
+          "answer_index": 3
         },
         {
           "question_de": "Was ist mit „Etagen“ gemeint?",
           "options": [
             "Fenster",
-            "Dächer",
             "Stockwerke",
+            "Dächer",
             "Eingänge"
           ],
-          "answer_index": 2
+          "answer_index": 1
         }
       ]
     },
@@ -607,12 +607,12 @@
         {
           "question_de": "Welche Tiere machen etwa 70 Prozent aus?",
           "options": [
+            "Mäuse",
             "Ratten",
             "Kaninchen",
-            "Mäuse",
             "Fische"
           ],
-          "answer_index": 2
+          "answer_index": 0
         }
       ]
     },
@@ -758,11 +758,11 @@
           "question_de": "Wie viel Geld wurde bisher nachgezahlt?",
           "options": [
             "etwa 56.000 Euro",
-            "etwa 560.000 Euro",
             "etwa 5,6 Millionen Euro",
-            "etwa 900.000 Euro"
+            "etwa 900.000 Euro",
+            "etwa 560.000 Euro"
           ],
-          "answer_index": 1
+          "answer_index": 3
         },
         {
           "question_de": "Was ist laut Text möglich, wenn jemand im Ausland wohnt?",
@@ -929,22 +929,22 @@
         {
           "question_de": "Was braucht der Pilz, damit das Holz leuchtet?",
           "options": [
-            "Kälte und Trockenheit",
             "Feuchtigkeit",
+            "Kälte und Trockenheit",
             "starken Wind",
             "künstliches Licht"
           ],
-          "answer_index": 1
+          "answer_index": 0
         },
         {
           "question_de": "Wann leuchtete das Holz am hellsten?",
           "options": [
             "nach einem Tag",
-            "nach drei bis vier Monaten",
             "nach fünf Jahren",
+            "nach drei bis vier Monaten",
             "nach einer Stunde"
           ],
-          "answer_index": 1
+          "answer_index": 2
         }
       ]
     },
@@ -1095,12 +1095,12 @@
         {
           "question_de": "Wie viel Reichweite brachte das Modul im Test pro Tag im Schnitt?",
           "options": [
-            "etwa 2,8 Kilometer",
             "etwa 28 Kilometer",
             "etwa 280 Kilometer",
-            "etwa 40 Kilometer"
+            "etwa 40 Kilometer",
+            "etwa 2,8 Kilometer"
           ],
-          "answer_index": 0
+          "answer_index": 3
         },
         {
           "question_de": "Was bedeutet „trübe Tage“?",
@@ -1268,21 +1268,21 @@
           "question_de": "Was kann GPT-Live-1.2 gleichzeitig?",
           "options": [
             "nur sprechen",
-            "zuhören, sprechen und sehen",
             "nur Texte schreiben",
+            "zuhören, sprechen und sehen",
             "nur Videos erstellen"
           ],
-          "answer_index": 1
+          "answer_index": 2
         },
         {
           "question_de": "Wie können Entwickler die Funktionen nutzen?",
           "options": [
-            "gar nicht",
             "über die Schnittstelle von OpenAI",
+            "gar nicht",
             "nur im Laden",
             "nur per Post"
           ],
-          "answer_index": 1
+          "answer_index": 0
         }
       ]
     },
@@ -1434,11 +1434,11 @@
           "question_de": "Wann ist der Baubeginn geplant?",
           "options": [
             "2025",
-            "2027",
             "2030",
-            "bereits 2026"
+            "bereits 2026",
+            "2027"
           ],
-          "answer_index": 1
+          "answer_index": 3
         },
         {
           "question_de": "Was soll der Speicher mit überschüssigem Strom machen?",
@@ -1616,11 +1616,11 @@
           "question_de": "Was bedeutet „erreichbar“?",
           "options": [
             "man ist verreist",
-            "man kann kontaktiert werden",
             "man schläft",
+            "man kann kontaktiert werden",
             "man arbeitet nicht"
           ],
-          "answer_index": 1
+          "answer_index": 2
         }
       ]
     },
@@ -1766,11 +1766,11 @@
           "question_de": "Wie lange war Palworld im Epic Games Store verfügbar?",
           "options": [
             "einen Tag",
-            "drei Tage",
             "drei Wochen",
-            "ein Jahr"
+            "ein Jahr",
+            "drei Tage"
           ],
-          "answer_index": 1
+          "answer_index": 3
         },
         {
           "question_de": "Was bekommen Käufer laut Epic?",
@@ -1925,22 +1925,22 @@
         {
           "question_de": "Bis wann ist Vampire Party kostenlos?",
           "options": [
-            "bis zum 20. Dezember",
             "bis Ende Januar",
             "für immer",
+            "bis zum 20. Dezember",
             "bis zum 1. April"
           ],
-          "answer_index": 0
+          "answer_index": 2
         },
         {
           "question_de": "Woran erinnert das Spiel?",
           "options": [
-            "an Schachspiele",
             "an Mehrspielerrunden wie Mario Party",
+            "an Schachspiele",
             "an Wettervorhersagen",
             "an Kochshows"
           ],
-          "answer_index": 1
+          "answer_index": 0
         }
       ]
     },
@@ -2098,11 +2098,11 @@
           "question_de": "Warum entschärfte Blizzard die Raids?",
           "options": [
             "Sie waren zu leicht.",
-            "Sie waren sehr schwer.",
             "Sie waren zu kurz.",
-            "Sie waren zu teuer."
+            "Sie waren zu teuer.",
+            "Sie waren sehr schwer."
           ],
-          "answer_index": 1
+          "answer_index": 3
         },
         {
           "question_de": "Um wie viel wurden Bosse im jüngsten Hotfix-Paket maximal geschwächt?",

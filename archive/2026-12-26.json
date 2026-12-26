@@ -1,0 +1,1704 @@
+{
+  "date": "2026-12-26",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Der Mount Everest ist mit rund 8.849 Metern der höchste Berg der Erde über dem Meeresspiegel.",
+      "tr": "Everest Dağı, deniz seviyesinden yaklaşık 8.849 metreyle dünyanın en yüksek dağıdır.",
+      "source_url": "https://de.wikipedia.org/wiki/Mount_Everest"
+    },
+    {
+      "de": "Der Planet Saturn hat eine so geringe mittlere Dichte, dass er in einem riesigen Wasserbecken theoretisch schwimmen würde.",
+      "tr": "Satürn'ün ortalama yoğunluğu o kadar düşüktür ki, kuramsal olarak dev bir su havuzunda yüzerdi.",
+      "source_url": "https://de.wikipedia.org/wiki/Saturn_(Planet)"
+    },
+    {
+      "de": "Das Wort „Roboter“ geht auf das tschechische „robota“ für Frondienst zurück und wurde durch Karel Čapeks Theaterstück „R.U.R.“ bekannt.",
+      "tr": "„Robot“ sözcüğü, angarya anlamına gelen Çekçe „robota“dan gelir ve Karel Čapek'in „R.U.R.“ adlı oyunuyla yaygınlaştı.",
+      "source_url": "https://de.wikipedia.org/wiki/Roboter"
+    }
+  ],
+  "idiom": {
+    "de": "Das Eis brechen.",
+    "meaning_tr": "Gergin ya da çekingen bir ortamda ilk adımı atıp havayı yumuşatmak.",
+    "literal_tr": "Buzu kırmak.",
+    "equivalent_tr": "Buzları eritmek.",
+    "example_de": "Mit einem Witz über das schlechte Wetter hat sie bei der Party das Eis gebrochen.",
+    "example_tr": "Hava durumuyla ilgili bir şakayla partide buzları eritti."
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "Viele Unternehmen führen die Vier-Tage-Woche ein, weil sie sich davon zufriedenere Mitarbeitende versprechen. Tatsächlich berichten Teilnehmer von Pilotprojekten häufig von weniger Stress. Allerdings arbeiten manche in den verbleibenden vier Tagen so dicht getaktet, dass die Erholung durch den freien Tag teilweise wieder verloren geht. Entscheidend scheint daher weniger die Zahl der Arbeitstage zu sein als die Frage, ob die Aufgaben tatsächlich weniger werden.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Die Vier-Tage-Woche führt grundsätzlich zu weniger Stress und sollte deshalb überall eingeführt werden.",
+        "Wer nur an vier Tagen arbeitet, erholt sich am freien Tag vollständig und leistet dadurch mehr.",
+        "Ob eine kürzere Woche entlastet, hängt vor allem davon ab, ob die Arbeitsmenge wirklich sinkt.",
+        "Pilotprojekte zur Vier-Tage-Woche sind wertlos, weil Teilnehmer ihren Stress nicht einschätzen können."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Metin, kısa çalışma haftasının ancak iş yükü gerçekten azalırsa rahatlattığını söyler; bu yüzden C doğrudur. A seçeneği 'grundsätzlich' ile aşırı genelleme yapar ve metin her yerde uygulanmasını önermez."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "Die Stadtbibliothek hat ihre Ausleihfristen testweise von vier auf drei Wochen verkürzt. Die Leitung erhoffte sich dadurch, dass beliebte Bücher schneller wieder verfügbar sind. Tatsächlich sanken die Wartezeiten spürbar, allerdings beschwerten sich Vielleser, dass sie ihre Bücher nicht mehr rechtzeitig schaffen. Ob die Regel dauerhaft bleibt, soll erst nach einer Umfrage im Frühjahr entschieden werden.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Die Leitung hat die kürzere Frist bereits endgültig beschlossen.",
+        "Kürzere Fristen können die Wartezeit für gefragte Bücher verringern.",
+        "Manche Leser kommen mit der kürzeren Frist schlecht zurecht.",
+        "Über die Zukunft der Regelung wird noch nachgedacht."
+      ],
+      "answer_index": 0,
+      "explanation_tr": "Metinde düzenlemenin sadece 'testweise' uygulandığı ve kalıcı olup olmayacağına baharda karar verileceği söylenir; bu yüzden A çıkarılamaz. D tam tersine metinden çıkarılabilir."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Beim Lernen für Prüfungen schwören viele auf stundenlange Marathon-Sitzungen am Stück. Lernforscher sehen das skeptisch: ___ . Wer dagegen den Stoff über mehrere Tage verteilt wiederholt, behält ihn nachweislich länger. Das fühlt sich zwar anstrengender an, weil man ständig neu ansetzen muss, zahlt sich aber am Prüfungstag aus.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Wer lange lernt, sollte dafür belohnt werden, zum Beispiel mit zusätzlichen Pausen.",
+        "Besonders effektiv ist es, die schwierigsten Themen immer ganz am Anfang zu lernen.",
+        "Es ist kaum möglich, Stoff überhaupt länger als einen Tag im Gedächtnis zu behalten.",
+        "Was in einer einzigen langen Sitzung gepaukt wird, ist oft schnell wieder vergessen."
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Boşluktan sonraki 'dagegen' (buna karşılık), yayılmış tekrarın uzun süre akılda kaldığını söyler; bu yüzden boşluk tek oturumda ezberlenenin çabuk unutulduğunu söylemelidir (D). C ise metindeki 'behält ihn länger' ifadesiyle çelişir."
+    },
+    {
+      "type": "anlam",
+      "text_de": "Der Kapitän hatte lange behauptet, sein Boot sei hochseetauglich. Als der Sturm aufzog, zeigte sich jedoch, dass er die Lage falsch eingeschätzt hatte. Seine Crew sprach hinterher davon, er habe „den Mund zu voll genommen“. Dennoch erreichte das Boot am Ende den Hafen, was vor allem der Besatzung zu verdanken war.",
+      "question_de": "Was ist mit „den Mund zu voll genommen“ gemeint?",
+      "options": [
+        "Er hatte während des Sturms zu viel gegessen und getrunken.",
+        "Er hatte mehr versprochen, als er halten konnte.",
+        "Er hatte seine Besatzung zu laut herumkommandiert.",
+        "Er hatte den Hafen zu spät angesteuert."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Deyim 'ağzını büyük açmak, yapamayacağı şeyi vaat etmek' demektir; kaptan teknenin sağlam olduğunu iddia etmişti (B). C, deyimin düz anlamına takılan çekici bir yanlıştır ama metinde kaptanın bağırması geçmez."
+    },
+    {
+      "type": "tutum",
+      "text_de": "Immer mehr Smartwatches versprechen, den Schlaf bis ins Detail zu analysieren. Die Zahlen und Diagramme sehen eindrucksvoll aus, und viele Nutzer vertrauen ihnen blind. Dabei messen die Geräte in der Regel nur Bewegung und Puls; ob jemand tatsächlich tief schläft, lässt sich so nur grob schätzen. Wer nach einer Nacht bloß wegen eines schwachen Wertes beunruhigt ist, schadet sich möglicherweise mehr, als die Uhr ihm nützt.",
+      "question_de": "Welche Haltung vertritt der Autor?",
+      "options": [
+        "Er begrüßt die Geräte uneingeschränkt als Fortschritt für die Gesundheit.",
+        "Er lehnt jede Form von Schlafmessung als wertlos ab.",
+        "Er sieht die Messungen kritisch, weil sie weniger aussagen, als viele glauben.",
+        "Er bleibt neutral und beschreibt nur, wie die Technik funktioniert."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Yazar, cihazların yalnızca hareket ve nabzı ölçtüğünü, sonuçların göründüğü kadar güvenilir olmadığını vurgular; bu eleştirel bir tutumdur (C). B aşırıdır: yazar ölçümü 'tamamen değersiz' demez, sadece sınırlı olduğunu söyler."
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-26-starship-doppelfang",
+      "category": "tech",
+      "title_de": "Starship: Erstmals beide Stufen aufgefangen",
+      "summary_de": "SpaceX hat bei einem Testflug des Starship erstmals beide Raketenstufen unversehrt zur Startrampe in Texas zurückgebracht. Der riesige Startturm fing den Booster wenige Minuten nach dem Abheben mit seinen Greifarmen auf. Die Oberstufe setzte zunächst 24 Starlink-Satelliten der dritten Generation aus und umrundete die Erde etwa 22 Stunden lang. Danach kehrte sie zurück und wurde erneut aufgefangen, was schon beim vorherigen Flug gelungen war. Der Start hatte sich wegen eines Problems beim Betanken um einen Tag verschoben. Elon Musk nannte die Wiederverwendbarkeit den entscheidenden Durchbruch und kündigte an, beide Teile erneut einzusetzen. Für SpaceX ist das wichtig, weil das Starship langfristig die Falcon 9 ersetzen soll. Ob geplante Rechenzentren im Orbit jemals sinnvoll funktionieren, halten Fachleute allerdings für fraglich.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html",
+      "glossary": [
+        {
+          "form": "unversehrt",
+          "lemma": "unversehrt",
+          "article": null,
+          "tr": "unbeschädigt"
+        },
+        {
+          "form": "Raketenstufen",
+          "lemma": "Raketenstufe",
+          "article": "die",
+          "tr": "roket kademeleri"
+        },
+        {
+          "form": "Startrampe",
+          "lemma": "Startrampe",
+          "article": "die",
+          "tr": "fırlatma rampası"
+        },
+        {
+          "form": "Startturm",
+          "lemma": "Startturm",
+          "article": "der",
+          "tr": "fırlatma kulesi"
+        },
+        {
+          "form": "Booster",
+          "lemma": "Booster",
+          "article": "der",
+          "tr": "itici roket (booster)"
+        },
+        {
+          "form": "Greifarmen",
+          "lemma": "Greifarm",
+          "article": "der",
+          "tr": "tutucu kollar"
+        },
+        {
+          "form": "aufgefangen",
+          "lemma": "auffangen",
+          "article": null,
+          "tr": "yakalamak"
+        },
+        {
+          "form": "Oberstufe",
+          "lemma": "Oberstufe",
+          "article": "die",
+          "tr": "üst kademe"
+        },
+        {
+          "form": "umrundete",
+          "lemma": "umrunden",
+          "article": null,
+          "tr": "çevresinde dönmek"
+        },
+        {
+          "form": "Betanken",
+          "lemma": "Betanken",
+          "article": "das",
+          "tr": "yakıt doldurma"
+        },
+        {
+          "form": "verschoben",
+          "lemma": "verschieben",
+          "article": null,
+          "tr": "ertelemek"
+        },
+        {
+          "form": "Wiederverwendbarkeit",
+          "lemma": "Wiederverwendbarkeit",
+          "article": "die",
+          "tr": "yeniden kullanılabilirlik"
+        },
+        {
+          "form": "Durchbruch",
+          "lemma": "Durchbruch",
+          "article": "der",
+          "tr": "atılım"
+        },
+        {
+          "form": "kündigte",
+          "lemma": "ankündigen",
+          "article": null,
+          "tr": "duyurmak"
+        },
+        {
+          "form": "ersetzen",
+          "lemma": "ersetzen",
+          "article": null,
+          "tr": "yerini almak"
+        },
+        {
+          "form": "Rechenzentren",
+          "lemma": "Rechenzentrum",
+          "article": "das",
+          "tr": "veri merkezleri"
+        },
+        {
+          "form": "Fachleute",
+          "lemma": "Fachmann",
+          "article": "der",
+          "tr": "uzmanlar"
+        },
+        {
+          "form": "fraglich",
+          "lemma": "fraglich",
+          "article": null,
+          "tr": "şüpheli"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "einen Durchbruch erzielen",
+          "article": null,
+          "tr": "atılım yapmak",
+          "example_de": "Das Forschungsteam hat bei der Batterie einen Durchbruch erzielt."
+        },
+        {
+          "de": "etwas verschieben",
+          "article": null,
+          "tr": "bir şeyi ertelemek",
+          "example_de": "Wir müssen das Treffen leider auf morgen verschieben."
+        },
+        {
+          "de": "Testflug",
+          "article": "der",
+          "tr": "deneme uçuşu",
+          "example_de": "Der Testflug der Rakete wurde live übertragen."
+        },
+        {
+          "de": "wiederverwenden",
+          "article": null,
+          "tr": "yeniden kullanmak",
+          "example_de": "Man kann die Flasche problemlos wiederverwenden."
+        },
+        {
+          "de": "etwas ankündigen",
+          "article": null,
+          "tr": "bir şeyi duyurmak",
+          "example_de": "Die Firma hat ein neues Handy angekündigt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was gelang bei diesem Testflug erstmals?",
+          "options": [
+            "Der Booster landete im Meer.",
+            "Beide Stufen wurden am Startturm aufgefangen.",
+            "Die Oberstufe blieb im Orbit.",
+            "Es wurden keine Satelliten ausgesetzt."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „Wiederverwendbarkeit“?",
+          "options": [
+            "Man kann etwas mehrfach benutzen.",
+            "Man darf etwas nicht benutzen.",
+            "Man muss etwas reparieren.",
+            "Man kann etwas nur einmal starten."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-whatsapp-postquanten",
+      "category": "tech",
+      "title_de": "WhatsApp wird fit für die Quantenzeit",
+      "summary_de": "Meta will die Verschlüsselung von WhatsApp und seinen anderen Diensten gegen künftige Quantencomputer absichern. Der Konzern nennt dafür das Ende des Jahres 2027 als Frist und will kritische Systeme zuerst umstellen. Schon jetzt sind Chats und Anrufe seit 2016 Ende-zu-Ende-verschlüsselt, sodass nur die Beteiligten sie lesen können. Die Verbindung zwischen App und Server nutzt laut Meta bereits ein hybrides Verfahren, das auch Quantencomputern standhalten soll. Als Nächstes folgt die Verschlüsselung von Einzelchats, zuerst auf Mobilgeräten und im Web, weitere Plattformen sollen im ersten Halbjahr 2027 dazukommen. Als Anlass nennt Meta Berichte über Schwachstellen in Verfahren, die KI-Labore entdeckt haben. Andere Messenger waren schneller: Apple rüstete iMessage 2024 auf, Signal stellte schon 2023 seinen Schlüsselaustausch um.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html",
+      "glossary": [
+        {
+          "form": "Verschlüsselung",
+          "lemma": "Verschlüsselung",
+          "article": "die",
+          "tr": "şifreleme"
+        },
+        {
+          "form": "Quantencomputer",
+          "lemma": "Quantencomputer",
+          "article": "der",
+          "tr": "kuantum bilgisayar"
+        },
+        {
+          "form": "absichern",
+          "lemma": "absichern",
+          "article": null,
+          "tr": "güvence altına almak"
+        },
+        {
+          "form": "Konzern",
+          "lemma": "Konzern",
+          "article": "der",
+          "tr": "holding, şirket grubu"
+        },
+        {
+          "form": "Frist",
+          "lemma": "Frist",
+          "article": "die",
+          "tr": "süre, son tarih"
+        },
+        {
+          "form": "umstellen",
+          "lemma": "umstellen",
+          "article": null,
+          "tr": "geçiş yapmak"
+        },
+        {
+          "form": "Ende-zu-Ende-verschlüsselt",
+          "lemma": "Ende-zu-Ende-verschlüsselt",
+          "article": null,
+          "tr": "uçtan uca şifreli"
+        },
+        {
+          "form": "Beteiligten",
+          "lemma": "Beteiligte",
+          "article": "der",
+          "tr": "ilgili kişiler"
+        },
+        {
+          "form": "Verbindung",
+          "lemma": "Verbindung",
+          "article": "die",
+          "tr": "bağlantı"
+        },
+        {
+          "form": "Verfahren",
+          "lemma": "Verfahren",
+          "article": "das",
+          "tr": "yöntem"
+        },
+        {
+          "form": "standhalten",
+          "lemma": "standhalten",
+          "article": null,
+          "tr": "dayanmak"
+        },
+        {
+          "form": "Einzelchats",
+          "lemma": "Einzelchat",
+          "article": "der",
+          "tr": "birebir sohbetler"
+        },
+        {
+          "form": "Plattformen",
+          "lemma": "Plattform",
+          "article": "die",
+          "tr": "platformlar"
+        },
+        {
+          "form": "Anlass",
+          "lemma": "Anlass",
+          "article": "der",
+          "tr": "sebep, vesile"
+        },
+        {
+          "form": "Schwachstellen",
+          "lemma": "Schwachstelle",
+          "article": "die",
+          "tr": "zayıf noktalar"
+        },
+        {
+          "form": "entdeckt",
+          "lemma": "entdecken",
+          "article": null,
+          "tr": "keşfetmek"
+        },
+        {
+          "form": "rüstete",
+          "lemma": "aufrüsten",
+          "article": null,
+          "tr": "güçlendirmek"
+        },
+        {
+          "form": "Schlüsselaustausch",
+          "lemma": "Schlüsselaustausch",
+          "article": "der",
+          "tr": "anahtar değişimi"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Schwachstelle",
+          "article": "die",
+          "tr": "zayıf nokta",
+          "example_de": "Der Hacker hat eine Schwachstelle in der App gefunden."
+        },
+        {
+          "de": "etwas absichern",
+          "article": null,
+          "tr": "bir şeyi güvene almak",
+          "example_de": "Du solltest dein Konto mit einem zweiten Faktor absichern."
+        },
+        {
+          "de": "einer Sache standhalten",
+          "article": null,
+          "tr": "bir şeye dayanmak",
+          "example_de": "Das Glas hält hohen Temperaturen stand."
+        },
+        {
+          "de": "eine Frist nennen",
+          "article": null,
+          "tr": "süre vermek",
+          "example_de": "Der Anbieter nennt Ende März als Frist."
+        },
+        {
+          "de": "etwas umstellen",
+          "article": null,
+          "tr": "bir şeyi değiştirmek / geçirmek",
+          "example_de": "Wir stellen unser Büro auf Ökostrom um."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Bis wann will Meta die Umstellung abschließen?",
+          "options": [
+            "Bis Ende 2026",
+            "Bis Ende 2027",
+            "Bis Ende 2030",
+            "Bis Mitte 2025"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „standhalten“?",
+          "options": [
+            "aufgeben",
+            "schnell wechseln",
+            "dem Druck oder Angriff widerstehen",
+            "laut diskutieren"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-tesla-v2l",
+      "category": "tech",
+      "title_de": "Tesla Model 3 und Y werden zur mobilen Steckdose",
+      "summary_de": "Tesla schaltet bei Model 3 und Model Y in Europa eine neue Funktion frei, mit der sich der Wagen als mobile Steckdose nutzen lässt. Über einen Adapter können Besitzer Geräte wie Heizlüfter, E-Bikes oder Elektrowerkzeug direkt aus der Antriebsbatterie mit Strom versorgen. Die Leistung liegt je nach Land bei etwa drei bis 3,7 Kilowatt, in Deutschland sind 16 Ampere bei 230 Volt möglich. Der Adapter soll ab dem nächsten Monat erhältlich sein und kostet im deutschen Shop 115 Euro. Die Nutzung selbst ist laut Tesla kostenlos, solange der Akku genug Ladung hat. In der App oder auf dem Touchdisplay lässt sich ein Entladelimit festlegen. Voraussetzung ist ein Fahrzeug, das ab Ende 2026 gebaut wurde, außerdem eine passende Softwareversion. Tesla nennt das Ganze „Powershare“, bisher bezeichnet der Begriff aber nur das Versorgen einzelner Geräte.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/23/neue-tesla-model-y-und-model-3-sind-ab-sofort-v2l-faehig/",
+      "glossary": [
+        {
+          "form": "Funktion",
+          "lemma": "Funktion",
+          "article": "die",
+          "tr": "işlev, özellik"
+        },
+        {
+          "form": "Steckdose",
+          "lemma": "Steckdose",
+          "article": "die",
+          "tr": "priz"
+        },
+        {
+          "form": "Adapter",
+          "lemma": "Adapter",
+          "article": "der",
+          "tr": "adaptör"
+        },
+        {
+          "form": "Besitzer",
+          "lemma": "Besitzer",
+          "article": "der",
+          "tr": "sahipler"
+        },
+        {
+          "form": "Heizlüfter",
+          "lemma": "Heizlüfter",
+          "article": "der",
+          "tr": "fanlı ısıtıcı"
+        },
+        {
+          "form": "Elektrowerkzeug",
+          "lemma": "Elektrowerkzeug",
+          "article": "das",
+          "tr": "elektrikli alet"
+        },
+        {
+          "form": "Antriebsbatterie",
+          "lemma": "Antriebsbatterie",
+          "article": "die",
+          "tr": "çekiş bataryası"
+        },
+        {
+          "form": "versorgen",
+          "lemma": "versorgen",
+          "article": null,
+          "tr": "beslemek, tedarik etmek"
+        },
+        {
+          "form": "Leistung",
+          "lemma": "Leistung",
+          "article": "die",
+          "tr": "güç"
+        },
+        {
+          "form": "erhältlich",
+          "lemma": "erhältlich",
+          "article": null,
+          "tr": "satın alınabilir"
+        },
+        {
+          "form": "kostenlos",
+          "lemma": "kostenlos",
+          "article": null,
+          "tr": "ücretsiz"
+        },
+        {
+          "form": "Ladung",
+          "lemma": "Ladung",
+          "article": "die",
+          "tr": "şarj"
+        },
+        {
+          "form": "Entladelimit",
+          "lemma": "Entladelimit",
+          "article": "das",
+          "tr": "deşarj sınırı"
+        },
+        {
+          "form": "festlegen",
+          "lemma": "festlegen",
+          "article": null,
+          "tr": "belirlemek"
+        },
+        {
+          "form": "Voraussetzung",
+          "lemma": "Voraussetzung",
+          "article": "die",
+          "tr": "ön koşul"
+        },
+        {
+          "form": "Softwareversion",
+          "lemma": "Softwareversion",
+          "article": "die",
+          "tr": "yazılım sürümü"
+        },
+        {
+          "form": "bezeichnet",
+          "lemma": "bezeichnen",
+          "article": null,
+          "tr": "adlandırmak, ifade etmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Steckdose",
+          "article": "die",
+          "tr": "priz",
+          "example_de": "Im Zug gibt es leider keine freie Steckdose."
+        },
+        {
+          "de": "jemanden mit Strom versorgen",
+          "article": null,
+          "tr": "birine elektrik sağlamak",
+          "example_de": "Das Solardach versorgt das ganze Haus mit Strom."
+        },
+        {
+          "de": "eine Grenze festlegen",
+          "article": null,
+          "tr": "bir sınır belirlemek",
+          "example_de": "Ich habe ein Limit für mein Handydaten festgelegt."
+        },
+        {
+          "de": "Voraussetzung",
+          "article": "die",
+          "tr": "ön koşul",
+          "example_de": "Ein gültiger Ausweis ist die Voraussetzung für die Anmeldung."
+        },
+        {
+          "de": "erhältlich sein",
+          "article": null,
+          "tr": "temin edilebilir olmak",
+          "example_de": "Das Modell ist ab Februar im Handel erhältlich."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was kostet der Adapter im deutschen Shop?",
+          "options": [
+            "15 Euro",
+            "55 Euro",
+            "115 Euro",
+            "1.150 Euro"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Wofür kann man die Funktion nutzen?",
+          "options": [
+            "Um andere Geräte mit Strom zu versorgen",
+            "Um das Auto schneller zu machen",
+            "Um Musik zu streamen",
+            "Um den Reifendruck zu messen"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-chatgpt-skydive-easter-egg",
+      "category": "tech",
+      "title_de": "ChatGPT Skydive: Versteckte Lichterkette",
+      "summary_de": "OpenAI hat Mitte Dezember ein Werkzeug namens ChatGPT Skydive veröffentlicht, mit dem Nutzer in Echtzeit mit agentischen KI-Modellen sprechen können, die schnell auf Anweisungen reagieren. Jetzt wurde darin ein weihnachtliches Easter Egg entdeckt. Wer das Tool auf einem Mac startet, die Eingabezeile öffnet und „/festive“ eingibt, sieht, wie sich eine Lichterkette um das Feld legt. Der eingegebene Text verschwindet dabei. OpenAI hat nicht bestätigt, ob der Effekt zeitlich begrenzt ist. Denkbar wäre, dass er nach einem Update im neuen Jahr wieder verschwindet. Skydive ist ein Premium-Angebot für Privatnutzer mit Pro-Abo und für Unternehmen mit Business-Premium. Beide Abos kosten laut Bericht rund 100 US-Dollar im Monat.",
+      "source_name": "t3n",
+      "source_url": "https://t3n.de/news/easter-egg-in-chatgpt-skydive-entdeckt-so-wird-es-ausgeloest-1779951/",
+      "glossary": [
+        {
+          "form": "Werkzeug",
+          "lemma": "Werkzeug",
+          "article": "das",
+          "tr": "araç"
+        },
+        {
+          "form": "veröffentlicht",
+          "lemma": "veröffentlichen",
+          "article": null,
+          "tr": "yayımlamak"
+        },
+        {
+          "form": "Echtzeit",
+          "lemma": "Echtzeit",
+          "article": "die",
+          "tr": "gerçek zamanlı"
+        },
+        {
+          "form": "agentischen",
+          "lemma": "agentisch",
+          "article": null,
+          "tr": "ajan tabanlı"
+        },
+        {
+          "form": "Anweisungen",
+          "lemma": "Anweisung",
+          "article": "die",
+          "tr": "talimatlar"
+        },
+        {
+          "form": "reagieren",
+          "lemma": "reagieren",
+          "article": null,
+          "tr": "tepki vermek"
+        },
+        {
+          "form": "weihnachtliches",
+          "lemma": "weihnachtlich",
+          "article": null,
+          "tr": "Noel temalı"
+        },
+        {
+          "form": "entdeckt",
+          "lemma": "entdecken",
+          "article": null,
+          "tr": "keşfetmek"
+        },
+        {
+          "form": "Eingabezeile",
+          "lemma": "Eingabezeile",
+          "article": "die",
+          "tr": "giriş satırı"
+        },
+        {
+          "form": "Lichterkette",
+          "lemma": "Lichterkette",
+          "article": "die",
+          "tr": "ışık zinciri"
+        },
+        {
+          "form": "bestätigt",
+          "lemma": "bestätigen",
+          "article": null,
+          "tr": "doğrulamak"
+        },
+        {
+          "form": "zeitlich",
+          "lemma": "zeitlich",
+          "article": null,
+          "tr": "zamansal"
+        },
+        {
+          "form": "begrenzt",
+          "lemma": "begrenzt",
+          "article": null,
+          "tr": "sınırlı"
+        },
+        {
+          "form": "Denkbar",
+          "lemma": "denkbar",
+          "article": null,
+          "tr": "akla yatkın, olası"
+        },
+        {
+          "form": "Privatnutzer",
+          "lemma": "Privatnutzer",
+          "article": "der",
+          "tr": "bireysel kullanıcılar"
+        },
+        {
+          "form": "Abos",
+          "lemma": "Abo",
+          "article": "das",
+          "tr": "abonelikler"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Easter Egg",
+          "article": "das",
+          "tr": "gizli sürpriz",
+          "example_de": "In dem Spiel habe ich ein witziges Easter Egg gefunden."
+        },
+        {
+          "de": "auf etwas reagieren",
+          "article": null,
+          "tr": "bir şeye tepki vermek",
+          "example_de": "Er hat nicht auf meine Nachricht reagiert."
+        },
+        {
+          "de": "etwas bestätigen",
+          "article": null,
+          "tr": "bir şeyi doğrulamak",
+          "example_de": "Die Firma hat den Termin noch nicht bestätigt."
+        },
+        {
+          "de": "zeitlich begrenzt sein",
+          "article": null,
+          "tr": "süreli olmak",
+          "example_de": "Das Angebot ist nur zeitlich begrenzt gültig."
+        },
+        {
+          "de": "ein Abo abschließen",
+          "article": null,
+          "tr": "abonelik yapmak",
+          "example_de": "Ich habe ein Abo für einen Musikdienst abgeschlossen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was muss man eingeben, um das Easter Egg auszulösen?",
+          "options": [
+            "„/christmas“",
+            "„/festive“",
+            "„/snow“",
+            "„/lights“"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was ist unklar?",
+          "options": [
+            "Wie viel Skydive kostet",
+            "Auf welchem Gerät es läuft",
+            "Ob der Effekt nur zeitlich begrenzt ist",
+            "Wer das Tool entwickelt hat"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-bitkom-smartphone-heiligabend",
+      "category": "de",
+      "title_de": "Smartphone an Heiligabend: Wo es stört",
+      "summary_de": "Der Digitalverband Bitkom hat untersucht, wie Menschen in Deutschland an Heiligabend mit dem Smartphone umgehen. Befragt wurden gut 1.000 Personen ab 16 Jahren, von denen 912 den Heiligen Abend feiern. 85 Prozent finden, dass das Handy im Weihnachtsgottesdienst nichts zu suchen hat, und mehr als zwei Drittel halten es beim gemeinsamen Essen für unpassend. Bei der Bescherung stört es dagegen nur noch 32 Prozent. Fast ein Drittel greift an diesem Abend häufiger zum Telefon als sonst, bei den 16- bis 29-Jährigen sind es sogar 40 Prozent. Ältere empfinden das Gerät eher als Störung des gemütlichen Beisammenseins als Jüngere. Im Jahr 2019 hatten noch 79 Prozent feste Regeln, inzwischen sind es weniger als die Hälfte. Ein Bitkom-Experte meint, das Smartphone könne Weihnachten bereichern, solle aber nicht im Mittelpunkt stehen.",
+      "source_name": "t3n (Bitkom-Umfrage)",
+      "source_url": "https://t3n.de/news/weihnachten-2026-in-diesen-momenten-ist-das-smartphone-fuer-die-meisten-tabu-1779965/",
+      "glossary": [
+        {
+          "form": "Digitalverband",
+          "lemma": "Digitalverband",
+          "article": "der",
+          "tr": "dijital sektör birliği"
+        },
+        {
+          "form": "untersucht",
+          "lemma": "untersuchen",
+          "article": null,
+          "tr": "incelemek"
+        },
+        {
+          "form": "umgehen",
+          "lemma": "umgehen",
+          "article": null,
+          "tr": "(ile) başa çıkmak, kullanmak"
+        },
+        {
+          "form": "Befragt",
+          "lemma": "befragen",
+          "article": null,
+          "tr": "anket yapmak"
+        },
+        {
+          "form": "Weihnachtsgottesdienst",
+          "lemma": "Weihnachtsgottesdienst",
+          "article": "der",
+          "tr": "Noel ayini"
+        },
+        {
+          "form": "unpassend",
+          "lemma": "unpassend",
+          "article": null,
+          "tr": "uygunsuz"
+        },
+        {
+          "form": "Bescherung",
+          "lemma": "Bescherung",
+          "article": "die",
+          "tr": "hediye açma töreni"
+        },
+        {
+          "form": "stört",
+          "lemma": "stören",
+          "article": null,
+          "tr": "rahatsız etmek"
+        },
+        {
+          "form": "häufiger",
+          "lemma": "häufig",
+          "article": null,
+          "tr": "daha sık"
+        },
+        {
+          "form": "empfinden",
+          "lemma": "empfinden",
+          "article": null,
+          "tr": "hissetmek, algılamak"
+        },
+        {
+          "form": "Störung",
+          "lemma": "Störung",
+          "article": "die",
+          "tr": "rahatsızlık"
+        },
+        {
+          "form": "gemütlichen",
+          "lemma": "gemütlich",
+          "article": null,
+          "tr": "samimi, rahat"
+        },
+        {
+          "form": "Beisammenseins",
+          "lemma": "Beisammensein",
+          "article": "das",
+          "tr": "bir arada olma"
+        },
+        {
+          "form": "Regeln",
+          "lemma": "Regel",
+          "article": "die",
+          "tr": "kurallar"
+        },
+        {
+          "form": "bereichern",
+          "lemma": "bereichern",
+          "article": null,
+          "tr": "zenginleştirmek"
+        },
+        {
+          "form": "Mittelpunkt",
+          "lemma": "Mittelpunkt",
+          "article": "der",
+          "tr": "merkez"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "mit etwas umgehen",
+          "article": null,
+          "tr": "bir şeyle başa çıkmak",
+          "example_de": "Wie gehst du mit Stress um?"
+        },
+        {
+          "de": "jemanden stören",
+          "article": null,
+          "tr": "birini rahatsız etmek",
+          "example_de": "Bitte stör mich nicht beim Lernen."
+        },
+        {
+          "de": "im Mittelpunkt stehen",
+          "article": null,
+          "tr": "ilgi odağı olmak",
+          "example_de": "Beim Geburtstag steht das Geburtstagskind im Mittelpunkt."
+        },
+        {
+          "de": "etwas als störend empfinden",
+          "article": null,
+          "tr": "bir şeyi rahatsız edici bulmak",
+          "example_de": "Viele empfinden laute Musik im Zug als störend."
+        },
+        {
+          "de": "Regeln aufstellen",
+          "article": null,
+          "tr": "kurallar koymak",
+          "example_de": "In unserer WG haben wir Regeln für den Putzplan aufgestellt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele Befragte finden das Handy im Weihnachtsgottesdienst unpassend?",
+          "options": [
+            "32 Prozent",
+            "48 Prozent",
+            "79 Prozent",
+            "85 Prozent"
+          ],
+          "answer_index": 3
+        },
+        {
+          "question_de": "Was bedeutet „etwas bereichern“?",
+          "options": [
+            "etwas verbieten",
+            "etwas besser oder reicher machen",
+            "etwas verstecken",
+            "etwas teurer machen"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-robotaxi-berlin",
+      "category": "de",
+      "title_de": "Fahrerlose Taxis: Tests in Berlin ab Frühjahr 2027",
+      "summary_de": "In Berlin sollen bald fahrerlose Taxis getestet werden. Das Start-up Verne arbeitet dafür mit dem chinesischen Technikanbieter Pony.ai und dem Fahrdienst Uber zusammen. Verne hat bereits damit begonnen, die Straßen der Hauptstadt zu kartieren. Die Testfahrten sollen im Frühjahr 2027 im Zentrum starten und zunächst Teile von drei Bezirken abdecken. Bis Ende 2027 soll daraus ein kommerzieller Dienst ohne Fahrer werden. Buchen lassen sich die Fahrten dann sowohl über die Verne-App als auch über die App von Uber. Grundlage sind bundesweit gültige Erprobungsgenehmigungen, die das Kraftfahrt-Bundesamt erteilt hat. Auch in München tut sich etwas: Dort läuft seit November ein Pilotprojekt, und Waymo kartiert die Stadt seit dem Herbst. In Deutschland sitzt bei den Tests derzeit noch ein Sicherheitsfahrer an Bord.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html",
+      "glossary": [
+        {
+          "form": "fahrerlose",
+          "lemma": "fahrerlos",
+          "article": null,
+          "tr": "sürücüsüz"
+        },
+        {
+          "form": "Technikanbieter",
+          "lemma": "Technikanbieter",
+          "article": "der",
+          "tr": "teknoloji sağlayıcı"
+        },
+        {
+          "form": "Fahrdienst",
+          "lemma": "Fahrdienst",
+          "article": "der",
+          "tr": "sürüş hizmeti"
+        },
+        {
+          "form": "kartieren",
+          "lemma": "kartieren",
+          "article": null,
+          "tr": "haritalamak"
+        },
+        {
+          "form": "Testfahrten",
+          "lemma": "Testfahrt",
+          "article": "die",
+          "tr": "test sürüşleri"
+        },
+        {
+          "form": "Bezirken",
+          "lemma": "Bezirk",
+          "article": "der",
+          "tr": "ilçeler, semtler"
+        },
+        {
+          "form": "abdecken",
+          "lemma": "abdecken",
+          "article": null,
+          "tr": "kapsamak"
+        },
+        {
+          "form": "kommerzieller",
+          "lemma": "kommerziell",
+          "article": null,
+          "tr": "ticari"
+        },
+        {
+          "form": "Buchen",
+          "lemma": "buchen",
+          "article": null,
+          "tr": "rezervasyon yapmak"
+        },
+        {
+          "form": "Grundlage",
+          "lemma": "Grundlage",
+          "article": "die",
+          "tr": "temel, dayanak"
+        },
+        {
+          "form": "Erprobungsgenehmigungen",
+          "lemma": "Erprobungsgenehmigung",
+          "article": "die",
+          "tr": "deneme izinleri"
+        },
+        {
+          "form": "erteilt",
+          "lemma": "erteilen",
+          "article": null,
+          "tr": "vermek (izin)"
+        },
+        {
+          "form": "Pilotprojekt",
+          "lemma": "Pilotprojekt",
+          "article": "das",
+          "tr": "pilot proje"
+        },
+        {
+          "form": "Sicherheitsfahrer",
+          "lemma": "Sicherheitsfahrer",
+          "article": "der",
+          "tr": "güvenlik sürücüsü"
+        },
+        {
+          "form": "derzeit",
+          "lemma": "derzeit",
+          "article": null,
+          "tr": "şu anda"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "eine Genehmigung erteilen",
+          "article": null,
+          "tr": "izin vermek",
+          "example_de": "Die Stadt hat uns die Genehmigung für das Fest erteilt."
+        },
+        {
+          "de": "etwas abdecken",
+          "article": null,
+          "tr": "bir şeyi kapsamak",
+          "example_de": "Die Versicherung deckt diesen Schaden nicht ab."
+        },
+        {
+          "de": "eine Fahrt buchen",
+          "article": null,
+          "tr": "yolculuk ayırtmak",
+          "example_de": "Ich buche die Fahrt lieber in der App."
+        },
+        {
+          "de": "Pilotprojekt",
+          "article": "das",
+          "tr": "pilot proje",
+          "example_de": "Die Uni startet ein Pilotprojekt mit digitalen Prüfungen."
+        },
+        {
+          "de": "sich etwas tun",
+          "article": null,
+          "tr": "bir şeyler olmak / hareketlenmek",
+          "example_de": "In der Stadt tut sich gerade viel beim Nahverkehr."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wann sollen die Testfahrten in Berlin beginnen?",
+          "options": [
+            "Im Frühjahr 2027",
+            "Im Sommer 2026",
+            "Im Herbst 2028",
+            "Im Januar 2026"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was gilt bei den Tests in Deutschland derzeit?",
+          "options": [
+            "Kein Mensch ist im Auto.",
+            "Es sitzt noch ein Sicherheitsfahrer an Bord.",
+            "Nur Uber darf fahren.",
+            "Die Fahrten sind kostenlos."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-koeln-wintermaerchen",
+      "category": "nrw",
+      "title_de": "Köln: Heinzels Wintermärchen läuft noch bis Januar",
+      "summary_de": "Wer nach den Feiertagen noch Weihnachtsstimmung möchte, hat in einigen Städten Glück. In Köln läuft „Heinzels Wintermärchen“ auf dem Heumarkt noch bis zum 10. Januar 2027. Der Markt war an Heiligabend und am ersten Weihnachtstag geschlossen, ab dem 26. Dezember ist er täglich von 11 bis 21 Uhr geöffnet. Besucher finden dort mehr als 100 Stände, thematisch gestaltete Gassen und eine große Eisbahn. Andere Kölner Märkte sind dagegen schon vorbei: Der Markt auf dem Alter Markt hat bereits geendet, und auch der Weihnachtsmarkt am Dom ist beendet. Die Zusammenstellung von watson nennt zudem Märkte in Berlin, Lübeck, Speyer, Baden-Baden und Dresden, die teils bis in den Januar weitermachen. Für Düsseldorf nennt der Artikel allerdings keinen Markt.",
+      "source_name": "watson.de",
+      "source_url": "https://www.watson.de/leben/urlaub-freizeit/184882948-an-der-besinnlichen-zeit-festhalten-diese-weihnachtsmaerkte-haben-nach-weihnachten-noch-geoeffnet",
+      "glossary": [
+        {
+          "form": "Feiertagen",
+          "lemma": "Feiertag",
+          "article": "der",
+          "tr": "tatiller"
+        },
+        {
+          "form": "Weihnachtsstimmung",
+          "lemma": "Weihnachtsstimmung",
+          "article": "die",
+          "tr": "Noel havası"
+        },
+        {
+          "form": "Heumarkt",
+          "lemma": "Heumarkt",
+          "article": "der",
+          "tr": "Heumarkt (meydan)"
+        },
+        {
+          "form": "geschlossen",
+          "lemma": "geschlossen",
+          "article": null,
+          "tr": "kapalı"
+        },
+        {
+          "form": "Besucher",
+          "lemma": "Besucher",
+          "article": "der",
+          "tr": "ziyaretçiler"
+        },
+        {
+          "form": "Stände",
+          "lemma": "Stand",
+          "article": "der",
+          "tr": "tezgâhlar"
+        },
+        {
+          "form": "thematisch",
+          "lemma": "thematisch",
+          "article": null,
+          "tr": "tema olarak"
+        },
+        {
+          "form": "gestaltete",
+          "lemma": "gestalten",
+          "article": null,
+          "tr": "tasarlanmış"
+        },
+        {
+          "form": "Gassen",
+          "lemma": "Gasse",
+          "article": "die",
+          "tr": "dar sokaklar"
+        },
+        {
+          "form": "Eisbahn",
+          "lemma": "Eisbahn",
+          "article": "die",
+          "tr": "buz pisti"
+        },
+        {
+          "form": "beendet",
+          "lemma": "beenden",
+          "article": null,
+          "tr": "sona ermek, bitirmek"
+        },
+        {
+          "form": "Zusammenstellung",
+          "lemma": "Zusammenstellung",
+          "article": "die",
+          "tr": "derleme, liste"
+        },
+        {
+          "form": "zudem",
+          "lemma": "zudem",
+          "article": null,
+          "tr": "ayrıca"
+        },
+        {
+          "form": "weitermachen",
+          "lemma": "weitermachen",
+          "article": null,
+          "tr": "devam etmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Weihnachtsstimmung",
+          "article": "die",
+          "tr": "Noel havası",
+          "example_de": "Mit Lichterketten kommt bei uns schnell Weihnachtsstimmung auf."
+        },
+        {
+          "de": "geschlossen haben",
+          "article": null,
+          "tr": "kapalı olmak",
+          "example_de": "Am Feiertag haben die meisten Läden geschlossen."
+        },
+        {
+          "de": "Eisbahn",
+          "article": "die",
+          "tr": "buz pisti",
+          "example_de": "Wir gehen am Wochenende auf die Eisbahn."
+        },
+        {
+          "de": "bis in den Januar",
+          "article": null,
+          "tr": "Ocak ayına kadar",
+          "example_de": "Die Aktion läuft bis in den Januar."
+        },
+        {
+          "de": "täglich geöffnet sein",
+          "article": null,
+          "tr": "her gün açık olmak",
+          "example_de": "Der Markt ist täglich ab 11 Uhr geöffnet."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Bis wann läuft „Heinzels Wintermärchen“?",
+          "options": [
+            "Bis 24. Dezember 2026",
+            "Bis 31. Dezember 2026",
+            "Bis 10. Januar 2027",
+            "Bis 1. Februar 2027"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was bedeutet „geschlossen“?",
+          "options": [
+            "Nicht geöffnet",
+            "Sehr voll",
+            "Besonders teuer",
+            "Neu eröffnet"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-path-of-exile-2-geschenk",
+      "category": "gaming",
+      "title_de": "Path of Exile 2: Gratis-Überraschungskiste zu den Feiertagen",
+      "summary_de": "Die Entwickler von Path of Exile 2 verschenken zu den Feiertagen eine Überraschungskiste mit kosmetischen Gegenständen. In der Kiste stecken Skins und Shop-Items passend zur aktuellen Liga, ein Gegenstand ist mindestens 50 Münzen wert. Insgesamt kommen rund 60 verschiedene Items infrage, für die man sonst echtes Geld bezahlen müsste. Wer sie bekommen will, muss den Ingame-Shop im Spiel einmal öffnen, die Webseite reicht nicht. Außerdem muss der Account vor dem Veröffentlichungstag angelegt worden sein. Bis die Kiste im Reiter „Verbrauchbares“ auftaucht, kann es bis zu 30 Minuten dauern. Die Aktion läuft bis zum 8. Januar 2027 um 11:59 Uhr MEZ. Nach Angaben der Entwickler erhält man keine Items doppelt; besitzt man schon alles, gibt es stattdessen zwei andere Überraschungskisten.",
+      "source_name": "MeinMMO",
+      "source_url": "https://mein-mmo.de/path-of-exile-2-gratis-mysterybox-feiertage-2026/",
+      "glossary": [
+        {
+          "form": "Entwickler",
+          "lemma": "Entwickler",
+          "article": "der",
+          "tr": "geliştiriciler"
+        },
+        {
+          "form": "verschenken",
+          "lemma": "verschenken",
+          "article": null,
+          "tr": "hediye etmek"
+        },
+        {
+          "form": "Überraschungskiste",
+          "lemma": "Überraschungskiste",
+          "article": "die",
+          "tr": "sürpriz kutu"
+        },
+        {
+          "form": "kosmetischen",
+          "lemma": "kosmetisch",
+          "article": null,
+          "tr": "kozmetik (görsel)"
+        },
+        {
+          "form": "Gegenständen",
+          "lemma": "Gegenstand",
+          "article": "der",
+          "tr": "eşyalar"
+        },
+        {
+          "form": "Münzen",
+          "lemma": "Münze",
+          "article": "die",
+          "tr": "jetonlar, madeni paralar"
+        },
+        {
+          "form": "infrage",
+          "lemma": "infrage",
+          "article": null,
+          "tr": "söz konusu"
+        },
+        {
+          "form": "Reiter",
+          "lemma": "Reiter",
+          "article": "der",
+          "tr": "sekme"
+        },
+        {
+          "form": "auftaucht",
+          "lemma": "auftauchen",
+          "article": null,
+          "tr": "ortaya çıkmak"
+        },
+        {
+          "form": "Aktion",
+          "lemma": "Aktion",
+          "article": "die",
+          "tr": "kampanya"
+        },
+        {
+          "form": "angelegt",
+          "lemma": "anlegen",
+          "article": null,
+          "tr": "oluşturmak (hesap)"
+        },
+        {
+          "form": "doppelt",
+          "lemma": "doppelt",
+          "article": null,
+          "tr": "çift"
+        },
+        {
+          "form": "besitzt",
+          "lemma": "besitzen",
+          "article": null,
+          "tr": "sahip olmak"
+        },
+        {
+          "form": "stattdessen",
+          "lemma": "stattdessen",
+          "article": null,
+          "tr": "onun yerine"
+        },
+        {
+          "form": "Veröffentlichungstag",
+          "lemma": "Veröffentlichungstag",
+          "article": "der",
+          "tr": "çıkış günü"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "infrage kommen",
+          "article": null,
+          "tr": "söz konusu olmak",
+          "example_de": "Für den Job kommen nur zwei Bewerber infrage."
+        },
+        {
+          "de": "einen Account anlegen",
+          "article": null,
+          "tr": "hesap oluşturmak",
+          "example_de": "Ich habe mir ein neues Konto angelegt."
+        },
+        {
+          "de": "auftauchen",
+          "article": null,
+          "tr": "ortaya çıkmak",
+          "example_de": "Plötzlich tauchte eine Fehlermeldung auf."
+        },
+        {
+          "de": "Aktion",
+          "article": "die",
+          "tr": "kampanya",
+          "example_de": "Die Aktion im Shop endet am Sonntag."
+        },
+        {
+          "de": "etwas doppelt haben",
+          "article": null,
+          "tr": "bir şeyden iki tane olmak",
+          "example_de": "Ich habe das Buch doppelt bekommen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was muss man tun, um die Kiste zu bekommen?",
+          "options": [
+            "Eine E-Mail schreiben",
+            "Den Ingame-Shop einmal öffnen",
+            "Eine Liga abschließen",
+            "Eine Münze bezahlen"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was passiert, wenn man schon alle Items besitzt?",
+          "options": [
+            "Man bekommt nichts.",
+            "Man bekommt Geld zurück.",
+            "Man bekommt zwei andere Überraschungskisten.",
+            "Der Account wird gesperrt."
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-helldivers-2-roadmap-2027",
+      "category": "gaming",
+      "title_de": "Helldivers 2: Roadmap für 2027",
+      "summary_de": "Das Studio Arrowhead hat die Pläne für Helldivers 2 im Jahr 2027 vorgestellt. Im Januar soll Update 8.1.0 neue Gegner für die Terminiden, ein überarbeitetes Booster-System und eine neue Kriegsanleihe bringen. Im Februar folgen Verbesserungen im Kampf, etwa weniger Ragdoll-Effekte. Außerdem sollen zwei alte Ärgernisse verschwinden: Taktikausrüstung prallt bisher an manchen Oberflächen ab, und die Landekapseln lassen sich nicht den ganzen Anflug über steuern. Im März will Arrowhead erste Details zu Update 9.0.0 zeigen; einen Termin gibt es noch nicht. Aktuell läuft außerdem das Event „Festival of Reckoning“. Es schenkt Spielern 100 Medaillen und hebt das Limit dauerhaft von 250 auf 350 an. Dazu gibt es zwei zeitlich begrenzte Ausrüstungen, nämlich Orbital Confetti und Eagle Fly By.",
+      "source_name": "PC Games",
+      "source_url": "https://www.pcgames.de/Helldivers-2-Spiel-74479/News/Updates-2027-Roadmap-Weihnachtsgeschenke-1563267/",
+      "glossary": [
+        {
+          "form": "Gegner",
+          "lemma": "Gegner",
+          "article": "der",
+          "tr": "düşmanlar, rakipler"
+        },
+        {
+          "form": "überarbeitetes",
+          "lemma": "überarbeiten",
+          "article": null,
+          "tr": "elden geçirilmiş"
+        },
+        {
+          "form": "Kriegsanleihe",
+          "lemma": "Kriegsanleihe",
+          "article": "die",
+          "tr": "savaş tahvili (Warbond)"
+        },
+        {
+          "form": "Verbesserungen",
+          "lemma": "Verbesserung",
+          "article": "die",
+          "tr": "iyileştirmeler"
+        },
+        {
+          "form": "Ärgernisse",
+          "lemma": "Ärgernis",
+          "article": "das",
+          "tr": "can sıkıcı sorunlar"
+        },
+        {
+          "form": "Taktikausrüstung",
+          "lemma": "Taktikausrüstung",
+          "article": "die",
+          "tr": "taktik ekipmanı"
+        },
+        {
+          "form": "prallt",
+          "lemma": "abprallen",
+          "article": null,
+          "tr": "sekmek"
+        },
+        {
+          "form": "Oberflächen",
+          "lemma": "Oberfläche",
+          "article": "die",
+          "tr": "yüzeyler"
+        },
+        {
+          "form": "Landekapseln",
+          "lemma": "Landekapsel",
+          "article": "die",
+          "tr": "iniş kapsülleri"
+        },
+        {
+          "form": "Anflug",
+          "lemma": "Anflug",
+          "article": "der",
+          "tr": "yaklaşma"
+        },
+        {
+          "form": "steuern",
+          "lemma": "steuern",
+          "article": null,
+          "tr": "yönlendirmek, kontrol etmek"
+        },
+        {
+          "form": "Termin",
+          "lemma": "Termin",
+          "article": "der",
+          "tr": "tarih, randevu"
+        },
+        {
+          "form": "Medaillen",
+          "lemma": "Medaille",
+          "article": "die",
+          "tr": "madalyalar"
+        },
+        {
+          "form": "dauerhaft",
+          "lemma": "dauerhaft",
+          "article": null,
+          "tr": "kalıcı olarak"
+        },
+        {
+          "form": "zeitlich",
+          "lemma": "zeitlich",
+          "article": null,
+          "tr": "zaman bakımından"
+        },
+        {
+          "form": "begrenzte",
+          "lemma": "begrenzt",
+          "article": null,
+          "tr": "sınırlı"
+        },
+        {
+          "form": "Ausrüstungen",
+          "lemma": "Ausrüstung",
+          "article": "die",
+          "tr": "ekipmanlar"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "ein Ärgernis",
+          "article": null,
+          "tr": "can sıkıcı şey",
+          "example_de": "Die langen Ladezeiten sind ein echtes Ärgernis."
+        },
+        {
+          "de": "ein Termin steht fest",
+          "article": null,
+          "tr": "tarih belli",
+          "example_de": "Der Termin für das Update steht noch nicht fest."
+        },
+        {
+          "de": "dauerhaft",
+          "article": null,
+          "tr": "kalıcı",
+          "example_de": "Der Fehler wurde dauerhaft behoben."
+        },
+        {
+          "de": "etwas überarbeiten",
+          "article": null,
+          "tr": "bir şeyi elden geçirmek",
+          "example_de": "Ich überarbeite gerade meinen Lebenslauf."
+        },
+        {
+          "de": "von etwas abprallen",
+          "article": null,
+          "tr": "bir şeyden sekmek",
+          "example_de": "Der Ball prallte von der Wand ab."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wann sollen erste Details zu Update 9.0.0 gezeigt werden?",
+          "options": [
+            "Im Januar",
+            "Im Februar",
+            "Im März",
+            "Im Dezember"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was passiert mit dem Medaillenlimit?",
+          "options": [
+            "Es wird dauerhaft von 250 auf 350 erhöht.",
+            "Es wird abgeschafft.",
+            "Es wird halbiert.",
+            "Es bleibt gleich."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-silksong-steelslayer",
+      "category": "gaming",
+      "title_de": "Hollow Knight: Silksong bekommt zweiten Gratis-DLC „Steelslayer“",
+      "summary_de": "Team Cherry hat kurz vor Weihnachten den zweiten kostenlosen Zusatzinhalt für Hollow Knight: Silksong angekündigt. Er heißt „Steelslayer“ und soll im Jahr 2027 erscheinen. Laut den Entwicklern warten neue Bosskämpfe, zusätzliche Werkzeuge für das Arsenal und neue Musik von Chris Larkin. Im Trailer sind kurz drei gefährliche Insektenkrieger zu sehen, angeführt von Steel Assassin Sharpe. Die Figur geht auf einen Unterstützer der Kickstarter-Kampagne zurück. Der erste kostenlose DLC „Sea of Sorrow“ war etwa zwei Wochen zuvor erschienen und brachte das Spiel zurück in die Top 10 der Steam-Charts. Zugleich gab es ein PC-Update, das kleinere Probleme beheben soll; die Konsolen sollen es im neuen Jahr bekommen. Ob danach weitere Gratis-Inhalte folgen, ist bisher offen.",
+      "source_name": "PC Games",
+      "source_url": "https://www.pcgames.de/Hollow-Knight-Silksong-Spiel-62187/News/Steelslayer-Zweiter-Kostenloser-DLC-1563258/",
+      "glossary": [
+        {
+          "form": "Zusatzinhalt",
+          "lemma": "Zusatzinhalt",
+          "article": "der",
+          "tr": "ek içerik"
+        },
+        {
+          "form": "angekündigt",
+          "lemma": "ankündigen",
+          "article": null,
+          "tr": "duyurmak"
+        },
+        {
+          "form": "Entwicklern",
+          "lemma": "Entwickler",
+          "article": "der",
+          "tr": "geliştiriciler"
+        },
+        {
+          "form": "Bosskämpfe",
+          "lemma": "Bosskampf",
+          "article": "der",
+          "tr": "boss savaşları"
+        },
+        {
+          "form": "Werkzeuge",
+          "lemma": "Werkzeug",
+          "article": "das",
+          "tr": "aletler"
+        },
+        {
+          "form": "Arsenal",
+          "lemma": "Arsenal",
+          "article": "das",
+          "tr": "cephanelik"
+        },
+        {
+          "form": "Insektenkrieger",
+          "lemma": "Insektenkrieger",
+          "article": "der",
+          "tr": "böcek savaşçıları"
+        },
+        {
+          "form": "angeführt",
+          "lemma": "anführen",
+          "article": null,
+          "tr": "liderlik etmek"
+        },
+        {
+          "form": "Unterstützer",
+          "lemma": "Unterstützer",
+          "article": "der",
+          "tr": "destekçi"
+        },
+        {
+          "form": "Kampagne",
+          "lemma": "Kampagne",
+          "article": "die",
+          "tr": "kampanya"
+        },
+        {
+          "form": "erschienen",
+          "lemma": "erscheinen",
+          "article": null,
+          "tr": "çıkmak, yayımlanmak"
+        },
+        {
+          "form": "beheben",
+          "lemma": "beheben",
+          "article": null,
+          "tr": "gidermek, düzeltmek"
+        },
+        {
+          "form": "Konsolen",
+          "lemma": "Konsole",
+          "article": "die",
+          "tr": "konsollar"
+        },
+        {
+          "form": "Gratis-Inhalte",
+          "lemma": "Gratis-Inhalt",
+          "article": "der",
+          "tr": "ücretsiz içerikler"
+        },
+        {
+          "form": "offen",
+          "lemma": "offen",
+          "article": null,
+          "tr": "belirsiz, açık"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Zusatzinhalt",
+          "article": "der",
+          "tr": "ek içerik",
+          "example_de": "Der Zusatzinhalt ist für alle Spieler kostenlos."
+        },
+        {
+          "de": "ein Problem beheben",
+          "article": null,
+          "tr": "sorunu gidermek",
+          "example_de": "Der Support hat das Problem schnell behoben."
+        },
+        {
+          "de": "ein Spiel erscheint",
+          "article": null,
+          "tr": "oyun çıkar",
+          "example_de": "Das Spiel erscheint nächsten Herbst."
+        },
+        {
+          "de": "etwas ist noch offen",
+          "article": null,
+          "tr": "bir şey henüz belirsiz",
+          "example_de": "Ob wir mitfahren, ist noch offen."
+        },
+        {
+          "de": "auf etwas zurückgehen",
+          "article": null,
+          "tr": "bir şeye dayanmak",
+          "example_de": "Der Name geht auf eine alte Legende zurück."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wann soll „Steelslayer“ erscheinen?",
+          "options": [
+            "Noch im Dezember 2026",
+            "Im Jahr 2027",
+            "Im Jahr 2030",
+            "Das ist schon erschienen"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „beheben“ in „Probleme beheben“?",
+          "options": [
+            "Probleme verursachen",
+            "Probleme lösen",
+            "Probleme verstecken",
+            "Probleme melden"
+          ],
+          "answer_index": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1794 @@
+{
+  "date": "2026-12-28",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Die Zugspitze ist mit 2.962 Metern der höchste Berg Deutschlands.",
+      "tr": "Zugspitze, 2.962 metreyle Almanya'nın en yüksek dağıdır.",
+      "source_url": "https://de.wikipedia.org/wiki/Zugspitze"
+    },
+    {
+      "de": "Ein Lichtjahr ist die Strecke, die das Licht im Vakuum in einem Jahr zurücklegt, das sind rund 9,46 Billionen Kilometer.",
+      "tr": "Bir ışık yılı, ışığın boşlukta bir yılda aldığı yoldur; bu yaklaşık 9,46 trilyon kilometre eder.",
+      "source_url": "https://de.wikipedia.org/wiki/Lichtjahr"
+    },
+    {
+      "de": "Istanbul liegt auf zwei Kontinenten: Der Bosporus trennt den europäischen vom asiatischen Teil der Stadt.",
+      "tr": "İstanbul iki kıtada yer alır: Boğaz, şehrin Avrupa yakasını Asya yakasından ayırır.",
+      "source_url": "https://de.wikipedia.org/wiki/Istanbul"
+    }
+  ],
+  "idiom": {
+    "de": "Etwas auf Eis legen.",
+    "meaning_tr": "Bir işi geçici olarak askıya almak, ertelemek.",
+    "literal_tr": "Bir şeyi buza koymak.",
+    "equivalent_tr": "Rafa kaldırmak",
+    "example_de": "Wegen der hohen Kosten hat die Stadt den Umbau erst einmal auf Eis gelegt.",
+    "example_tr": "Yüksek maliyetler yüzünden şehir yenileme işini şimdilik rafa kaldırdı."
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "In vielen Städten wird darüber gestritten, ob Cafés ihre Stühle bis spät in die Nacht draußen lassen dürfen. Anwohner klagen über Lärm, Wirte verweisen dagegen darauf, dass belebte Plätze auch sicherer wirken und zum Stadtleben gehören. Einige Kommunen haben deshalb Kompromisse gefunden: Die Außenplätze schließen früher, dafür dürfen die Lokale drinnen länger öffnen. Ob damit beide Seiten zufrieden sind, ist allerdings offen.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Städte beenden den Streit um Außenplätze am besten, indem sie alle Lokale früher schließen lassen.",
+        "Die nächtliche Außengastronomie ist umstritten, Kompromisse sind möglich, doch ihr Erfolg ist unsicher.",
+        "Anwohner und Wirte haben sich in den meisten Städten inzwischen auf gemeinsame Öffnungszeiten geeinigt.",
+        "Belebte Plätze wirken sicherer, weshalb Städte die Außengastronomie stärker fördern sollten."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Text: Streit, Kompromissbeispiele und am Ende offene Frage, ob alle zufrieden sind; das fasst B zusammen. D greift nur ein Detail (Sicherheit) der Wirte heraus, A und C verallgemeinern bzw. behaupten eine Einigung, die der Text nicht nennt."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "Fitnessarmbänder versprechen, den Schlaf genau zu vermessen. Tatsächlich erkennen sie zuverlässig, wie lange jemand im Bett liegt und sich kaum bewegt. Die einzelnen Schlafphasen schätzen sie dagegen nur grob, denn dafür wären Messungen der Hirnströme nötig, wie sie in Schlaflaboren üblich sind. Wer sich nach einer Nacht müde fühlt, sollte deshalb dem eigenen Gefühl mindestens so sehr trauen wie dem Display.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Schlaflabore verwenden Messmethoden, die Armbänder nicht besitzen.",
+        "Armbänder können die Dauer der Bettruhe ziemlich verlässlich bestimmen.",
+        "Die Angaben der Armbänder zu den Schlafphasen sind nur Näherungswerte.",
+        "Wer ein Armband trägt, schläft in der Regel besser als Menschen ohne ein solches Gerät."
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Metin armbandın schlaf kalitesini artırdığından hiç söz etmez; bu yüzden D çıkarılamaz. A, B ve C sırasıyla Hirnströme ölçümü, yatakta kalma süresi ve 'grob schätzen' ifadelerinden doğrudan çıkarılır."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Viele Studierende glauben, dass sie am besten lernen, wenn sie einen Stoff mehrmals direkt hintereinander lesen. Das fühlt sich angenehm vertraut an. ___ Wer sich dagegen selbst abfragt und die Wiederholungen über mehrere Tage verteilt, behält den Stoff nachweislich länger. Das Gefühl, etwas zu wissen, ist eben nicht dasselbe wie tatsächliches Wissen.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Vertrautheit mit einem Text sagt jedoch wenig darüber aus, wie viel davon wirklich im Gedächtnis bleibt.",
+        "Dabei wird das mehrmalige Lesen von den meisten Dozierenden ausdrücklich als beste Methode empfohlen.",
+        "Gerade deshalb merken sich Lesende den Stoff besonders lange und verlässlich.",
+        "Deshalb sollten Studierende ihre Lernzeit grundsätzlich verkürzen und möglichst selten wiederholen."
+      ],
+      "answer_index": 0,
+      "explanation_tr": "Boşluktan sonra 'dagegen' ile karşıt bir yöntem geliyor ve metin sonunda 'bilme hissi ≠ gerçek bilgi' diyor; A bu mantığı kurar. C aksini söyler, B ve D ise 'dagegen' ile kurulan karşıtlığı bozar (D ayrıca tekrarı reddeder, oysa metin dağıtılmış tekrarı önerir)."
+    },
+    {
+      "type": "anlam",
+      "text_de": "Der Verein bot im Sommer erstmals kostenlose Fahrradkurse für Erwachsene an. Erwartet wurden etwa zwanzig Teilnehmende, gekommen sind über hundert. Die Organisatorin sagte, der Kurs sei „ein Selbstläufer“ geworden, obwohl man kaum geworben habe. Zugleich räumte sie ein, dass die Warteliste inzwischen länger sei als die Teilnehmerliste.",
+      "question_de": "Was ist mit „ein Selbstläufer“ gemeint?",
+      "options": [
+        "ein Angebot, das nur von sportlich Geübten genutzt wird",
+        "ein Kurs, in dem die Teilnehmenden ganz ohne Anleitung üben",
+        "ein Projekt, das ohne großen Aufwand von selbst erfolgreich wird",
+        "eine Veranstaltung, die bewusst ohne Werbung geplant wurde"
+      ],
+      "answer_index": 2,
+      "explanation_tr": "'Selbstläufer' kendiliğinden başarılı olan şey demektir; metin 'kaum geworben' diyerek bunu destekler. D çekicidir ama metin reklamın bilinçli olarak yapılmadığını söylemez, B ise kelimenin düz anlamına takılır."
+    },
+    {
+      "type": "tutum",
+      "text_de": "Seit Jahren heißt es, künstliche Intelligenz werde bald alle Büroberufe ersetzen. Bislang zeigt sich im Alltag vieler Firmen allerdings ein anderes Bild: Die Programme übernehmen Routineaufgaben, doch jemand muss ihre Ergebnisse prüfen, und das kostet Zeit. Man kann die Entwicklung also weder als Katastrophe noch als Wunder bezeichnen. Realistischer ist es, von einer langsamen Verschiebung der Aufgaben zu sprechen.",
+      "question_de": "Welche Haltung vertritt der Autor?",
+      "options": [
+        "Er warnt eindringlich vor massenhaftem Arbeitsplatzverlust durch KI.",
+        "Er bewertet die Entwicklung nüchtern und hält Übertreibungen in beide Richtungen für unangebracht.",
+        "Er begrüßt KI begeistert als Lösung für zeitaufwendige Büroarbeit.",
+        "Er lehnt den Einsatz von KI in Firmen ab, weil die Ergebnisse unzuverlässig seien."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Yazar 'weder Katastrophe noch Wunder' diyerek ölçülü bir tutum alır; bu B'dir. D çekicidir çünkü sonuçların kontrol edilmesi gerektiği geçer, ama yazar KI kullanımını reddetmez, yalnızca görevlerin yavaş kaydığını söyler."
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-28-koe-westseite-gehweg",
+      "category": "nrw",
+      "title_de": "Königsallee: Neuer Gehweg an der Kö-Westseite",
+      "summary_de": "Auf der Westseite der Düsseldorfer Königsallee ist der Gehweg zwischen Trinkausstraße und Benrather Straße neu gestaltet worden. Die Bauarbeiten vor dem Gebäude „Le Coeur“ hatten im Juli begonnen und sind nun abgeschlossen. Der Belag entspricht dem des Kö-Bogens, an Bänken und Pflanzkübeln kommt zusätzlich kleinformatiger Granit zum Einsatz. Ein Leitstreifen entlang der Fassaden soll blinden und sehbehinderten Menschen die Orientierung erleichtern. Auch auf der Benrather Straße wurde der Gehweg verbreitert, er ist dort jetzt fünf Meter breit. Das Projekt kostet insgesamt rund 1,3 Millionen Euro, die Hälfte davon übernimmt die Stadt. Im Frühjahr 2027 folgt eine zweite Bauphase. Danach soll auf etwa 650 Metern ein Radstreifen markiert werden, damit Autofahrer Radler besser wahrnehmen und das Risiko durch geöffnete Autotüren sinkt.",
+      "source_name": "Landeshauptstadt Düsseldorf",
+      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/koe-westseite-neu-gestalteter-gehweg-vor-le-coeur-laedt-zum-flanieren-ein-1",
+      "glossary": [
+        {
+          "form": "Gehweg",
+          "lemma": "Gehweg",
+          "article": "der",
+          "tr": "kaldırım"
+        },
+        {
+          "form": "neu gestaltet",
+          "lemma": "neu gestalten",
+          "article": null,
+          "tr": "yeniden tasarlamak"
+        },
+        {
+          "form": "Bauarbeiten",
+          "lemma": "Bauarbeit",
+          "article": "die",
+          "tr": "inşaat çalışmaları"
+        },
+        {
+          "form": "abgeschlossen",
+          "lemma": "abschließen",
+          "article": null,
+          "tr": "tamamlamak"
+        },
+        {
+          "form": "Belag",
+          "lemma": "Belag",
+          "article": "der",
+          "tr": "kaplama, zemin"
+        },
+        {
+          "form": "Pflanzkübeln",
+          "lemma": "Pflanzkübel",
+          "article": "der",
+          "tr": "bitki saksısı"
+        },
+        {
+          "form": "kleinformatiger",
+          "lemma": "kleinformatig",
+          "article": null,
+          "tr": "küçük boyutlu"
+        },
+        {
+          "form": "Granit",
+          "lemma": "Granit",
+          "article": "der",
+          "tr": "granit"
+        },
+        {
+          "form": "Leitstreifen",
+          "lemma": "Leitstreifen",
+          "article": "der",
+          "tr": "yönlendirme şeridi"
+        },
+        {
+          "form": "Fassaden",
+          "lemma": "Fassade",
+          "article": "die",
+          "tr": "cephe"
+        },
+        {
+          "form": "sehbehinderten",
+          "lemma": "sehbehindert",
+          "article": null,
+          "tr": "görme engelli"
+        },
+        {
+          "form": "Orientierung",
+          "lemma": "Orientierung",
+          "article": "die",
+          "tr": "yön bulma"
+        },
+        {
+          "form": "verbreitert",
+          "lemma": "verbreitern",
+          "article": null,
+          "tr": "genişletmek"
+        },
+        {
+          "form": "übernimmt",
+          "lemma": "übernehmen",
+          "article": null,
+          "tr": "üstlenmek"
+        },
+        {
+          "form": "Bauphase",
+          "lemma": "Bauphase",
+          "article": "die",
+          "tr": "inşaat aşaması"
+        },
+        {
+          "form": "Radstreifen",
+          "lemma": "Radstreifen",
+          "article": "der",
+          "tr": "bisiklet şeridi"
+        },
+        {
+          "form": "markiert",
+          "lemma": "markieren",
+          "article": null,
+          "tr": "işaretlemek"
+        },
+        {
+          "form": "Autotüren",
+          "lemma": "Autotür",
+          "article": "die",
+          "tr": "araba kapısı"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Gehweg",
+          "article": "der",
+          "tr": "kaldırım",
+          "example_de": "Auf dem schmalen Gehweg passen zwei Kinderwagen kaum aneinander vorbei."
+        },
+        {
+          "de": "zum Flanieren einladen",
+          "article": null,
+          "tr": "gezintiye davet etmek",
+          "example_de": "Die breite Promenade lädt am Wochenende zum Flanieren ein."
+        },
+        {
+          "de": "die Kosten übernehmen",
+          "article": null,
+          "tr": "masrafları üstlenmek",
+          "example_de": "Der Arbeitgeber übernimmt die Kosten für den Sprachkurs."
+        },
+        {
+          "de": "Risiko senken",
+          "article": null,
+          "tr": "riski azaltmak",
+          "example_de": "Ein Helm kann das Risiko schwerer Verletzungen senken."
+        },
+        {
+          "de": "Orientierung",
+          "article": "die",
+          "tr": "yön bulma",
+          "example_de": "Ohne Karte fehlt mir in fremden Städten oft die Orientierung."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was wurde auf der Kö-Westseite gemacht?",
+          "options": [
+            "Der Gehweg wurde neu gestaltet und verbreitert.",
+            "Die Straße wurde für Autos gesperrt.",
+            "Ein neues Gebäude wurde eröffnet.",
+            "Der Weihnachtsmarkt wurde erweitert."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „verbreitern“?",
+          "options": [
+            "kürzer machen",
+            "breiter machen",
+            "höher machen",
+            "bunter machen"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-tuchtinsel-ausstellung",
+      "category": "nrw",
+      "title_de": "Tuchtinsel: Acht Hochhaus-Entwürfe im Rathaus",
+      "summary_de": "Im Düsseldorfer Rathaus ist eine Ausstellung zur Zukunft der Tuchtinsel eröffnet worden, eines Areals an der Schadowstraße und der Berliner Allee. Gezeigt werden alle acht Entwürfe, die internationale Architekturbüros für das Gebiet eingereicht haben. Eine Jury hat einstimmig vier davon für die nächste Planungsrunde ausgewählt, und zwar die von Barkow Leibinger, Foster + Partners, Graft und UNStudio. Im Mittelpunkt steht die Idee eines oder mehrerer markanter Hochhäuser. In den unteren Geschossen sollen gemischte Nutzungen die Umgebung beleben, in den oberen Etagen sind Büros, Hotels oder andere Angebote der Innenstadt denkbar. Die vier Finalisten müssen ihre Konzepte nun im Hinblick auf Architektur, Funktion und Wirtschaftlichkeit weiterentwickeln. Besucher können die Ausstellung kostenlos ansehen, und zwar vom 21. bis 23. Dezember sowie vom 4. bis 20. Januar.",
+      "source_name": "Landeshauptstadt Düsseldorf",
+      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/ausstellung-mit-acht-entwuerfen-zur-tuchtinsel-im-rathaus-eroeffnet",
+      "glossary": [
+        {
+          "form": "Ausstellung",
+          "lemma": "Ausstellung",
+          "article": "die",
+          "tr": "sergi"
+        },
+        {
+          "form": "Areals",
+          "lemma": "Areal",
+          "article": "das",
+          "tr": "alan, saha"
+        },
+        {
+          "form": "Entwürfe",
+          "lemma": "Entwurf",
+          "article": "der",
+          "tr": "taslak, tasarım"
+        },
+        {
+          "form": "eingereicht",
+          "lemma": "einreichen",
+          "article": null,
+          "tr": "sunmak"
+        },
+        {
+          "form": "Architekturbüros",
+          "lemma": "Architekturbüro",
+          "article": "das",
+          "tr": "mimarlık ofisi"
+        },
+        {
+          "form": "Jury",
+          "lemma": "Jury",
+          "article": "die",
+          "tr": "jüri"
+        },
+        {
+          "form": "einstimmig",
+          "lemma": "einstimmig",
+          "article": null,
+          "tr": "oybirliğiyle"
+        },
+        {
+          "form": "Planungsrunde",
+          "lemma": "Planungsrunde",
+          "article": "die",
+          "tr": "planlama turu"
+        },
+        {
+          "form": "markanter",
+          "lemma": "markant",
+          "article": null,
+          "tr": "dikkat çekici"
+        },
+        {
+          "form": "Hochhäuser",
+          "lemma": "Hochhaus",
+          "article": "das",
+          "tr": "gökdelen"
+        },
+        {
+          "form": "Geschossen",
+          "lemma": "Geschoss",
+          "article": "das",
+          "tr": "kat"
+        },
+        {
+          "form": "Nutzungen",
+          "lemma": "Nutzung",
+          "article": "die",
+          "tr": "kullanım"
+        },
+        {
+          "form": "beleben",
+          "lemma": "beleben",
+          "article": null,
+          "tr": "canlandırmak"
+        },
+        {
+          "form": "Finalisten",
+          "lemma": "Finalist",
+          "article": "der",
+          "tr": "finalist"
+        },
+        {
+          "form": "Konzepte",
+          "lemma": "Konzept",
+          "article": "das",
+          "tr": "konsept"
+        },
+        {
+          "form": "Wirtschaftlichkeit",
+          "lemma": "Wirtschaftlichkeit",
+          "article": "die",
+          "tr": "ekonomik verimlilik"
+        },
+        {
+          "form": "weiterentwickeln",
+          "lemma": "weiterentwickeln",
+          "article": null,
+          "tr": "geliştirmeye devam etmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "einen Entwurf einreichen",
+          "article": null,
+          "tr": "bir taslak sunmak",
+          "example_de": "Bis Freitag müssen wir unseren Entwurf bei der Jury einreichen."
+        },
+        {
+          "de": "einstimmig beschließen",
+          "article": null,
+          "tr": "oybirliğiyle karar vermek",
+          "example_de": "Der Studierendenrat hat das Semesterticket einstimmig beschlossen."
+        },
+        {
+          "de": "Hochhaus",
+          "article": "das",
+          "tr": "gökdelen",
+          "example_de": "Vom Dach des Hochhauses sieht man den ganzen Rhein."
+        },
+        {
+          "de": "etwas beleben",
+          "article": null,
+          "tr": "bir şeyi canlandırmak",
+          "example_de": "Neue Cafés sollen den Platz abends beleben."
+        },
+        {
+          "de": "Konzept",
+          "article": "das",
+          "tr": "konsept",
+          "example_de": "Das Konzept für den Umbau überzeugt mich noch nicht."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele Entwürfe kamen in die nächste Runde?",
+          "options": [
+            "zwei",
+            "vier",
+            "acht",
+            "zwölf"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was ist mit „einstimmig“ gemeint?",
+          "options": [
+            "Alle sind derselben Meinung.",
+            "Es gab eine knappe Mehrheit.",
+            "Niemand hat abgestimmt.",
+            "Nur eine Person hat entschieden."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-drohnenshows-statt-feuerwerk",
+      "category": "de",
+      "title_de": "Bitkom-Umfrage: Mehr Zustimmung für Drohnenshows an Silvester",
+      "summary_de": "Immer mehr Menschen in Deutschland können sich vorstellen, an Silvester eine Drohnenshow statt eines klassischen Feuerwerks zu sehen. Laut einer Umfrage des Digitalverbands Bitkom sind 51 Prozent dafür offen, ein Jahr zuvor waren es noch 44 Prozent. Bei Frauen liegt die Zustimmung mit 57 Prozent deutlich höher als bei Männern mit 45 Prozent. Als größte Vorteile nennen die Befragten, dass die Shows leiser sind und Tiere weniger stören. Gut ein Drittel würde offizielle Feuerwerke sogar vollständig durch Drohnenshows ersetzen. Das Umweltbundesamt weist darauf hin, dass Silvesterfeuerwerk die Luft vor Ort stark mit Feinstaub belastet. Befragt wurden gut tausend Menschen ab 16 Jahren am Telefon, Bitkom bezeichnet die Erhebung als repräsentativ. In den Niederlanden ist privates Feuerwerk seit August verboten, und die Schweiz hat im November ein Verbot lauter Knaller beschlossen.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Bitkom-Drohnenshows-gewinnen-an-Zustimmung-11572161.html",
+      "glossary": [
+        {
+          "form": "Drohnenshow",
+          "lemma": "Drohnenshow",
+          "article": "die",
+          "tr": "drone gösterisi"
+        },
+        {
+          "form": "klassischen",
+          "lemma": "klassisch",
+          "article": null,
+          "tr": "klasik"
+        },
+        {
+          "form": "Umfrage",
+          "lemma": "Umfrage",
+          "article": "die",
+          "tr": "anket"
+        },
+        {
+          "form": "Zustimmung",
+          "lemma": "Zustimmung",
+          "article": "die",
+          "tr": "onay, destek"
+        },
+        {
+          "form": "Befragten",
+          "lemma": "Befragte",
+          "article": "der",
+          "tr": "ankete katılanlar"
+        },
+        {
+          "form": "Vorteile",
+          "lemma": "Vorteil",
+          "article": "der",
+          "tr": "avantaj"
+        },
+        {
+          "form": "vollständig",
+          "lemma": "vollständig",
+          "article": null,
+          "tr": "tamamen"
+        },
+        {
+          "form": "ersetzen",
+          "lemma": "ersetzen",
+          "article": null,
+          "tr": "yerine koymak"
+        },
+        {
+          "form": "Umweltbundesamt",
+          "lemma": "Umweltbundesamt",
+          "article": "das",
+          "tr": "Federal Çevre Dairesi"
+        },
+        {
+          "form": "weist darauf hin",
+          "lemma": "hinweisen",
+          "article": null,
+          "tr": "dikkat çekmek"
+        },
+        {
+          "form": "belastet",
+          "lemma": "belasten",
+          "article": null,
+          "tr": "yüklemek, kirletmek"
+        },
+        {
+          "form": "Feinstaub",
+          "lemma": "Feinstaub",
+          "article": "der",
+          "tr": "ince toz"
+        },
+        {
+          "form": "Erhebung",
+          "lemma": "Erhebung",
+          "article": "die",
+          "tr": "anket çalışması"
+        },
+        {
+          "form": "repräsentativ",
+          "lemma": "repräsentativ",
+          "article": null,
+          "tr": "temsili"
+        },
+        {
+          "form": "verboten",
+          "lemma": "verbieten",
+          "article": null,
+          "tr": "yasaklamak"
+        },
+        {
+          "form": "Verbot",
+          "lemma": "Verbot",
+          "article": "das",
+          "tr": "yasak"
+        },
+        {
+          "form": "Knaller",
+          "lemma": "Knaller",
+          "article": "der",
+          "tr": "havai fişek, kestane fişeği"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Zustimmung finden",
+          "article": null,
+          "tr": "destek bulmak",
+          "example_de": "Der Vorschlag findet bei den Studierenden große Zustimmung."
+        },
+        {
+          "de": "offen für etwas sein",
+          "article": null,
+          "tr": "bir şeye açık olmak",
+          "example_de": "Ich bin offen für neue Ideen."
+        },
+        {
+          "de": "Feinstaub",
+          "article": "der",
+          "tr": "ince toz",
+          "example_de": "In der Innenstadt ist der Feinstaub im Winter oft höher."
+        },
+        {
+          "de": "auf etwas hinweisen",
+          "article": null,
+          "tr": "bir şeye dikkat çekmek",
+          "example_de": "Das Schild weist auf die Baustelle hin."
+        },
+        {
+          "de": "ein Verbot beschließen",
+          "article": null,
+          "tr": "yasak kararı almak",
+          "example_de": "Die Stadt hat ein Verbot für Einwegbecher beschlossen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele Befragte sind laut Bitkom für Drohnenshows offen?",
+          "options": [
+            "44 Prozent",
+            "51 Prozent",
+            "57 Prozent",
+            "35 Prozent"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „repräsentativ“?",
+          "options": [
+            "Die Befragten stehen für die Gesamtheit.",
+            "Die Umfrage war sehr teuer.",
+            "Alle Befragten sind Experten.",
+            "Die Ergebnisse sind geheim."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-multitasking-32-stunden",
+      "category": "de",
+      "title_de": "Multitasking: Der Tag hat rechnerisch 32 Stunden",
+      "summary_de": "Ein Tag hat 24 Stunden, doch beim Medienkonsum kommen manche Menschen rechnerisch auf deutlich mehr. Das zeigt eine Auswertung der Beratungsfirma Activate Consulting für die USA. Weil viele Leute gleichzeitig streamen, Musik hören, durch soziale Netzwerke scrollen oder einen Chatbot um Hilfe bitten, ergibt sich im Durchschnitt ein „Tag“ von gut 32 Stunden. Allein die Nutzung von Technik und Medien summiert sich dort auf etwa 13,5 Stunden täglich. Eine Gruppe von Dauernutzern, die knapp 30 Prozent der Bevölkerung ausmacht, verbringt sogar mehr als 17 Stunden pro Tag mit Medien und Technik. Am häufigsten läuft nebenbei Audio, weil Musik und Podcasts jederzeit verfügbar sind. Für Deutschland nennt die ARD/ZDF-Medienstudie rund 6,5 Stunden privaten Medienkonsum am Tag, die Zahlen sind aber nicht direkt vergleichbar. Bis 2030 soll die tägliche Nutzung weiter wachsen, vor allem weil künstliche Intelligenz mehr Zeit beansprucht.",
+      "source_name": "t3n",
+      "source_url": "https://t3n.de/news/multitasking-32-stunden-tag-1780048/",
+      "glossary": [
+        {
+          "form": "Medienkonsum",
+          "lemma": "Medienkonsum",
+          "article": "der",
+          "tr": "medya tüketimi"
+        },
+        {
+          "form": "rechnerisch",
+          "lemma": "rechnerisch",
+          "article": null,
+          "tr": "hesaplamaya göre"
+        },
+        {
+          "form": "Auswertung",
+          "lemma": "Auswertung",
+          "article": "die",
+          "tr": "değerlendirme"
+        },
+        {
+          "form": "Beratungsfirma",
+          "lemma": "Beratungsfirma",
+          "article": "die",
+          "tr": "danışmanlık şirketi"
+        },
+        {
+          "form": "streamen",
+          "lemma": "streamen",
+          "article": null,
+          "tr": "yayın akışı izlemek"
+        },
+        {
+          "form": "scrollen",
+          "lemma": "scrollen",
+          "article": null,
+          "tr": "kaydırmak"
+        },
+        {
+          "form": "Durchschnitt",
+          "lemma": "Durchschnitt",
+          "article": "der",
+          "tr": "ortalama"
+        },
+        {
+          "form": "summiert",
+          "lemma": "summieren",
+          "article": null,
+          "tr": "toplanmak"
+        },
+        {
+          "form": "Dauernutzern",
+          "lemma": "Dauernutzer",
+          "article": "der",
+          "tr": "yoğun kullanıcı"
+        },
+        {
+          "form": "Bevölkerung",
+          "lemma": "Bevölkerung",
+          "article": "die",
+          "tr": "nüfus"
+        },
+        {
+          "form": "ausmacht",
+          "lemma": "ausmachen",
+          "article": null,
+          "tr": "oluşturmak"
+        },
+        {
+          "form": "nebenbei",
+          "lemma": "nebenbei",
+          "article": null,
+          "tr": "yan yana, ek olarak"
+        },
+        {
+          "form": "verfügbar",
+          "lemma": "verfügbar",
+          "article": null,
+          "tr": "erişilebilir"
+        },
+        {
+          "form": "vergleichbar",
+          "lemma": "vergleichbar",
+          "article": null,
+          "tr": "karşılaştırılabilir"
+        },
+        {
+          "form": "beansprucht",
+          "lemma": "beanspruchen",
+          "article": null,
+          "tr": "talep etmek, kaplamak"
+        },
+        {
+          "form": "Nutzung",
+          "lemma": "Nutzung",
+          "article": "die",
+          "tr": "kullanım"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "im Durchschnitt",
+          "article": null,
+          "tr": "ortalama olarak",
+          "example_de": "Im Durchschnitt schlafe ich sieben Stunden."
+        },
+        {
+          "de": "nebenbei laufen",
+          "article": null,
+          "tr": "arka planda çalmak",
+          "example_de": "Bei den Hausaufgaben läuft nebenbei immer Musik."
+        },
+        {
+          "de": "Zeit beanspruchen",
+          "article": null,
+          "tr": "zaman almak",
+          "example_de": "Das Projekt beansprucht viel Zeit."
+        },
+        {
+          "de": "Bevölkerung",
+          "article": "die",
+          "tr": "nüfus",
+          "example_de": "Die Bevölkerung der Stadt wächst jedes Jahr."
+        },
+        {
+          "de": "direkt vergleichbar sein",
+          "article": null,
+          "tr": "doğrudan karşılaştırılabilir olmak",
+          "example_de": "Die beiden Handys sind kaum direkt vergleichbar."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Warum hat der „Tag“ rechnerisch über 32 Stunden?",
+          "options": [
+            "Viele Medien werden gleichzeitig genutzt.",
+            "Die Menschen schlafen weniger.",
+            "Es gibt mehr Feiertage.",
+            "Die Zeitzonen sind verschoben."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was ist mit „nebenbei“ gemeint?",
+          "options": [
+            "zur gleichen Zeit wie etwas anderes",
+            "nach der Arbeit",
+            "im Nebenzimmer",
+            "ohne Plan"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-tesla-assisted-driving-deutschland",
+      "category": "tech",
+      "title_de": "Tesla Assisted Driving darf in Deutschland fahren",
+      "summary_de": "Das Bundesverkehrsministerium hat die niederländische Zulassung für Teslas Fahrassistenzsystem „Tesla Assisted Driving“ anerkannt, sodass es auch in Deutschland genutzt werden darf. Die Anerkennung gilt seit dem 22. Dezember, freigeschaltet wird das System aber erst, wenn Tesla das passende Software-Update verteilt. Ein genaues Datum nennt der Hersteller bisher nicht. Das System lenkt, beschleunigt und bremst, fährt durch Stadtverkehr und wechselt die Spur, bleibt aber ein Assistenzsystem der Stufe 2. Der Fahrer ist also weiterhin verantwortlich und muss den Verkehr jederzeit beobachten, oberhalb von 130 km/h müssen die Hände am Lenkrad bleiben. Zugelassen sind Fahrzeuge mit der Hardware 4, Besitzer älterer Autos mit Hardware 3 bleiben vorerst außen vor. Im Oktober hatte Tesla das System auf deutschen Druck hin umbenannt. Es soll als Abo für 99 Euro im Monat angeboten werden, so wie bereits in Italien.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/23/tesla-assisted-driving-deutschland/",
+      "glossary": [
+        {
+          "form": "Zulassung",
+          "lemma": "Zulassung",
+          "article": "die",
+          "tr": "ruhsat, onay"
+        },
+        {
+          "form": "Fahrassistenzsystem",
+          "lemma": "Fahrassistenzsystem",
+          "article": "das",
+          "tr": "sürüş destek sistemi"
+        },
+        {
+          "form": "anerkannt",
+          "lemma": "anerkennen",
+          "article": null,
+          "tr": "tanımak"
+        },
+        {
+          "form": "Anerkennung",
+          "lemma": "Anerkennung",
+          "article": "die",
+          "tr": "tanıma"
+        },
+        {
+          "form": "freigeschaltet",
+          "lemma": "freischalten",
+          "article": null,
+          "tr": "etkinleştirmek"
+        },
+        {
+          "form": "verteilt",
+          "lemma": "verteilen",
+          "article": null,
+          "tr": "dağıtmak"
+        },
+        {
+          "form": "Hersteller",
+          "lemma": "Hersteller",
+          "article": "der",
+          "tr": "üretici"
+        },
+        {
+          "form": "lenkt",
+          "lemma": "lenken",
+          "article": null,
+          "tr": "direksiyon sürmek"
+        },
+        {
+          "form": "beschleunigt",
+          "lemma": "beschleunigen",
+          "article": null,
+          "tr": "hızlanmak"
+        },
+        {
+          "form": "Spur",
+          "lemma": "Spur",
+          "article": "die",
+          "tr": "şerit"
+        },
+        {
+          "form": "Assistenzsystem",
+          "lemma": "Assistenzsystem",
+          "article": "das",
+          "tr": "asistan sistemi"
+        },
+        {
+          "form": "verantwortlich",
+          "lemma": "verantwortlich",
+          "article": null,
+          "tr": "sorumlu"
+        },
+        {
+          "form": "beobachten",
+          "lemma": "beobachten",
+          "article": null,
+          "tr": "gözlemlemek"
+        },
+        {
+          "form": "Lenkrad",
+          "lemma": "Lenkrad",
+          "article": "das",
+          "tr": "direksiyon"
+        },
+        {
+          "form": "Zugelassen",
+          "lemma": "zulassen",
+          "article": null,
+          "tr": "onaylamak, izin vermek"
+        },
+        {
+          "form": "umbenannt",
+          "lemma": "umbenennen",
+          "article": null,
+          "tr": "yeniden adlandırmak"
+        },
+        {
+          "form": "Abo",
+          "lemma": "Abo",
+          "article": "das",
+          "tr": "abonelik"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "die Spur wechseln",
+          "article": null,
+          "tr": "şerit değiştirmek",
+          "example_de": "Auf der Autobahn sollte man vor dem Spurwechsel in den Spiegel schauen."
+        },
+        {
+          "de": "Verantwortung tragen",
+          "article": null,
+          "tr": "sorumluluk taşımak",
+          "example_de": "Als Fahrer trägt man immer die Verantwortung."
+        },
+        {
+          "de": "ein Update verteilen",
+          "article": null,
+          "tr": "güncelleme dağıtmak",
+          "example_de": "Die Firma verteilt das Update über Nacht."
+        },
+        {
+          "de": "Lenkrad",
+          "article": "das",
+          "tr": "direksiyon",
+          "example_de": "Beim Fahren sollten beide Hände am Lenkrad bleiben."
+        },
+        {
+          "de": "Abo",
+          "article": "das",
+          "tr": "abonelik",
+          "example_de": "Ich habe mein Abo für den Streamingdienst gekündigt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Welche Stufe hat das System laut Text?",
+          "options": [
+            "Stufe 2 (Assistenzsystem)",
+            "Stufe 5 (vollautonom)",
+            "Stufe 0",
+            "Es hat keine Stufe."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was passiert, bevor das System freigeschaltet wird?",
+          "options": [
+            "Tesla verteilt ein Software-Update.",
+            "Die Autos werden abgeholt.",
+            "Alle Fahrer machen eine Prüfung.",
+            "Das Ministerium ändert die Regeln."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-china-autobauer-export-rekord",
+      "category": "tech",
+      "title_de": "Chinas Autohersteller: Exportrekord, aber weniger Gewinn",
+      "summary_de": "Chinas Autoindustrie steckt in einem Widerspruch: Die Hersteller verkaufen im Ausland so viele Fahrzeuge wie nie, verdienen aber zu Hause deutlich weniger. Von Januar bis November sind die Exporte um rund 62 Prozent auf mehr als zehn Millionen Autos gestiegen, erstmals über diese Marke. Der Absatz im Inland ging im selben Zeitraum um 23 Prozent auf etwa 19 Millionen Fahrzeuge zurück. Hinzu kommt ein harter Preiskampf, bei dem sich die Hersteller gegenseitig mit Rabatten unterbieten. Die größeren Autobauer haben deshalb in den ersten elf Monaten rund 28,5 Prozent weniger Gewinn gemacht als im Vorjahr. Die Regierung in Peking versucht seit einiger Zeit, diese Preisschlachten einzudämmen. Die gesamte Industrie wächst dagegen weiter, getragen vor allem von der Elektronikbranche, die vom weltweiten KI-Boom profitiert.",
+      "source_name": "heise autos (dpa)",
+      "source_url": "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html",
+      "glossary": [
+        {
+          "form": "Widerspruch",
+          "lemma": "Widerspruch",
+          "article": "der",
+          "tr": "çelişki"
+        },
+        {
+          "form": "verdienen",
+          "lemma": "verdienen",
+          "article": null,
+          "tr": "kazanmak"
+        },
+        {
+          "form": "Exporte",
+          "lemma": "Export",
+          "article": "der",
+          "tr": "ihracat"
+        },
+        {
+          "form": "Marke",
+          "lemma": "Marke",
+          "article": "die",
+          "tr": "sınır, eşik"
+        },
+        {
+          "form": "Absatz",
+          "lemma": "Absatz",
+          "article": "der",
+          "tr": "satış"
+        },
+        {
+          "form": "Inland",
+          "lemma": "Inland",
+          "article": "das",
+          "tr": "yurt içi"
+        },
+        {
+          "form": "Zeitraum",
+          "lemma": "Zeitraum",
+          "article": "der",
+          "tr": "dönem"
+        },
+        {
+          "form": "zurück",
+          "lemma": "zurückgehen",
+          "article": null,
+          "tr": "gerilemek"
+        },
+        {
+          "form": "Preiskampf",
+          "lemma": "Preiskampf",
+          "article": "der",
+          "tr": "fiyat savaşı"
+        },
+        {
+          "form": "Rabatten",
+          "lemma": "Rabatt",
+          "article": "der",
+          "tr": "indirim"
+        },
+        {
+          "form": "unterbieten",
+          "lemma": "unterbieten",
+          "article": null,
+          "tr": "daha ucuza satmak"
+        },
+        {
+          "form": "Autobauer",
+          "lemma": "Autobauer",
+          "article": "der",
+          "tr": "otomobil üreticisi"
+        },
+        {
+          "form": "Gewinn",
+          "lemma": "Gewinn",
+          "article": "der",
+          "tr": "kâr"
+        },
+        {
+          "form": "Vorjahr",
+          "lemma": "Vorjahr",
+          "article": "das",
+          "tr": "geçen yıl"
+        },
+        {
+          "form": "einzudämmen",
+          "lemma": "eindämmen",
+          "article": null,
+          "tr": "sınırlamak, dizginlemek"
+        },
+        {
+          "form": "getragen",
+          "lemma": "tragen",
+          "article": null,
+          "tr": "desteklemek, taşımak"
+        },
+        {
+          "form": "profitiert",
+          "lemma": "profitieren",
+          "article": null,
+          "tr": "yararlanmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "einen Rekord aufstellen",
+          "article": null,
+          "tr": "rekor kırmak",
+          "example_de": "Das Team hat in diesem Jahr einen Rekord aufgestellt."
+        },
+        {
+          "de": "Gewinn machen",
+          "article": null,
+          "tr": "kâr etmek",
+          "example_de": "Der Laden macht im Dezember den meisten Gewinn."
+        },
+        {
+          "de": "Absatz",
+          "article": "der",
+          "tr": "satış",
+          "example_de": "Der Absatz von E-Bikes ist stark gestiegen."
+        },
+        {
+          "de": "von etwas profitieren",
+          "article": null,
+          "tr": "bir şeyden yararlanmak",
+          "example_de": "Ich profitiere vom Studierendenrabatt."
+        },
+        {
+          "de": "Rabatt",
+          "article": "der",
+          "tr": "indirim",
+          "example_de": "Im Januar gibt es oft hohe Rabatte auf Winterjacken."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist in China im Inland passiert?",
+          "options": [
+            "Der Absatz ist gesunken.",
+            "Der Absatz ist stark gestiegen.",
+            "Die Preise sind gestiegen.",
+            "Es gab keine Veränderung."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „Preiskampf“?",
+          "options": [
+            "Hersteller senken ihre Preise, um Kunden zu gewinnen.",
+            "Kunden streiten über Preise.",
+            "Eine Regierung bestimmt alle Preise.",
+            "Ein Wettbewerb um das schönste Auto."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-giftnotruf-ki-anrufe",
+      "category": "health",
+      "title_de": "KI schickt mehr Menschen zum Giftnotruf",
+      "summary_de": "Der Giftnotruf in Erfurt verzeichnet in diesem Jahr so viele Anrufe wie noch nie seit seiner Gründung 1994. Bis Anfang Dezember waren es rund 32.450 Anrufe, im gesamten Vorjahr etwa 27.100. Die Leiterin Dagmar Prasa führt den Anstieg darauf zurück, dass Laien nach KI-Anfragen anrufen: Wer einen Chatbot nach giftigen Pflanzen, Lebensmitteln oder Chemikalien fragt, bekommt meist den Rat, eine Vergiftungszentrale zu kontaktieren. Prasa hält KI-Auskünfte für oft gut, aber manchmal fehlerhaft. Außerdem verliere man beim Googeln mitunter wertvolle Zeit. Am häufigsten ging es vorläufig um Medikamente, gefolgt von Chemikalien wie Reinigungsmitteln und von Lebensmitteln. Zur Einordnung: Der Zusammenhang mit KI ist die Einschätzung der Leiterin, eine Statistik dazu gibt es nicht, und die Zahlen sind noch vorläufig. Prasa rät vor allem Eltern kleiner Kinder, sich vorab über giftige Zimmerpflanzen und Haushaltschemikalien zu informieren.",
+      "source_name": "heise online (dpa)",
+      "source_url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html",
+      "glossary": [
+        {
+          "form": "verzeichnet",
+          "lemma": "verzeichnen",
+          "article": null,
+          "tr": "kaydetmek"
+        },
+        {
+          "form": "Gründung",
+          "lemma": "Gründung",
+          "article": "die",
+          "tr": "kuruluş"
+        },
+        {
+          "form": "Anstieg",
+          "lemma": "Anstieg",
+          "article": "der",
+          "tr": "artış"
+        },
+        {
+          "form": "zurück",
+          "lemma": "zurückführen",
+          "article": null,
+          "tr": "…-e bağlamak"
+        },
+        {
+          "form": "Laien",
+          "lemma": "Laie",
+          "article": "der",
+          "tr": "amatör, uzman olmayan"
+        },
+        {
+          "form": "Anfragen",
+          "lemma": "Anfrage",
+          "article": "die",
+          "tr": "sorgu, talep"
+        },
+        {
+          "form": "giftigen",
+          "lemma": "giftig",
+          "article": null,
+          "tr": "zehirli"
+        },
+        {
+          "form": "Chemikalien",
+          "lemma": "Chemikalie",
+          "article": "die",
+          "tr": "kimyasal"
+        },
+        {
+          "form": "Vergiftungszentrale",
+          "lemma": "Vergiftungszentrale",
+          "article": "die",
+          "tr": "zehirlenme danışma merkezi"
+        },
+        {
+          "form": "Auskünfte",
+          "lemma": "Auskunft",
+          "article": "die",
+          "tr": "bilgi"
+        },
+        {
+          "form": "fehlerhaft",
+          "lemma": "fehlerhaft",
+          "article": null,
+          "tr": "hatalı"
+        },
+        {
+          "form": "mitunter",
+          "lemma": "mitunter",
+          "article": null,
+          "tr": "zaman zaman"
+        },
+        {
+          "form": "vorläufig",
+          "lemma": "vorläufig",
+          "article": null,
+          "tr": "geçici"
+        },
+        {
+          "form": "Reinigungsmitteln",
+          "lemma": "Reinigungsmittel",
+          "article": "das",
+          "tr": "temizlik maddesi"
+        },
+        {
+          "form": "Einordnung",
+          "lemma": "Einordnung",
+          "article": "die",
+          "tr": "değerlendirme, bağlam"
+        },
+        {
+          "form": "Zusammenhang",
+          "lemma": "Zusammenhang",
+          "article": "der",
+          "tr": "ilişki, bağlantı"
+        },
+        {
+          "form": "Einschätzung",
+          "lemma": "Einschätzung",
+          "article": "die",
+          "tr": "değerlendirme"
+        },
+        {
+          "form": "Zimmerpflanzen",
+          "lemma": "Zimmerpflanze",
+          "article": "die",
+          "tr": "salon bitkisi"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Anrufe verzeichnen",
+          "article": null,
+          "tr": "çağrı kaydetmek",
+          "example_de": "Die Hotline verzeichnet im Winter mehr Anrufe."
+        },
+        {
+          "de": "etwas auf etwas zurückführen",
+          "article": null,
+          "tr": "bir şeyi bir şeye bağlamak",
+          "example_de": "Er führt seine Müdigkeit auf den Schlafmangel zurück."
+        },
+        {
+          "de": "giftig sein",
+          "article": null,
+          "tr": "zehirli olmak",
+          "example_de": "Manche Zimmerpflanzen sind für Katzen giftig."
+        },
+        {
+          "de": "Zeit verlieren",
+          "article": null,
+          "tr": "zaman kaybetmek",
+          "example_de": "Wir dürfen jetzt keine Zeit verlieren."
+        },
+        {
+          "de": "Einschätzung",
+          "article": "die",
+          "tr": "değerlendirme",
+          "example_de": "Seine Einschätzung der Lage war ziemlich realistisch."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Warum rufen laut Leiterin mehr Menschen an?",
+          "options": [
+            "Weil KI-Antworten auf den Giftnotruf verweisen.",
+            "Weil es mehr Giftpflanzen gibt.",
+            "Weil der Notruf Werbung macht.",
+            "Weil die Nummer neu ist."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was ist die Einschränkung in der Meldung?",
+          "options": [
+            "Der Zusammenhang mit KI ist nur eine Einschätzung.",
+            "Die Zahlen sind endgültig.",
+            "Es wurden nur Kinder befragt.",
+            "Es gibt keine Anrufe zu Medikamenten."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-vitamin-c-erkaeltung",
+      "category": "health",
+      "title_de": "Vitamin C gegen Erkältung: Was die Studien zeigen",
+      "summary_de": "Vitamin C gilt als Klassiker gegen Erkältungen, doch die Studienlage ist nüchterner, als der Ruf vermuten lässt. Der Mythos geht auf den Chemiker Linus Pauling zurück, der 1970 in einem Bestseller hohe Dosen empfahl. Ein Cochrane-Review von 2013 wertete rund 30 Studien mit mehr als 11.000 Teilnehmenden aus: Wer regelmäßig Vitamin C einnimmt, erkältet sich nicht seltener. Eine tägliche Einnahme kann die Dauer einer Erkältung allenfalls leicht verkürzen, bei Erwachsenen um etwa 8, bei Kindern um etwa 14 Prozent. Erst nach Beginn der Symptome damit anzufangen, brachte in den Studien keinen klaren Nutzen. Ein auffälliger Effekt zeigte sich nur bei Menschen unter extremer körperlicher Belastung, etwa Marathonläufern, doch das waren wenige kleine Untersuchungen, die sich nicht auf den Alltag übertragen lassen. Die Deutsche Gesellschaft für Ernährung nennt als Richtwert 95 Milligramm am Tag für Frauen und 110 für Männer, was sich mit Paprika und Orangensaft leicht erreichen lässt. Laut Quarks brauchen gesunde Menschen mit ausgewogener Ernährung in der Regel keine zusätzlichen Präparate.",
+      "source_name": "Quarks",
+      "source_url": "https://www.quarks.de/gesundheit/vitamin-c-erkaeltungen-evidenz/",
+      "glossary": [
+        {
+          "form": "Studienlage",
+          "lemma": "Studienlage",
+          "article": "die",
+          "tr": "araştırma durumu"
+        },
+        {
+          "form": "nüchterner",
+          "lemma": "nüchtern",
+          "article": null,
+          "tr": "ölçülü, gerçekçi"
+        },
+        {
+          "form": "Ruf",
+          "lemma": "Ruf",
+          "article": "der",
+          "tr": "şöhret, itibar"
+        },
+        {
+          "form": "vermuten",
+          "lemma": "vermuten",
+          "article": null,
+          "tr": "tahmin etmek"
+        },
+        {
+          "form": "Dosen",
+          "lemma": "Dosis",
+          "article": "die",
+          "tr": "doz"
+        },
+        {
+          "form": "empfahl",
+          "lemma": "empfehlen",
+          "article": null,
+          "tr": "tavsiye etmek"
+        },
+        {
+          "form": "wertete",
+          "lemma": "auswerten",
+          "article": null,
+          "tr": "değerlendirmek"
+        },
+        {
+          "form": "Teilnehmenden",
+          "lemma": "Teilnehmende",
+          "article": "der",
+          "tr": "katılımcı"
+        },
+        {
+          "form": "einnimmt",
+          "lemma": "einnehmen",
+          "article": null,
+          "tr": "(ilaç) almak"
+        },
+        {
+          "form": "verkürzen",
+          "lemma": "verkürzen",
+          "article": null,
+          "tr": "kısaltmak"
+        },
+        {
+          "form": "Symptome",
+          "lemma": "Symptom",
+          "article": "das",
+          "tr": "belirti"
+        },
+        {
+          "form": "Nutzen",
+          "lemma": "Nutzen",
+          "article": "der",
+          "tr": "fayda"
+        },
+        {
+          "form": "auffälliger",
+          "lemma": "auffällig",
+          "article": null,
+          "tr": "dikkat çekici"
+        },
+        {
+          "form": "Belastung",
+          "lemma": "Belastung",
+          "article": "die",
+          "tr": "yüklenme, stres"
+        },
+        {
+          "form": "Untersuchungen",
+          "lemma": "Untersuchung",
+          "article": "die",
+          "tr": "araştırma"
+        },
+        {
+          "form": "übertragen",
+          "lemma": "übertragen",
+          "article": null,
+          "tr": "aktarmak"
+        },
+        {
+          "form": "Richtwert",
+          "lemma": "Richtwert",
+          "article": "der",
+          "tr": "referans değer"
+        },
+        {
+          "form": "ausgewogener",
+          "lemma": "ausgewogen",
+          "article": null,
+          "tr": "dengeli"
+        },
+        {
+          "form": "Präparate",
+          "lemma": "Präparat",
+          "article": "das",
+          "tr": "preparat, takviye"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "einen Nutzen haben",
+          "article": null,
+          "tr": "faydası olmak",
+          "example_de": "Der Kurs hat für mich einen echten Nutzen."
+        },
+        {
+          "de": "Symptome zeigen",
+          "article": null,
+          "tr": "belirti göstermek",
+          "example_de": "Nach dem Training zeigte sie keine Symptome."
+        },
+        {
+          "de": "sich auf den Alltag übertragen lassen",
+          "article": null,
+          "tr": "günlük hayata aktarılabilmek",
+          "example_de": "Das Labor-Ergebnis lässt sich nicht einfach auf den Alltag übertragen."
+        },
+        {
+          "de": "ausgewogen",
+          "article": null,
+          "tr": "dengeli",
+          "example_de": "Eine ausgewogene Ernährung besteht nicht nur aus Pizza."
+        },
+        {
+          "de": "Studienlage",
+          "article": "die",
+          "tr": "araştırma durumu",
+          "example_de": "Die Studienlage zu diesem Thema ist noch dünn."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was zeigt der Cochrane-Review von 2013?",
+          "options": [
+            "Regelmäßiges Vitamin C verhindert Erkältungen nicht.",
+            "Vitamin C heilt jede Erkältung.",
+            "Vitamin C ist gefährlich.",
+            "Vitamin C wirkt nur bei Kindern."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „nüchterner“ im ersten Satz?",
+          "options": [
+            "weniger übertrieben und sachlicher",
+            "betrunkener",
+            "lustiger",
+            "komplizierter"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-wow-schlangenflaum-raetsel",
+      "category": "gaming",
+      "title_de": "WoW: Rätsel um wandernde Schlangen nach 23 Jahren gelöst",
+      "summary_de": "Nach 23 Jahren ist in World of Warcraft ein kleines Rätsel gelöst worden. Es geht um die Quest „Schlangenflaum“, die Horde-Spieler in Donnerfels erhalten und bei der sie zehn Pflanzen nahe den Höhlen des Wehklagens ausreißen müssen. Aus jeder Pflanze schlüpft eine Schlange, die anders als sonst nicht an ihrem Platz bleibt, sondern quer durch Kalimdor wandert. Ein Reddit-Nutzer stieß darauf, als er ein Quiz für einen LAN-Abend vorbereitete, und durchsuchte rund sechs Stunden lang die Spieldaten verschiedener Versionen bis hin zur Alpha. Dabei fand er heraus, dass jede Schlange beim Erscheinen einen unsichtbaren Furcht-Effekt erhält, der erst endet, wenn sie stirbt oder verschwindet. Zur Probe nutzte er einen Hexenmeister mit einem Fluch, der Gegner immun gegen Furcht macht. Die verfluchte Schlange bewegte sich tatsächlich deutlich ruhiger. Der Autor von Mein-MMO findet die Lösung simpel, die Suche danach aber befriedigend.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/wow-spieler-loest-raetsel-nach-23-jahren/",
+      "glossary": [
+        {
+          "form": "Rätsel",
+          "lemma": "Rätsel",
+          "article": "das",
+          "tr": "bilmece, gizem"
+        },
+        {
+          "form": "gelöst",
+          "lemma": "lösen",
+          "article": null,
+          "tr": "çözmek"
+        },
+        {
+          "form": "ausreißen",
+          "lemma": "ausreißen",
+          "article": null,
+          "tr": "sökmek"
+        },
+        {
+          "form": "schlüpft",
+          "lemma": "schlüpfen",
+          "article": null,
+          "tr": "çıkmak, yumurtadan çıkmak"
+        },
+        {
+          "form": "wandert",
+          "lemma": "wandern",
+          "article": null,
+          "tr": "dolaşmak, gezmek"
+        },
+        {
+          "form": "stieß darauf",
+          "lemma": "darauf stoßen",
+          "article": null,
+          "tr": "tesadüfen rastlamak"
+        },
+        {
+          "form": "vorbereitete",
+          "lemma": "vorbereiten",
+          "article": null,
+          "tr": "hazırlamak"
+        },
+        {
+          "form": "durchsuchte",
+          "lemma": "durchsuchen",
+          "article": null,
+          "tr": "taramak"
+        },
+        {
+          "form": "Versionen",
+          "lemma": "Version",
+          "article": "die",
+          "tr": "sürüm"
+        },
+        {
+          "form": "unsichtbaren",
+          "lemma": "unsichtbar",
+          "article": null,
+          "tr": "görünmez"
+        },
+        {
+          "form": "Erscheinen",
+          "lemma": "Erscheinen",
+          "article": "das",
+          "tr": "ortaya çıkma"
+        },
+        {
+          "form": "verschwindet",
+          "lemma": "verschwinden",
+          "article": null,
+          "tr": "kaybolmak"
+        },
+        {
+          "form": "Zur Probe",
+          "lemma": "zur Probe",
+          "article": null,
+          "tr": "deneme olarak"
+        },
+        {
+          "form": "Hexenmeister",
+          "lemma": "Hexenmeister",
+          "article": "der",
+          "tr": "büyücü (warlock)"
+        },
+        {
+          "form": "Fluch",
+          "lemma": "Fluch",
+          "article": "der",
+          "tr": "lanet"
+        },
+        {
+          "form": "immun",
+          "lemma": "immun",
+          "article": null,
+          "tr": "bağışık"
+        },
+        {
+          "form": "verfluchte",
+          "lemma": "verflucht",
+          "article": null,
+          "tr": "lanetli"
+        },
+        {
+          "form": "befriedigend",
+          "lemma": "befriedigend",
+          "article": null,
+          "tr": "tatmin edici"
+        },
+        {
+          "form": "simpel",
+          "lemma": "simpel",
+          "article": null,
+          "tr": "basit"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "ein Rätsel lösen",
+          "article": null,
+          "tr": "bir bilmeceyi çözmek",
+          "example_de": "Wir haben das Rätsel erst nach einer Stunde gelöst."
+        },
+        {
+          "de": "auf etwas stoßen",
+          "article": null,
+          "tr": "bir şeye rastlamak",
+          "example_de": "Beim Aufräumen bin ich auf alte Fotos gestoßen."
+        },
+        {
+          "de": "sich auf die Suche machen",
+          "article": null,
+          "tr": "aramaya koyulmak",
+          "example_de": "Ich mache mich auf die Suche nach einem neuen Headset."
+        },
+        {
+          "de": "quer durch",
+          "article": null,
+          "tr": "boydan boya",
+          "example_de": "Wir sind quer durch Deutschland gereist."
+        },
+        {
+          "de": "befriedigend sein",
+          "article": null,
+          "tr": "tatmin edici olmak",
+          "example_de": "Ein gelöstes Rätsel ist ein befriedigendes Gefühl."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Warum liefen die Schlangen so weit weg?",
+          "options": [
+            "Sie hatten einen unsichtbaren Furcht-Effekt.",
+            "Sie suchten nach Spielern.",
+            "Der Server war fehlerhaft.",
+            "Sie folgten einem Quest-Pfeil."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wie lange suchte der Reddit-Nutzer ungefähr?",
+          "options": [
+            "rund sechs Stunden",
+            "eine Minute",
+            "drei Jahre",
+            "zwei Wochen"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-crab-game-rekord",
+      "category": "gaming",
+      "title_de": "Crab Game: Alter Steam-Hit erreicht plötzlich Rekordzahlen",
+      "summary_de": "Das kostenlose Mehrspielerspiel Crab Game aus dem Jahr 2021 erreicht auf Steam plötzlich Rekordzahlen. Es ähnelt in Namen, Logo und Spielidee der Netflix-Serie Squid Game. Seit Mitte Dezember ist die Zahl der gleichzeitigen Spieler laut SteamDB von etwa 1.000 auf mehr als 84.000 gestiegen, so hoch wie nie zuvor. Ein Update gab es nicht, als wahrscheinlicher Auslöser gilt die Rückkehr des Entwicklers Dani, eines YouTubers, der nach rund vier Jahren Pause ein Video mit dem Titel „I Secretly Made a Viral Game“ veröffentlichte. Es hat bereits über 15 Millionen Aufrufe. Allerdings stiegen die Spielerzahlen schon vor dem Video, was Mein-MMO als Ungereimtheit bezeichnet. Einige Spieler vermuten außerdem, dass viele Konten Bots sind, die Kosmetik-Items farmen, denn offene Lobbys sind rar. Der Artikel empfiehlt das Spiel für Runden mit Freunden, rät Einzelspielern aber, sich nicht auf die hohen Zahlen zu verlassen.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/crab-game-spieler-zahlen-2026-megabonk/",
+      "glossary": [
+        {
+          "form": "Mehrspielerspiel",
+          "lemma": "Mehrspielerspiel",
+          "article": "das",
+          "tr": "çok oyunculu oyun"
+        },
+        {
+          "form": "Rekordzahlen",
+          "lemma": "Rekordzahl",
+          "article": "die",
+          "tr": "rekor sayılar"
+        },
+        {
+          "form": "ähnelt",
+          "lemma": "ähneln",
+          "article": null,
+          "tr": "benzemek"
+        },
+        {
+          "form": "gleichzeitigen",
+          "lemma": "gleichzeitig",
+          "article": null,
+          "tr": "eş zamanlı"
+        },
+        {
+          "form": "gestiegen",
+          "lemma": "steigen",
+          "article": null,
+          "tr": "artmak"
+        },
+        {
+          "form": "Auslöser",
+          "lemma": "Auslöser",
+          "article": "der",
+          "tr": "tetikleyici"
+        },
+        {
+          "form": "gilt",
+          "lemma": "gelten",
+          "article": null,
+          "tr": "sayılmak"
+        },
+        {
+          "form": "Rückkehr",
+          "lemma": "Rückkehr",
+          "article": "die",
+          "tr": "geri dönüş"
+        },
+        {
+          "form": "Entwicklers",
+          "lemma": "Entwickler",
+          "article": "der",
+          "tr": "geliştirici"
+        },
+        {
+          "form": "veröffentlichte",
+          "lemma": "veröffentlichen",
+          "article": null,
+          "tr": "yayımlamak"
+        },
+        {
+          "form": "Aufrufe",
+          "lemma": "Aufruf",
+          "article": "der",
+          "tr": "izlenme"
+        },
+        {
+          "form": "Ungereimtheit",
+          "lemma": "Ungereimtheit",
+          "article": "die",
+          "tr": "tutarsızlık"
+        },
+        {
+          "form": "bezeichnet",
+          "lemma": "bezeichnen",
+          "article": null,
+          "tr": "nitelendirmek"
+        },
+        {
+          "form": "vermuten",
+          "lemma": "vermuten",
+          "article": null,
+          "tr": "tahmin etmek"
+        },
+        {
+          "form": "Konten",
+          "lemma": "Konto",
+          "article": "das",
+          "tr": "hesap"
+        },
+        {
+          "form": "rar",
+          "lemma": "rar",
+          "article": null,
+          "tr": "nadir"
+        },
+        {
+          "form": "empfiehlt",
+          "lemma": "empfehlen",
+          "article": null,
+          "tr": "tavsiye etmek"
+        },
+        {
+          "form": "verlassen",
+          "lemma": "verlassen",
+          "article": null,
+          "tr": "güvenmek (sich auf …)"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Rekordzahlen erreichen",
+          "article": null,
+          "tr": "rekor sayılara ulaşmak",
+          "example_de": "Das Konzert erreicht jedes Jahr neue Rekordzahlen."
+        },
+        {
+          "de": "als Auslöser gelten",
+          "article": null,
+          "tr": "tetikleyici sayılmak",
+          "example_de": "Der Streit gilt als Auslöser für den Streik."
+        },
+        {
+          "de": "sich auf etwas verlassen",
+          "article": null,
+          "tr": "bir şeye güvenmek",
+          "example_de": "Auf Bewertungen im Internet kann man sich nicht immer verlassen."
+        },
+        {
+          "de": "Rückkehr",
+          "article": "die",
+          "tr": "geri dönüş",
+          "example_de": "Die Rückkehr des Klassikers hat viele Fans gefreut."
+        },
+        {
+          "de": "rar sein",
+          "article": null,
+          "tr": "nadir olmak",
+          "example_de": "Freie Plätze in der Bibliothek sind zur Klausurphase rar."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele gleichzeitige Spieler hatte das Spiel zuletzt?",
+          "options": [
+            "mehr als 84.000",
+            "etwa 1.000",
+            "genau 15 Millionen",
+            "rund 4.000"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „Ungereimtheit“?",
+          "options": [
+            "ein Widerspruch, der nicht passt",
+            "ein Reim",
+            "eine Belohnung",
+            "ein Fehler im Code"
+          ],
+          "answer_index": 0
+        }
+      ]
+    }
+  ]
+}

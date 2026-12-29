@@ -1,0 +1,1966 @@
+{
+  "date": "2026-12-29",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Der Mond entfernt sich durch die Gezeitenreibung jedes Jahr um etwa 3,8 Zentimeter von der Erde.",
+      "tr": "Ay, gelgit sürtünmesi nedeniyle her yıl Dünya'dan yaklaşık 3,8 santimetre uzaklaşır.",
+      "source_url": "https://de.wikipedia.org/wiki/Mond"
+    },
+    {
+      "de": "Der Grundstein des Kölner Doms wurde 1248 gelegt, die offizielle Vollendung wurde erst 1880 gefeiert.",
+      "tr": "Köln Katedrali'nin temeli 1248'de atıldı, resmî tamamlanışı ise ancak 1880'de kutlandı.",
+      "source_url": "https://de.wikipedia.org/wiki/K%C3%B6lner_Dom"
+    },
+    {
+      "de": "Die Quellflüsse des Euphrat entspringen in der Türkei im Taurusgebirge.",
+      "tr": "Fırat'ın kaynak kolları Türkiye'de Toros Dağları'nda doğar.",
+      "source_url": "https://de.wikipedia.org/wiki/Euphrat"
+    }
+  ],
+  "idiom": {
+    "de": "Jemandem ein Dorn im Auge sein.",
+    "meaning_tr": "Birini rahatsız etmek, birinin hoşuna gitmemek.",
+    "literal_tr": "Birinin gözünde diken olmak.",
+    "equivalent_tr": "Gözüne diken gibi batmak.",
+    "example_de": "Der laute Nachbar ist mir schon lange ein Dorn im Auge.",
+    "example_tr": "Gürültücü komşu çoktandır gözüme diken gibi batıyor."
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "Viele Unternehmen setzen auf Großraumbüros, weil sie angeblich den Austausch zwischen den Teams fördern. Eine interne Auswertung eines Softwareunternehmens zeigte jedoch, dass die Mitarbeitenden dort seltener miteinander sprachen als zuvor in kleineren Räumen; stattdessen trugen viele Kopfhörer und schrieben sich Nachrichten. Die Geschäftsleitung folgerte daraus nicht, dass offene Büros grundsätzlich scheitern, sondern dass räumliche Nähe allein noch keine Zusammenarbeit erzeugt. Entscheidend seien klare Regeln und Rückzugsorte, damit Gespräche gezielt stattfinden können.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Großraumbüros sind für Softwareunternehmen grundsätzlich ungeeignet, weil Mitarbeitende dort Kopfhörer tragen.",
+        "Offene Büros verbessern den Austausch nur dann, wenn sie durch klare Regeln und Rückzugsorte ergänzt werden.",
+        "Wegen der Kopfhörer kommunizieren Mitarbeitende in Großraumbüros ausschließlich schriftlich miteinander.",
+        "Kleinere Räume führen dazu, dass sich Teams häufiger austauschen, weshalb sie überall bevorzugt werden sollten."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Doğru cevap B: metin, yakınlığın tek başına işbirliği yaratmadığını, net kurallar ve geri çekilme alanlarının belirleyici olduğunu söylüyor. A şıkkı ‚grundsätzlich ungeeignet‘ ile aşırı genelleme yapıyor; metin tam tersine açık ofislerin ‚grundsätzlich‘ başarısız olmadığını belirtiyor."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "Schüler, die vor einer Prüfung die ganze Nacht durchlernen, glauben oft, sie nutzten ihre Zeit besonders effizient. Schlafforscher widersprechen: Im Schlaf ordnet das Gehirn neue Informationen und verknüpft sie mit bereits Gelerntem. Wer diese Phase ausfallen lässt, behält den Stoff zwar kurzfristig, vergisst ihn aber schneller. Allerdings bedeutet das nicht, dass ein langer Schlaf allein den Lernerfolg garantiert; ohne vorheriges Üben gibt es schließlich nichts zu festigen.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Wer nachts durchlernt, kann den Stoff kurzfristig durchaus behalten.",
+        "Das Gehirn verbindet im Schlaf Neues mit bereits Gelerntem.",
+        "Ausreichender Schlaf kann fehlendes Üben vor der Prüfung ausgleichen.",
+        "Ohne Schlaf wird der gelernte Stoff tendenziell schneller vergessen."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Doğru cevap C (metinden çıkarılamayan): metin son cümlesinde uykunun tek başına başarıyı garanti etmediğini, önce çalışmak gerektiğini söylüyor; yani uyku eksik çalışmayı telafi etmez. A, B ve D metinde doğrudan geçiyor. En çekici yanlış şık D, çünkü ‚schneller vergessen‘ ifadesini tekrar ediyor ama o zaten metinde var."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Elektroautos gelten oft als leise und damit als Gewinn für die Lebensqualität in Städten. ___ Ab etwa 30 Kilometern pro Stunde übertönen nämlich Reifen- und Fahrtwindgeräusche den Motor, sodass der Unterschied zu Verbrennern kaum noch auffällt. Der Vorteil zeigt sich also vor allem im Stop-and-go-Verkehr und beim Anfahren. Für Straßen mit hohem Tempo bräuchte es daher leisere Reifen und besseren Asphalt.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Trotzdem sind Elektroautos in der Stadt noch lauter als Verbrenner.",
+        "Deshalb sollten Städte Verbrenner möglichst schnell verbieten.",
+        "Die Motoren moderner Elektroautos sind dagegen sogar lauter geworden.",
+        "Dieser Vorteil bleibt allerdings auf niedrige Geschwindigkeiten beschränkt."
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Doğru cevap D: boşluktan sonraki ‚nämlich‘ cümlesi 30 km/s üzerinde motor sesinin duyulmadığını açıklıyor; yani avantaj sadece düşük hızda geçerli. A şıkkı metindeki sonuçla çelişiyor (elektrikliler daha yüksek sesli değil), B ise metinde hiç tartışılmayan bir çıkarım ekliyor."
+    },
+    {
+      "type": "anlam",
+      "text_de": "Als die Stadt vor drei Jahren ihre Straßenbahnlinie verlängerte, versprachen die Planer, die Fahrgastzahlen würden „durch die Decke gehen“. Tatsächlich stiegen sie zunächst nur um wenige Prozent. Erst nachdem der Takt verdichtet und die Preise gesenkt worden waren, nahmen deutlich mehr Menschen die Bahn. Die Verantwortlichen räumen heute ein, dass sie die Wirkung der reinen Streckenverlängerung überschätzt hatten.",
+      "question_de": "Was ist mit „durch die Decke gehen“ gemeint?",
+      "options": [
+        "Die Zahl der Fahrgäste würde sehr stark ansteigen.",
+        "Die Fahrgastzahlen würden nach kurzer Zeit wieder sinken.",
+        "Das Projekt würde die Planer in große Schwierigkeiten bringen.",
+        "Die Linie würde teilweise unterirdisch weitergeführt werden."
+      ],
+      "answer_index": 0,
+      "explanation_tr": "Doğru cevap A: ‚durch die Decke gehen‘ deyimi ‚aşırı hızla yükselmek‘ demektir ve metinde sonradan ‚sadece birkaç yüzde‘ artışla tezat oluşturuyor. D şıkkı ifadenin düz (kelime) anlamına takılan tuzaktır; B ve C ise vaat edilenin tersini söylüyor."
+    },
+    {
+      "type": "tutum",
+      "text_de": "Die Idee, Kinder bräuchten möglichst früh digitale Kompetenzen, klingt zunächst überzeugend. Wer jedoch beobachtet, wie Dreijährige durch Videos wischen, ahnt, dass Kompetenz mit bloßer Bedienung wenig zu tun hat. Medienpädagogen betonen, dass kritisches Denken und Konzentration zuerst an Büchern, Gesprächen und Spielen erlernt werden. Die Geräte würden ihren Nutzen ohnehin später entfalten, wenn dieses Fundament steht. Es wäre also ein Irrtum, Tempo mit Fortschritt zu verwechseln.",
+      "question_de": "Welche Haltung vertritt der Autor?",
+      "options": [
+        "Er lehnt digitale Medien in der Erziehung grundsätzlich und vollständig ab.",
+        "Er steht dem frühen Medieneinsatz skeptisch gegenüber, hält Geräte später aber für nützlich.",
+        "Er begrüßt den frühen Umgang mit Tablets als wichtigen ersten Schritt zur Medienkompetenz.",
+        "Er bleibt neutral und wägt Vor- und Nachteile des frühen Medieneinsatzes gleichmäßig ab."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Doğru cevap B: yazar erken dijital kullanıma şüpheyle bakıyor (‚ein Irrtum‘), ancak cihazların sonradan fayda sağlayacağını kabul ediyor. A şıkkı ‚grundsätzlich und vollständig‘ ile aşırı genelleme yapıyor; D ise tarafsızlık iddia ediyor ama metin açıkça eleştirel bir tutum sergiliyor."
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-29-duesseldorf-doppelhaushalt",
+      "category": "nrw",
+      "title_de": "Düsseldorf beschließt Doppelhaushalt 2027/2028",
+      "summary_de": "Der Düsseldorfer Stadtrat hat am 17. Dezember den Doppelhaushalt für die Jahre 2027 und 2028 beschlossen. Die Stadt plant für 2027 mit Ausgaben von rund 4,46 Milliarden Euro, während die Einnahmen bei etwa 4,09 Milliarden liegen. Daraus ergibt sich ein Defizit von knapp 289 Millionen Euro, das im Folgejahr sogar auf rund 369 Millionen steigen soll. Das Eigenkapital der Stadt schrumpft dadurch weiter, und die Verschuldung wächst bis 2031 auf voraussichtlich 4,67 Milliarden Euro. Erstmals muss die Bezirksregierung den Haushalt genehmigen, weshalb Einschnitte bei städtischen Leistungen nicht ausgeschlossen sind. Trotzdem sollen mehr als 700 Millionen Euro investiert werden, unter anderem 222 Millionen in Schulen und 80 Millionen in bezahlbaren Wohnraum. Steuererhöhungen sind nicht geplant. Oberbürgermeister Stephan Keller kündigte an, weiter zu investieren, auch wenn schwierige Entscheidungen bevorstünden. Die Kämmerin fordert zudem eine bessere Finanzausstattung der Kommunen durch Bund und Land.",
+      "source_name": "Landeshauptstadt Düsseldorf",
+      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/rat-der-landeshauptstadt-duesseldorf-beschliesst-doppelhaushalt-2027-2028",
+      "glossary": [
+        {
+          "form": "Doppelhaushalt",
+          "lemma": "Doppelhaushalt",
+          "article": "der",
+          "tr": "iki yıllık bütçe"
+        },
+        {
+          "form": "beschlossen",
+          "lemma": "beschließen",
+          "article": null,
+          "tr": "karara bağlamak"
+        },
+        {
+          "form": "Ausgaben",
+          "lemma": "Ausgabe",
+          "article": "die",
+          "tr": "harcamalar"
+        },
+        {
+          "form": "Einnahmen",
+          "lemma": "Einnahme",
+          "article": "die",
+          "tr": "gelirler"
+        },
+        {
+          "form": "Defizit",
+          "lemma": "Defizit",
+          "article": "das",
+          "tr": "açık"
+        },
+        {
+          "form": "Folgejahr",
+          "lemma": "Folgejahr",
+          "article": "das",
+          "tr": "sonraki yıl"
+        },
+        {
+          "form": "Eigenkapital",
+          "lemma": "Eigenkapital",
+          "article": "das",
+          "tr": "özsermaye"
+        },
+        {
+          "form": "schrumpft",
+          "lemma": "schrumpfen",
+          "article": null,
+          "tr": "küçülmek"
+        },
+        {
+          "form": "Verschuldung",
+          "lemma": "Verschuldung",
+          "article": "die",
+          "tr": "borçlanma"
+        },
+        {
+          "form": "Bezirksregierung",
+          "lemma": "Bezirksregierung",
+          "article": "die",
+          "tr": "bölge hükümeti (denetim makamı)"
+        },
+        {
+          "form": "genehmigen",
+          "lemma": "genehmigen",
+          "article": null,
+          "tr": "onaylamak"
+        },
+        {
+          "form": "Einschnitte",
+          "lemma": "Einschnitt",
+          "article": "der",
+          "tr": "kesintiler"
+        },
+        {
+          "form": "ausgeschlossen",
+          "lemma": "ausschließen",
+          "article": null,
+          "tr": "dışlanmış"
+        },
+        {
+          "form": "investiert",
+          "lemma": "investieren",
+          "article": null,
+          "tr": "yatırım yapmak"
+        },
+        {
+          "form": "bezahlbaren",
+          "lemma": "bezahlbar",
+          "article": null,
+          "tr": "karşılanabilir"
+        },
+        {
+          "form": "Steuererhöhungen",
+          "lemma": "Steuererhöhung",
+          "article": "die",
+          "tr": "vergi artışları"
+        },
+        {
+          "form": "Kämmerin",
+          "lemma": "Kämmerin",
+          "article": "die",
+          "tr": "mali işler sorumlusu"
+        },
+        {
+          "form": "Finanzausstattung",
+          "lemma": "Finanzausstattung",
+          "article": "die",
+          "tr": "mali kaynak"
+        },
+        {
+          "form": "Kommunen",
+          "lemma": "Kommune",
+          "article": "die",
+          "tr": "belediyeler"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "einen Haushalt beschließen",
+          "article": null,
+          "tr": "bütçeyi kabul etmek",
+          "example_de": "Der Stadtrat hat gestern den Haushalt beschlossen."
+        },
+        {
+          "de": "Defizit",
+          "article": "das",
+          "tr": "açık",
+          "example_de": "Unser Verein hat dieses Jahr ein kleines Defizit."
+        },
+        {
+          "de": "in etwas investieren",
+          "article": null,
+          "tr": "bir şeye yatırım yapmak",
+          "example_de": "Ich will in einen besseren Laptop investieren."
+        },
+        {
+          "de": "Steuer",
+          "article": "die",
+          "tr": "vergi",
+          "example_de": "Die Steuer wird automatisch vom Gehalt abgezogen."
+        },
+        {
+          "de": "Einschnitte hinnehmen",
+          "article": null,
+          "tr": "kesintilere katlanmak",
+          "example_de": "Die Studierenden mussten Einschnitte hinnehmen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist neu am Düsseldorfer Haushalt 2027/2028?",
+          "options": [
+            "Die Stadt erhöht die Steuern.",
+            "Die Bezirksregierung muss ihn erstmals genehmigen.",
+            "Die Schulden sinken bis 2031.",
+            "Der Haushalt gilt nur für ein Jahr."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „Defizit“?",
+          "options": [
+            "Überschuss",
+            "Gleichgewicht",
+            "Fehlbetrag",
+            "Rücklage"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-bahn-reparaturjahre",
+      "category": "de",
+      "title_de": "Bahn: Zwei Jahre Geduldsprobe",
+      "summary_de": "Die Deutsche Bahn bereitet ihre Fahrgäste auf weitere schwierige Jahre vor. Nach Angaben der Netztochter DB InfraGo wurden 2026 mehr als 20 Milliarden Euro in die Infrastruktur investiert, unter anderem wurden rund 2.000 Kilometer Gleise und 2.300 Weichen erneuert. Für 2027 sind mindestens 28.000 Baustellen geplant, sodass Reisende noch etwa zwei Jahre mit Einschränkungen rechnen müssen. InfraGo-Chef Nagl spricht von den „Reparaturjahren“ des Netzes. Gleichzeitig ist der Fernverkehr so unpünktlich wie nie, das Ziel von 60 Prozent Pünktlichkeit dürfte verfehlt werden. Die Bundesnetzagentur kritisiert zudem das Baustellenmanagement; nur 17 Prozent der Baustellen im Fernverkehr seien rechtzeitig angekündigt worden. Auf der Strecke zwischen Berlin und Hannover laufen die Arbeiten seit Oktober, die Züge brauchen dort etwa 80 Minuten länger. Das Konzept der Generalsanierungen wurde mehrfach überarbeitet, bis 2031 sollen nur noch 13 statt 21 Strecken komplett erneuert werden.",
+      "source_name": "heise online (dpa)",
+      "source_url": "https://www.heise.de/news/Bahn-schwoert-auf-harte-Zeiten-ein-Zwei-Jahre-Geduldsprobe-11572576.html",
+      "glossary": [
+        {
+          "form": "Fahrgäste",
+          "lemma": "Fahrgast",
+          "article": "der",
+          "tr": "yolcular"
+        },
+        {
+          "form": "Netztochter",
+          "lemma": "Netztochter",
+          "article": "die",
+          "tr": "ağ iştiraki"
+        },
+        {
+          "form": "investiert",
+          "lemma": "investieren",
+          "article": null,
+          "tr": "yatırım yapmak"
+        },
+        {
+          "form": "Gleise",
+          "lemma": "Gleis",
+          "article": "das",
+          "tr": "raylar"
+        },
+        {
+          "form": "Weichen",
+          "lemma": "Weiche",
+          "article": "die",
+          "tr": "makaslar (ray)"
+        },
+        {
+          "form": "erneuert",
+          "lemma": "erneuern",
+          "article": null,
+          "tr": "yenilemek"
+        },
+        {
+          "form": "Baustellen",
+          "lemma": "Baustelle",
+          "article": "die",
+          "tr": "şantiyeler"
+        },
+        {
+          "form": "Einschränkungen",
+          "lemma": "Einschränkung",
+          "article": "die",
+          "tr": "kısıtlamalar"
+        },
+        {
+          "form": "Reparaturjahren",
+          "lemma": "Reparaturjahr",
+          "article": "das",
+          "tr": "onarım yılları"
+        },
+        {
+          "form": "Fernverkehr",
+          "lemma": "Fernverkehr",
+          "article": "der",
+          "tr": "uzun mesafe tren trafiği"
+        },
+        {
+          "form": "unpünktlich",
+          "lemma": "unpünktlich",
+          "article": null,
+          "tr": "dakik olmayan"
+        },
+        {
+          "form": "Pünktlichkeit",
+          "lemma": "Pünktlichkeit",
+          "article": "die",
+          "tr": "dakiklik"
+        },
+        {
+          "form": "verfehlt",
+          "lemma": "verfehlen",
+          "article": null,
+          "tr": "ıskalamak, tutturamamak"
+        },
+        {
+          "form": "Bundesnetzagentur",
+          "lemma": "Bundesnetzagentur",
+          "article": "die",
+          "tr": "Federal Ağ Ajansı"
+        },
+        {
+          "form": "Baustellenmanagement",
+          "lemma": "Baustellenmanagement",
+          "article": "das",
+          "tr": "şantiye yönetimi"
+        },
+        {
+          "form": "angekündigt",
+          "lemma": "ankündigen",
+          "article": null,
+          "tr": "duyurmak"
+        },
+        {
+          "form": "Generalsanierungen",
+          "lemma": "Generalsanierung",
+          "article": "die",
+          "tr": "genel yenileme"
+        },
+        {
+          "form": "überarbeitet",
+          "lemma": "überarbeiten",
+          "article": null,
+          "tr": "gözden geçirmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Verspätung haben",
+          "article": null,
+          "tr": "gecikmeli olmak",
+          "example_de": "Mein Zug hat heute wieder zwanzig Minuten Verspätung."
+        },
+        {
+          "de": "mit Einschränkungen rechnen",
+          "article": null,
+          "tr": "kısıtlamalara hazır olmak",
+          "example_de": "Am Wochenende muss man mit Einschränkungen rechnen."
+        },
+        {
+          "de": "Baustelle",
+          "article": "die",
+          "tr": "şantiye",
+          "example_de": "Wegen der Baustelle nehme ich einen anderen Weg."
+        },
+        {
+          "de": "Ersatzverkehr",
+          "article": "der",
+          "tr": "ikame ulaşım (otobüs)",
+          "example_de": "Zwischen Köln und Düsseldorf fährt heute Ersatzverkehr."
+        },
+        {
+          "de": "pünktlich sein",
+          "article": null,
+          "tr": "zamanında olmak",
+          "example_de": "Ich versuche, immer pünktlich zu sein."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie lange sollen Reisende laut Bahn noch mit Baustellen rechnen?",
+          "options": [
+            "ungefähr zwei Jahre",
+            "nur bis Ende Januar",
+            "etwa zehn Jahre",
+            "bis 2031 ohne Pause"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was kritisiert die Bundesnetzagentur?",
+          "options": [
+            "die hohen Ticketpreise",
+            "das Baustellenmanagement",
+            "die Zahl der Weichen",
+            "die Länge der Züge"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-schiefes-haus-ulm",
+      "category": "de",
+      "title_de": "Das schiefste Hotel der Welt steht in Ulm",
+      "summary_de": "In Ulm gibt es ein Hotel, in dem man ohne Wasserwaage kaum zurechtkommt. Das „Schiefe Haus“ steht im Fischerviertel direkt an der Blau und neigt sich um etwa neun bis zehn Grad. Im Inneren kann der Höhenunterschied bis zu 40 Zentimeter erreichen. Damit die Gäste trotzdem gerade schlafen, ist in jedem Bett eine Wasserwaage eingebaut. Das Fachwerkhaus wird schon 1406 erstmals erwähnt und hat seine heutige Form um 1443 erhalten. Der Untergrund gab zum Fluss hin nach, und frühere Umbauten schwächten tragende Balken, sodass sich das Gebäude immer weiter neigte. Heute ist es durch Stützmaßnahmen stabilisiert. Seit 1995 dient es als Hotel mit elf Zimmern und kam 1997 als schiefstes Hotel der Welt ins Guinness-Buch der Rekorde. Ein Einzelzimmer kostet laut Bericht ungefähr 145 bis 159 Euro pro Nacht.",
+      "source_name": "watson.de",
+      "source_url": "https://www.watson.de/leben/urlaub-freizeit/840768802-wenn-betten-eine-wasserwaage-brauchen-das-schiefste-hotel-der-welt-steht-in-deutschland",
+      "glossary": [
+        {
+          "form": "Wasserwaage",
+          "lemma": "Wasserwaage",
+          "article": "die",
+          "tr": "su terazisi"
+        },
+        {
+          "form": "zurechtkommt",
+          "lemma": "zurechtkommen",
+          "article": null,
+          "tr": "idare etmek, başa çıkmak"
+        },
+        {
+          "form": "Fischerviertel",
+          "lemma": "Fischerviertel",
+          "article": "das",
+          "tr": "balıkçılar mahallesi"
+        },
+        {
+          "form": "neigt",
+          "lemma": "neigen",
+          "article": null,
+          "tr": "eğilmek"
+        },
+        {
+          "form": "Höhenunterschied",
+          "lemma": "Höhenunterschied",
+          "article": "der",
+          "tr": "yükseklik farkı"
+        },
+        {
+          "form": "eingebaut",
+          "lemma": "einbauen",
+          "article": null,
+          "tr": "monte etmek"
+        },
+        {
+          "form": "Fachwerkhaus",
+          "lemma": "Fachwerkhaus",
+          "article": "das",
+          "tr": "hasır (ahşap iskeletli) ev"
+        },
+        {
+          "form": "erwähnt",
+          "lemma": "erwähnen",
+          "article": null,
+          "tr": "anmak"
+        },
+        {
+          "form": "Untergrund",
+          "lemma": "Untergrund",
+          "article": "der",
+          "tr": "zemin"
+        },
+        {
+          "form": "Umbauten",
+          "lemma": "Umbau",
+          "article": "der",
+          "tr": "tadilatlar"
+        },
+        {
+          "form": "schwächten",
+          "lemma": "schwächen",
+          "article": null,
+          "tr": "zayıflatmak"
+        },
+        {
+          "form": "tragende",
+          "lemma": "tragend",
+          "article": null,
+          "tr": "taşıyıcı"
+        },
+        {
+          "form": "Balken",
+          "lemma": "Balken",
+          "article": "der",
+          "tr": "kiriş"
+        },
+        {
+          "form": "Stützmaßnahmen",
+          "lemma": "Stützmaßnahme",
+          "article": "die",
+          "tr": "destekleme önlemleri"
+        },
+        {
+          "form": "stabilisiert",
+          "lemma": "stabilisieren",
+          "article": null,
+          "tr": "sağlamlaştırmak"
+        },
+        {
+          "form": "Rekorde",
+          "lemma": "Rekord",
+          "article": "der",
+          "tr": "rekorlar"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "schief sein",
+          "article": null,
+          "tr": "eğri olmak",
+          "example_de": "Das Bild an der Wand ist ein bisschen schief."
+        },
+        {
+          "de": "sich neigen",
+          "article": null,
+          "tr": "eğilmek",
+          "example_de": "Der Turm neigt sich jedes Jahr ein wenig mehr."
+        },
+        {
+          "de": "ins Guinness-Buch kommen",
+          "article": null,
+          "tr": "Guinness Rekorlar Kitabı'na girmek",
+          "example_de": "Er will mit seinem Rekord ins Guinness-Buch kommen."
+        },
+        {
+          "de": "Geheimtipp",
+          "article": "der",
+          "tr": "gizli kalmış güzel yer",
+          "example_de": "Das kleine Café ist ein echter Geheimtipp."
+        },
+        {
+          "de": "Einzelzimmer",
+          "article": "das",
+          "tr": "tek kişilik oda",
+          "example_de": "Ich buche ein Einzelzimmer mit Frühstück."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie sorgt das Hotel dafür, dass Gäste gerade schlafen?",
+          "options": [
+            "Die Betten stehen auf Rädern.",
+            "In jedem Bett steckt eine Wasserwaage.",
+            "Die Zimmer sind alle im Erdgeschoss.",
+            "Die Matratzen sind höhenverstellbar."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „Untergrund“ im Text?",
+          "options": [
+            "der Boden unter dem Haus",
+            "der Keller des Hotels",
+            "ein Fluss",
+            "eine Straße"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-duzen-siezen-job",
+      "category": "de",
+      "title_de": "Duzen oder Siezen im Job: Was Chefs dürfen",
+      "summary_de": "Ob man im Job „du“ oder „Sie“ sagt, sorgt in vielen Firmen für Unsicherheit. Die Fachanwältin für Arbeitsrecht Nathalie Oberthür erklärt, wo die Grenzen für Vorgesetzte liegen. Das persönliche Verhalten im Betrieb darf der Arbeitgeber nur bis zur Grenze der Persönlichkeitsrechte vorschreiben. Deshalb können Beschäftigte das Du ablehnen, selbst wenn im Team sonst alle mit Vornamen sprechen. Chefs dürfen einzelne Mitarbeitende also nicht einfach zum Duzen zwingen. Umgekehrt hat aber auch niemand einen Anspruch darauf, geduzt zu werden, nur weil die Führungskraft es bei anderen tut. Anders sieht es im Kontakt mit Kunden aus: Hier darf die Leitung klar festlegen, ob gesiezt oder geduzt wird, und die Angestellten müssen sich daran halten. Der Beitrag gibt die Einschätzung einer Juristin wieder und ersetzt keine Rechtsberatung.",
+      "source_name": "t3n",
+      "source_url": "https://t3n.de/news/duzen-oder-siezen-im-job-wann-chefs-die-anrede-vorschreiben-duerfen-und-wann-nicht-1780065/",
+      "glossary": [
+        {
+          "form": "Unsicherheit",
+          "lemma": "Unsicherheit",
+          "article": "die",
+          "tr": "belirsizlik, tereddüt"
+        },
+        {
+          "form": "Fachanwältin",
+          "lemma": "Fachanwältin",
+          "article": "die",
+          "tr": "uzman avukat (kadın)"
+        },
+        {
+          "form": "Arbeitsrecht",
+          "lemma": "Arbeitsrecht",
+          "article": "das",
+          "tr": "iş hukuku"
+        },
+        {
+          "form": "Vorgesetzte",
+          "lemma": "Vorgesetzte",
+          "article": "der",
+          "tr": "amir, üst"
+        },
+        {
+          "form": "Arbeitgeber",
+          "lemma": "Arbeitgeber",
+          "article": "der",
+          "tr": "işveren"
+        },
+        {
+          "form": "Persönlichkeitsrechte",
+          "lemma": "Persönlichkeitsrecht",
+          "article": "das",
+          "tr": "kişilik hakları"
+        },
+        {
+          "form": "vorschreiben",
+          "lemma": "vorschreiben",
+          "article": null,
+          "tr": "dayatmak, öngörmek"
+        },
+        {
+          "form": "Beschäftigte",
+          "lemma": "Beschäftigte",
+          "article": "der",
+          "tr": "çalışanlar"
+        },
+        {
+          "form": "ablehnen",
+          "lemma": "ablehnen",
+          "article": null,
+          "tr": "reddetmek"
+        },
+        {
+          "form": "Mitarbeitende",
+          "lemma": "Mitarbeitende",
+          "article": "der",
+          "tr": "çalışanlar"
+        },
+        {
+          "form": "zwingen",
+          "lemma": "zwingen",
+          "article": null,
+          "tr": "zorlamak"
+        },
+        {
+          "form": "Anspruch",
+          "lemma": "Anspruch",
+          "article": "der",
+          "tr": "hak, talep hakkı"
+        },
+        {
+          "form": "Führungskraft",
+          "lemma": "Führungskraft",
+          "article": "die",
+          "tr": "yönetici"
+        },
+        {
+          "form": "festlegen",
+          "lemma": "festlegen",
+          "article": null,
+          "tr": "belirlemek"
+        },
+        {
+          "form": "Angestellten",
+          "lemma": "Angestellte",
+          "article": "der",
+          "tr": "memurlar, çalışanlar"
+        },
+        {
+          "form": "Einschätzung",
+          "lemma": "Einschätzung",
+          "article": "die",
+          "tr": "değerlendirme"
+        },
+        {
+          "form": "Juristin",
+          "lemma": "Juristin",
+          "article": "die",
+          "tr": "hukukçu (kadın)"
+        },
+        {
+          "form": "Rechtsberatung",
+          "lemma": "Rechtsberatung",
+          "article": "die",
+          "tr": "hukuki danışmanlık"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "jemandem das Du anbieten",
+          "article": null,
+          "tr": "biriyle sen diye hitaba geçmeyi önermek",
+          "example_de": "Mein Chef hat mir gestern das Du angeboten."
+        },
+        {
+          "de": "siezen",
+          "article": null,
+          "tr": "siz diye hitap etmek",
+          "example_de": "Ich sieze meine Professoren immer noch."
+        },
+        {
+          "de": "einen Anspruch auf etwas haben",
+          "article": null,
+          "tr": "bir şeye hakkı olmak",
+          "example_de": "Du hast Anspruch auf 24 Urlaubstage."
+        },
+        {
+          "de": "sich verbitten",
+          "article": null,
+          "tr": "kabul etmemek, istememek",
+          "example_de": "Ich verbitte mir diesen Ton."
+        },
+        {
+          "de": "Persönlichkeitsrecht",
+          "article": "das",
+          "tr": "kişilik hakkı",
+          "example_de": "Fotos ohne Erlaubnis verletzen das Persönlichkeitsrecht."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wer darf laut Text bestimmen, wie Kunden angesprochen werden?",
+          "options": [
+            "nur die Kunden selbst",
+            "die Leitung des Unternehmens",
+            "der Betriebsrat allein",
+            "niemand"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „ablehnen“?",
+          "options": [
+            "annehmen",
+            "verschieben",
+            "nein sagen",
+            "vergessen"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-starlink-root-40c3",
+      "category": "tech",
+      "title_de": "40C3: Hacker knacken Starlink-Terminal",
+      "summary_de": "Auf dem 40. Chaos Communication Congress haben zwei Sicherheitsforscher gezeigt, wie sich die Antenne von Starlink übernehmen lässt. Georg Felber und Johannes Berndorfer, die an der TU Wien studieren, präsentierten nach eigener Aussage den ersten vollständigen Angriff aus der Ferne auf das Nutzerterminal. Sie nutzten einen Fehler in einem internen Dienst für Dateiübertragungen, der eigentlich Firmware-Updates für das Netzteil verarbeitet. Über mehrere Stufen schleusten sie eigenen Code ein und erlangten mit einer bereits bekannten Kernel-Lücke schließlich Root-Rechte. Der Angriff funktioniert allerdings nur, wenn man Zugriff auf das lokale Netzwerk des Terminals hat, nicht über das offene Internet. Das Team meldete die Lücke im März 2026, und SpaceX schloss sie nach Angaben der Forscher noch am selben Tag. Trotz des Erfolgs bezeichneten sie das Gerät als eines der am besten gesicherten eingebetteten Systeme, die sie je untersucht haben.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "glossary": [
+        {
+          "form": "Sicherheitsforscher",
+          "lemma": "Sicherheitsforscher",
+          "article": "der",
+          "tr": "güvenlik araştırmacıları"
+        },
+        {
+          "form": "Antenne",
+          "lemma": "Antenne",
+          "article": "die",
+          "tr": "anten"
+        },
+        {
+          "form": "übernehmen",
+          "lemma": "übernehmen",
+          "article": null,
+          "tr": "ele geçirmek"
+        },
+        {
+          "form": "präsentierten",
+          "lemma": "präsentieren",
+          "article": null,
+          "tr": "sunmak"
+        },
+        {
+          "form": "Angriff",
+          "lemma": "Angriff",
+          "article": "der",
+          "tr": "saldırı"
+        },
+        {
+          "form": "Nutzerterminal",
+          "lemma": "Nutzerterminal",
+          "article": "das",
+          "tr": "kullanıcı terminali"
+        },
+        {
+          "form": "Fehler",
+          "lemma": "Fehler",
+          "article": "der",
+          "tr": "hata"
+        },
+        {
+          "form": "Dateiübertragungen",
+          "lemma": "Dateiübertragung",
+          "article": "die",
+          "tr": "dosya aktarımları"
+        },
+        {
+          "form": "Netzteil",
+          "lemma": "Netzteil",
+          "article": "das",
+          "tr": "güç adaptörü/kaynağı"
+        },
+        {
+          "form": "verarbeitet",
+          "lemma": "verarbeiten",
+          "article": null,
+          "tr": "işlemek"
+        },
+        {
+          "form": "schleusten",
+          "lemma": "einschleusen",
+          "article": null,
+          "tr": "sızdırmak"
+        },
+        {
+          "form": "Kernel-Lücke",
+          "lemma": "Kernel-Lücke",
+          "article": "die",
+          "tr": "çekirdek açığı"
+        },
+        {
+          "form": "Root-Rechte",
+          "lemma": "Root-Recht",
+          "article": "das",
+          "tr": "root yetkileri"
+        },
+        {
+          "form": "Zugriff",
+          "lemma": "Zugriff",
+          "article": "der",
+          "tr": "erişim"
+        },
+        {
+          "form": "Lücke",
+          "lemma": "Lücke",
+          "article": "die",
+          "tr": "açık"
+        },
+        {
+          "form": "gesicherten",
+          "lemma": "gesichert",
+          "article": null,
+          "tr": "güvence altına alınmış"
+        },
+        {
+          "form": "eingebetteten",
+          "lemma": "eingebettet",
+          "article": null,
+          "tr": "gömülü"
+        },
+        {
+          "form": "untersucht",
+          "lemma": "untersuchen",
+          "article": null,
+          "tr": "incelemek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "eine Lücke schließen",
+          "article": null,
+          "tr": "bir açığı kapatmak",
+          "example_de": "Das Update schließt mehrere Sicherheitslücken."
+        },
+        {
+          "de": "Zugriff auf etwas haben",
+          "article": null,
+          "tr": "bir şeye erişimi olmak",
+          "example_de": "Hast du Zugriff auf das Netzwerk?"
+        },
+        {
+          "de": "Sicherheitslücke",
+          "article": "die",
+          "tr": "güvenlik açığı",
+          "example_de": "Die App hatte eine gefährliche Sicherheitslücke."
+        },
+        {
+          "de": "einen Angriff abwehren",
+          "article": null,
+          "tr": "bir saldırıyı savuşturmak",
+          "example_de": "Die Firewall hat den Angriff abgewehrt."
+        },
+        {
+          "de": "Fernzugriff",
+          "article": "der",
+          "tr": "uzaktan erişim",
+          "example_de": "Der Support nutzt Fernzugriff auf meinen PC."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Unter welcher Bedingung funktioniert der Angriff?",
+          "options": [
+            "Man braucht Zugriff auf das lokale Netzwerk.",
+            "Es genügt eine Internetverbindung.",
+            "Man muss das Gerät öffnen.",
+            "Man braucht ein Passwort von SpaceX."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wann wurde die Lücke geschlossen?",
+          "options": [
+            "erst im Dezember",
+            "noch am selben Tag der Meldung",
+            "nach einem Jahr",
+            "gar nicht"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-macos-raspberry-pi",
+      "category": "tech",
+      "title_de": "macOS 27 läuft auf dem Raspberry Pi 5",
+      "summary_de": "Ein Open-Source-Projekt namens Pectin hat macOS 27 auf einem Raspberry Pi 5 mit 8 GB Arbeitsspeicher zum Laufen gebracht. Das System startet direkt von der eigenen Platte und läuft nicht in einer virtuellen Maschine, auch wenn es einen Kernel-Cache aus Apples virtueller Mac-Plattform verwendet. Das Projekt passt diesen Kernel-Cache an, ergänzt Treiber und eine eigene Grafikkomponente, weil die Grafikeinheit des Pi andere Pixelformate erwartet als Apples Chips. Der Desktop erscheint, USB-Geräte und Ethernet funktionieren. Allerdings ist der Stand experimentell: Apps mit Metal laufen nur teilweise, und das Verschieben eines Finder-Fensters schafft in einem Test nur etwa 18 Bilder pro Sekunde. Funktionen wie Apple Pay fehlen, weil die Secure Enclave nicht vorhanden ist. Für die Einrichtung braucht man zudem einen Mac mit Apple-Chip. Außerdem erlaubt die Lizenz von macOS den Betrieb nur auf Apple-Hardware.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html",
+      "glossary": [
+        {
+          "form": "Arbeitsspeicher",
+          "lemma": "Arbeitsspeicher",
+          "article": "der",
+          "tr": "RAM, çalışma belleği"
+        },
+        {
+          "form": "Platte",
+          "lemma": "Platte",
+          "article": "die",
+          "tr": "disk"
+        },
+        {
+          "form": "virtuellen",
+          "lemma": "virtuell",
+          "article": null,
+          "tr": "sanal"
+        },
+        {
+          "form": "Plattform",
+          "lemma": "Plattform",
+          "article": "die",
+          "tr": "platform"
+        },
+        {
+          "form": "verwendet",
+          "lemma": "verwenden",
+          "article": null,
+          "tr": "kullanmak"
+        },
+        {
+          "form": "passt",
+          "lemma": "anpassen",
+          "article": null,
+          "tr": "uyarlamak"
+        },
+        {
+          "form": "ergänzt",
+          "lemma": "ergänzen",
+          "article": null,
+          "tr": "eklemek, tamamlamak"
+        },
+        {
+          "form": "Treiber",
+          "lemma": "Treiber",
+          "article": "der",
+          "tr": "sürücü"
+        },
+        {
+          "form": "Grafikkomponente",
+          "lemma": "Grafikkomponente",
+          "article": "die",
+          "tr": "grafik bileşeni"
+        },
+        {
+          "form": "Grafikeinheit",
+          "lemma": "Grafikeinheit",
+          "article": "die",
+          "tr": "grafik birimi"
+        },
+        {
+          "form": "Pixelformate",
+          "lemma": "Pixelformat",
+          "article": "das",
+          "tr": "piksel biçimleri"
+        },
+        {
+          "form": "experimentell",
+          "lemma": "experimentell",
+          "article": null,
+          "tr": "deneysel"
+        },
+        {
+          "form": "teilweise",
+          "lemma": "teilweise",
+          "article": null,
+          "tr": "kısmen"
+        },
+        {
+          "form": "Einrichtung",
+          "lemma": "Einrichtung",
+          "article": "die",
+          "tr": "kurulum"
+        },
+        {
+          "form": "Lizenz",
+          "lemma": "Lizenz",
+          "article": "die",
+          "tr": "lisans"
+        },
+        {
+          "form": "Betrieb",
+          "lemma": "Betrieb",
+          "article": "der",
+          "tr": "çalıştırma, işletim"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "zum Laufen bringen",
+          "article": null,
+          "tr": "çalıştırmayı başarmak",
+          "example_de": "Ich habe den alten Drucker endlich zum Laufen gebracht."
+        },
+        {
+          "de": "Treiber installieren",
+          "article": null,
+          "tr": "sürücü kurmak",
+          "example_de": "Zuerst musst du den neuen Treiber installieren."
+        },
+        {
+          "de": "Bilder pro Sekunde",
+          "article": "die",
+          "tr": "saniyedeki kare sayısı",
+          "example_de": "Das Spiel läuft mit 60 Bildern pro Sekunde."
+        },
+        {
+          "de": "Einschränkung",
+          "article": "die",
+          "tr": "kısıt",
+          "example_de": "Die Software hat noch einige Einschränkungen."
+        },
+        {
+          "de": "Arbeitsspeicher",
+          "article": "der",
+          "tr": "RAM",
+          "example_de": "Mein Laptop hat 16 GB Arbeitsspeicher."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie läuft macOS laut Projekt auf dem Raspberry Pi?",
+          "options": [
+            "nur in einer virtuellen Maschine",
+            "direkt, ohne virtuelle Maschine",
+            "nur über das Internet",
+            "nur auf einem alten Mac"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was fehlt wegen der fehlenden Secure Enclave?",
+          "options": [
+            "Ethernet",
+            "der Desktop",
+            "Funktionen wie Apple Pay",
+            "USB-Anschlüsse"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-raumfahrt-2027",
+      "category": "tech",
+      "title_de": "Raumfahrt 2027: Das Rennen zum Mond geht weiter",
+      "summary_de": "Das Rennen zum Mond geht 2027 weiter, auch wenn seit 1972 niemand mehr dort gelandet ist. Im April 2026 sind vier Astronauten der Mission Artemis 2 um den Mond geflogen und waren weiter von der Erde entfernt als jede Crew vor ihnen. Die NASA hat Artemis 3 umgeplant: Statt einer Landung soll die Orion-Kapsel im Erdorbit an Mondlandefähren von SpaceX und Blue Origin andocken, um deren Technik zu testen. Erste Landungsversuche sind möglicherweise ab 2028 denkbar. China will vor 2030 Menschen auf den Mond bringen und plant 2027 die Sonde Chang'e 7, die am Südpol nach Wassereis sucht. Europa hat beschlossen, eine eigenständige bemannte Raumfahrt innerhalb von etwa zehn Jahren vorzubereiten. Indien verschiebt seinen ersten bemannten Flug auf 2028, und Russland plant für 2027 ein eigenes Satelliten-Netz nach dem Vorbild von Starlink. Dabei spielen private Firmen eine immer größere Rolle.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Raumfahrt-2027-Heizt-sich-das-Rennen-zum-Mond-weiter-auf-11572682.html",
+      "glossary": [
+        {
+          "form": "gelandet",
+          "lemma": "landen",
+          "article": null,
+          "tr": "inmek"
+        },
+        {
+          "form": "Astronauten",
+          "lemma": "Astronaut",
+          "article": "der",
+          "tr": "astronotlar"
+        },
+        {
+          "form": "entfernt",
+          "lemma": "entfernt",
+          "article": null,
+          "tr": "uzakta"
+        },
+        {
+          "form": "umgeplant",
+          "lemma": "umplanen",
+          "article": null,
+          "tr": "planı değiştirmek"
+        },
+        {
+          "form": "Landung",
+          "lemma": "Landung",
+          "article": "die",
+          "tr": "iniş"
+        },
+        {
+          "form": "Erdorbit",
+          "lemma": "Erdorbit",
+          "article": "der",
+          "tr": "Dünya yörüngesi"
+        },
+        {
+          "form": "Mondlandefähren",
+          "lemma": "Mondlandefähre",
+          "article": "die",
+          "tr": "ay iniş araçları"
+        },
+        {
+          "form": "andocken",
+          "lemma": "andocken",
+          "article": null,
+          "tr": "kenetlenmek"
+        },
+        {
+          "form": "Landungsversuche",
+          "lemma": "Landungsversuch",
+          "article": "der",
+          "tr": "iniş denemeleri"
+        },
+        {
+          "form": "denkbar",
+          "lemma": "denkbar",
+          "article": null,
+          "tr": "mümkün, akla yatkın"
+        },
+        {
+          "form": "Sonde",
+          "lemma": "Sonde",
+          "article": "die",
+          "tr": "uzay sondası"
+        },
+        {
+          "form": "Wassereis",
+          "lemma": "Wassereis",
+          "article": "das",
+          "tr": "su buzu"
+        },
+        {
+          "form": "eigenständige",
+          "lemma": "eigenständig",
+          "article": null,
+          "tr": "bağımsız"
+        },
+        {
+          "form": "bemannte",
+          "lemma": "bemannt",
+          "article": null,
+          "tr": "insanlı"
+        },
+        {
+          "form": "vorzubereiten",
+          "lemma": "vorbereiten",
+          "article": null,
+          "tr": "hazırlamak"
+        },
+        {
+          "form": "verschiebt",
+          "lemma": "verschieben",
+          "article": null,
+          "tr": "ertelemek"
+        },
+        {
+          "form": "Vorbild",
+          "lemma": "Vorbild",
+          "article": "das",
+          "tr": "örnek, model"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "an etwas andocken",
+          "article": null,
+          "tr": "bir şeye kenetlenmek",
+          "example_de": "Die Kapsel dockt an der Raumstation an."
+        },
+        {
+          "de": "auf dem Mond landen",
+          "article": null,
+          "tr": "Ay'a inmek",
+          "example_de": "Sie wollen bald wieder auf dem Mond landen."
+        },
+        {
+          "de": "ein Rennen um etwas",
+          "article": null,
+          "tr": "bir şey için yarış",
+          "example_de": "Es ist ein Rennen um die besten Ideen."
+        },
+        {
+          "de": "etwas verschieben",
+          "article": null,
+          "tr": "ertelemek",
+          "example_de": "Wir müssen das Treffen leider verschieben."
+        },
+        {
+          "de": "eine Rolle spielen",
+          "article": null,
+          "tr": "rol oynamak",
+          "example_de": "Der Preis spielt bei meiner Entscheidung keine Rolle."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist bei Artemis 3 geplant?",
+          "options": [
+            "eine Landung am Südpol",
+            "ein Test mit Mondlandefähren im Erdorbit",
+            "ein Flug zum Mars",
+            "eine Reise zum Asteroiden"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „bemannt“?",
+          "options": [
+            "mit Menschen an Bord",
+            "ferngesteuert",
+            "sehr teuer",
+            "unbekannt"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-fluorid-iq-faktencheck",
+      "category": "health",
+      "title_de": "Macht Fluorid in der Zahnpasta dumm? Ein Faktencheck",
+      "summary_de": "Immer wieder heißt es in sozialen Netzwerken, Fluorid in der Zahnpasta senke den IQ von Kindern. Das Wissenschaftsmagazin Quarks hat diese Behauptung in einem Faktencheck geprüft und hält sie für zu pauschal. Die Hinweise stammen vor allem aus Studien in Regionen, in denen das Trinkwasser sehr viel Fluorid enthält, etwa in Teilen Chinas. Ein Bericht des US-Programms NTP sieht einen Zusammenhang erst ab Werten, die über dem Richtwert der WHO von 1,5 Milligramm pro Liter liegen. Keine der zentralen Studien hat zudem Kinderzahnpasta untersucht, und die meisten sind Beobachtungsstudien mit methodischen Schwächen. Die Lebensmittelbehörde EFSA hat Höchstmengen für die tägliche Aufnahme festgelegt, die in Europa normalerweise nicht erreicht werden. Experten sehen keinen überzeugenden Hinweis, dass übliche Zahnpasta die geistige Entwicklung beeinflusst. Sie betonen aber, dass Signale bei hoher Belastung weiter erforscht werden sollten.",
+      "source_name": "Quarks",
+      "source_url": "https://www.quarks.de/gesundheit/einfluss-fluorid-iq-faktencheck/",
+      "glossary": [
+        {
+          "form": "Fluorid",
+          "lemma": "Fluorid",
+          "article": "das",
+          "tr": "florür"
+        },
+        {
+          "form": "senke",
+          "lemma": "senken",
+          "article": null,
+          "tr": "düşürmek"
+        },
+        {
+          "form": "Behauptung",
+          "lemma": "Behauptung",
+          "article": "die",
+          "tr": "iddia"
+        },
+        {
+          "form": "Faktencheck",
+          "lemma": "Faktencheck",
+          "article": "der",
+          "tr": "doğruluk kontrolü"
+        },
+        {
+          "form": "pauschal",
+          "lemma": "pauschal",
+          "article": null,
+          "tr": "genelleyici, toptan"
+        },
+        {
+          "form": "Hinweise",
+          "lemma": "Hinweis",
+          "article": "der",
+          "tr": "işaretler, ipuçları"
+        },
+        {
+          "form": "Trinkwasser",
+          "lemma": "Trinkwasser",
+          "article": "das",
+          "tr": "içme suyu"
+        },
+        {
+          "form": "Zusammenhang",
+          "lemma": "Zusammenhang",
+          "article": "der",
+          "tr": "bağlantı"
+        },
+        {
+          "form": "Richtwert",
+          "lemma": "Richtwert",
+          "article": "der",
+          "tr": "rehber değer"
+        },
+        {
+          "form": "Beobachtungsstudien",
+          "lemma": "Beobachtungsstudie",
+          "article": "die",
+          "tr": "gözlemsel çalışmalar"
+        },
+        {
+          "form": "Schwächen",
+          "lemma": "Schwäche",
+          "article": "die",
+          "tr": "zayıflıklar"
+        },
+        {
+          "form": "Höchstmengen",
+          "lemma": "Höchstmenge",
+          "article": "die",
+          "tr": "azami miktarlar"
+        },
+        {
+          "form": "Aufnahme",
+          "lemma": "Aufnahme",
+          "article": "die",
+          "tr": "alım"
+        },
+        {
+          "form": "überzeugenden",
+          "lemma": "überzeugend",
+          "article": null,
+          "tr": "ikna edici"
+        },
+        {
+          "form": "Hinweis",
+          "lemma": "Hinweis",
+          "article": "der",
+          "tr": "işaret"
+        },
+        {
+          "form": "Entwicklung",
+          "lemma": "Entwicklung",
+          "article": "die",
+          "tr": "gelişim"
+        },
+        {
+          "form": "beeinflusst",
+          "lemma": "beeinflussen",
+          "article": null,
+          "tr": "etkilemek"
+        },
+        {
+          "form": "Belastung",
+          "lemma": "Belastung",
+          "article": "die",
+          "tr": "maruziyet, yük"
+        },
+        {
+          "form": "erforscht",
+          "lemma": "erforschen",
+          "article": null,
+          "tr": "araştırmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "eine Behauptung aufstellen",
+          "article": null,
+          "tr": "iddia ortaya atmak",
+          "example_de": "Im Netz stellt jeder irgendeine Behauptung auf."
+        },
+        {
+          "de": "einen Zusammenhang sehen",
+          "article": null,
+          "tr": "bir bağlantı görmek",
+          "example_de": "Ich sehe keinen Zusammenhang zwischen beidem."
+        },
+        {
+          "de": "etwas überprüfen",
+          "article": null,
+          "tr": "bir şeyi doğrulamak",
+          "example_de": "Bitte überprüfe die Quelle, bevor du es teilst."
+        },
+        {
+          "de": "zu pauschal sein",
+          "article": null,
+          "tr": "fazla genelleyici olmak",
+          "example_de": "Diese Aussage ist mir zu pauschal."
+        },
+        {
+          "de": "Studie",
+          "article": "die",
+          "tr": "çalışma, araştırma",
+          "example_de": "Die Studie wurde mit 200 Personen durchgeführt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Woher stammen die meisten Hinweise auf einen Zusammenhang?",
+          "options": [
+            "aus Studien zu Kinderzahnpasta",
+            "aus Regionen mit sehr viel Fluorid im Trinkwasser",
+            "aus Umfragen in Deutschland",
+            "aus Tierversuchen mit Salz"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wie bewertet Quarks die Behauptung?",
+          "options": [
+            "als vollständig bewiesen",
+            "als zu pauschal",
+            "als erfunden von der EFSA",
+            "als neu und sicher"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-manuka-honig-faktencheck",
+      "category": "health",
+      "title_de": "Manuka-Honig: Immunbooster oder nur teuer?",
+      "summary_de": "Manuka-Honig wird gern als Wundermittel gegen Erkältungen beworben, doch ein Faktencheck von Quarks zeigt ein nüchternes Bild. Im Labor kann der Honig Bakterien wie E. coli oder Staphylococcus aureus hemmen, wobei die Wirkung mit dem Gehalt an Methylglyoxal zusammenhängt. Diese Versuche fanden aber meist in der Petrischale statt und lassen sich nicht auf den Menschen übertragen. Für die Behauptung, ein bis zwei Teelöffel am Tag stärkten die Abwehrkräfte, gibt es laut dem Bericht keine verlässlichen Studien. Nur bei der Behandlung von Wunden und Verbrennungen gibt es mit speziellem, sterilem Honig gewisse Belege. Gegen Husten ist die Beleglage dünn, und nichts deutet darauf hin, dass Manuka besser wirkt als anderer Honig. Auch die Erzählung von uraltem Heilwissen der Māori hält der Prüfung nicht stand. Die Verbraucherzentrale NRW nennt die Werbung unzulässig und beschreibt das Produkt schlicht als teuren Honig. Ein Glas mit 500 Gramm kann mehr als 100 Euro kosten.",
+      "source_name": "Quarks",
+      "source_url": "https://www.quarks.de/gesundheit/ernaehrung/manuka-honig-erkaeltung-immunsystem/",
+      "glossary": [
+        {
+          "form": "beworben",
+          "lemma": "bewerben",
+          "article": null,
+          "tr": "reklamını yapmak"
+        },
+        {
+          "form": "Wundermittel",
+          "lemma": "Wundermittel",
+          "article": "das",
+          "tr": "mucize ilaç"
+        },
+        {
+          "form": "nüchternes",
+          "lemma": "nüchtern",
+          "article": null,
+          "tr": "gerçekçi, sade"
+        },
+        {
+          "form": "hemmen",
+          "lemma": "hemmen",
+          "article": null,
+          "tr": "engellemek"
+        },
+        {
+          "form": "Gehalt",
+          "lemma": "Gehalt",
+          "article": "der",
+          "tr": "içerik oranı"
+        },
+        {
+          "form": "Petrischale",
+          "lemma": "Petrischale",
+          "article": "die",
+          "tr": "petri kabı"
+        },
+        {
+          "form": "übertragen",
+          "lemma": "übertragen",
+          "article": null,
+          "tr": "aktarmak"
+        },
+        {
+          "form": "Abwehrkräfte",
+          "lemma": "Abwehrkraft",
+          "article": "die",
+          "tr": "bağışıklık gücü"
+        },
+        {
+          "form": "verlässlichen",
+          "lemma": "verlässlich",
+          "article": null,
+          "tr": "güvenilir"
+        },
+        {
+          "form": "Verbrennungen",
+          "lemma": "Verbrennung",
+          "article": "die",
+          "tr": "yanıklar"
+        },
+        {
+          "form": "sterilem",
+          "lemma": "steril",
+          "article": null,
+          "tr": "steril"
+        },
+        {
+          "form": "Belege",
+          "lemma": "Beleg",
+          "article": "der",
+          "tr": "kanıtlar"
+        },
+        {
+          "form": "Beleglage",
+          "lemma": "Beleglage",
+          "article": "die",
+          "tr": "kanıt durumu"
+        },
+        {
+          "form": "Erzählung",
+          "lemma": "Erzählung",
+          "article": "die",
+          "tr": "anlatı"
+        },
+        {
+          "form": "Heilwissen",
+          "lemma": "Heilwissen",
+          "article": "das",
+          "tr": "şifa bilgisi"
+        },
+        {
+          "form": "unzulässig",
+          "lemma": "unzulässig",
+          "article": null,
+          "tr": "izin verilmeyen"
+        },
+        {
+          "form": "Werbung",
+          "lemma": "Werbung",
+          "article": "die",
+          "tr": "reklam"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "etwas bewerben",
+          "article": null,
+          "tr": "bir şeyin reklamını yapmak",
+          "example_de": "Die Firma bewirbt ihr Produkt in sozialen Netzwerken."
+        },
+        {
+          "de": "die Abwehrkräfte stärken",
+          "article": null,
+          "tr": "bağışıklığı güçlendirmek",
+          "example_de": "Viel Schlaf stärkt die Abwehrkräfte."
+        },
+        {
+          "de": "keinen Beleg dafür geben",
+          "article": null,
+          "tr": "bunun için kanıt olmamak",
+          "example_de": "Dafür gibt es keinen wissenschaftlichen Beleg."
+        },
+        {
+          "de": "Erkältung",
+          "article": "die",
+          "tr": "soğuk algınlığı",
+          "example_de": "Ich habe eine leichte Erkältung."
+        },
+        {
+          "de": "auf den Menschen übertragbar sein",
+          "article": null,
+          "tr": "insana uyarlanabilir olmak",
+          "example_de": "Die Ergebnisse sind nicht auf den Menschen übertragbar."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wo wurde die antibakterielle Wirkung hauptsächlich gezeigt?",
+          "options": [
+            "im Labor",
+            "in großen Studien mit Menschen",
+            "in Supermärkten",
+            "bei Kindern zu Hause"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „Beleglage“?",
+          "options": [
+            "der Preis eines Produkts",
+            "wie gut etwas durch Studien belegt ist",
+            "ein Rezept",
+            "ein Ort"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-deadlock-weihnachtsitems",
+      "category": "gaming",
+      "title_de": "Deadlock: 67 absurde Weihnachts-Items",
+      "summary_de": "Mit einem Weihnachts-Event hat Valve sein Shooter-MOBA Deadlock kurzzeitig ins Chaos gestürzt. Das Update brachte 67 neue Gegenstände, die bei einem Händler namens „The Broker“ gekauft werden konnten und das Gleichgewicht des Spiels gründlich durcheinanderwirbelten. Bei „To All A Good Night“ bekommen zum Beispiel alle Helden im Umkreis kurz mehr Feuerrate und Tempo, bevor sie für drei Sekunden in einen Schlaf fallen, aus dem sie sich nicht befreien können. Das Item „Christmas Truce“ macht alle für fünf Sekunden unverwundbar, während die Waffen nur harmlose Schneebälle verschießen. Mit „Secret Santa“ zwingt man den reichsten Gegner, zuerst einen bestimmten Gegenstand zu kaufen, was allerdings nur dem zurückliegenden Team möglich ist. Valve hat den Händler am 25. Dezember wieder entfernt, deutete aber an, dass er an einem Wochenende zurückkehren könnte, falls die Community das möchte. Deadlock ist offiziell noch nicht erschienen und lässt sich seit 2024 nur per Einladung spielen.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/valve-sabotierte-sein-eigenes-moba-mit-67-viel-zu-starken-items-droht-sie-zurueckbringen-wenn-ihr-trotzdem-spass-hattet/",
+      "glossary": [
+        {
+          "form": "kurzzeitig",
+          "lemma": "kurzzeitig",
+          "article": null,
+          "tr": "kısa süreliğine"
+        },
+        {
+          "form": "Chaos",
+          "lemma": "Chaos",
+          "article": "das",
+          "tr": "kaos"
+        },
+        {
+          "form": "gestürzt",
+          "lemma": "stürzen",
+          "article": null,
+          "tr": "(bir duruma) sürüklemek"
+        },
+        {
+          "form": "Gegenstände",
+          "lemma": "Gegenstand",
+          "article": "der",
+          "tr": "eşyalar, öğeler"
+        },
+        {
+          "form": "Händler",
+          "lemma": "Händler",
+          "article": "der",
+          "tr": "satıcı"
+        },
+        {
+          "form": "Gleichgewicht",
+          "lemma": "Gleichgewicht",
+          "article": "das",
+          "tr": "denge"
+        },
+        {
+          "form": "durcheinanderwirbelten",
+          "lemma": "durcheinanderwirbeln",
+          "article": null,
+          "tr": "altüst etmek"
+        },
+        {
+          "form": "Umkreis",
+          "lemma": "Umkreis",
+          "article": "der",
+          "tr": "çevre"
+        },
+        {
+          "form": "Feuerrate",
+          "lemma": "Feuerrate",
+          "article": "die",
+          "tr": "atış hızı"
+        },
+        {
+          "form": "befreien",
+          "lemma": "befreien",
+          "article": null,
+          "tr": "kurtulmak, serbest bırakmak"
+        },
+        {
+          "form": "unverwundbar",
+          "lemma": "unverwundbar",
+          "article": null,
+          "tr": "yaralanmaz"
+        },
+        {
+          "form": "harmlose",
+          "lemma": "harmlos",
+          "article": null,
+          "tr": "zararsız"
+        },
+        {
+          "form": "Schneebälle",
+          "lemma": "Schneeball",
+          "article": "der",
+          "tr": "kar topları"
+        },
+        {
+          "form": "verschießen",
+          "lemma": "verschießen",
+          "article": null,
+          "tr": "atmak, ateşlemek"
+        },
+        {
+          "form": "zwingt",
+          "lemma": "zwingen",
+          "article": null,
+          "tr": "zorlamak"
+        },
+        {
+          "form": "zurückliegenden",
+          "lemma": "zurückliegend",
+          "article": null,
+          "tr": "geride kalan"
+        },
+        {
+          "form": "entfernt",
+          "lemma": "entfernen",
+          "article": null,
+          "tr": "kaldırmak"
+        },
+        {
+          "form": "zurückkehren",
+          "lemma": "zurückkehren",
+          "article": null,
+          "tr": "geri dönmek"
+        },
+        {
+          "form": "Einladung",
+          "lemma": "Einladung",
+          "article": "die",
+          "tr": "davet"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "das Gleichgewicht stören",
+          "article": null,
+          "tr": "dengeyi bozmak",
+          "example_de": "Ein starker Charakter stört das Gleichgewicht im Spiel."
+        },
+        {
+          "de": "ins Chaos stürzen",
+          "article": null,
+          "tr": "kaosa sürüklemek",
+          "example_de": "Der Schneefall hat den Verkehr ins Chaos gestürzt."
+        },
+        {
+          "de": "nur per Einladung",
+          "article": null,
+          "tr": "yalnızca davetle",
+          "example_de": "Die Beta ist nur per Einladung zugänglich."
+        },
+        {
+          "de": "Gegenstand",
+          "article": "der",
+          "tr": "eşya, öğe",
+          "example_de": "Im Spiel kannst du neue Gegenstände kaufen."
+        },
+        {
+          "de": "zurückkehren",
+          "article": null,
+          "tr": "geri dönmek",
+          "example_de": "Ich hoffe, dass der Modus bald zurückkehrt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele neue Gegenstände brachte das Event?",
+          "options": [
+            "7",
+            "27",
+            "67",
+            "126"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Warum ist Deadlock nur eingeschränkt spielbar?",
+          "options": [
+            "Es ist nur per Einladung zugänglich.",
+            "Es kostet 100 Euro.",
+            "Es gibt nur ein Level.",
+            "Es läuft nur auf Konsolen."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-pokemon-karten-kieferorthopaede",
+      "category": "gaming",
+      "title_de": "Pokémon-Karten als Zahlungsmittel beim Kieferorthopäden",
+      "summary_de": "Ein Kieferorthopäde in Mexiko lässt sich von seinen Patienten in Pokémon-Karten bezahlen. Dr. David Ochoa, der mit dem Anime aufgewachsen ist und selbst Karten sammelt, bietet die Möglichkeit in seiner Smile Clinic in Pueblo seit Ende 2026 an. Er rechnet jede Karte mit 80 Prozent ihres aktuellen Marktwerts an und verfolgt dafür die Preise auf gängigen Verkaufsplattformen. Der erste Patient bekam so 30 Dollar Rabatt auf eine Rechnung von 75 Dollar, bezahlt mit der japanischen Karte „Erika no Shoutai“. Ein zweiter Patient legte zwei Karten auf den Tisch, darunter eine Pikachu-Promokarte von 2017, und sparte 35 Dollar. Ochoa sagt, ihm sei aufgefallen, dass Menschen oft mehr Geld für Sammlerstücke ausgeben als für ihre Gesundheit. Seine Verwandten hielten die Idee zunächst für verrückt, änderten ihre Meinung aber, als er ihnen den Wert der Karten zeigte. Der Fall wurde unter anderem von der New York Post und Kotaku aufgegriffen.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/zahnarzt-laesst-sich-in-pokemon-karten-bezahlen/",
+      "glossary": [
+        {
+          "form": "Kieferorthopäde",
+          "lemma": "Kieferorthopäde",
+          "article": "der",
+          "tr": "ortodontist"
+        },
+        {
+          "form": "Patienten",
+          "lemma": "Patient",
+          "article": "der",
+          "tr": "hastalar"
+        },
+        {
+          "form": "aufgewachsen",
+          "lemma": "aufwachsen",
+          "article": null,
+          "tr": "büyümek"
+        },
+        {
+          "form": "Marktwerts",
+          "lemma": "Marktwert",
+          "article": "der",
+          "tr": "piyasa değeri"
+        },
+        {
+          "form": "rechnet",
+          "lemma": "anrechnen",
+          "article": null,
+          "tr": "hesaba katmak, saymak"
+        },
+        {
+          "form": "verfolgt",
+          "lemma": "verfolgen",
+          "article": null,
+          "tr": "takip etmek"
+        },
+        {
+          "form": "gängigen",
+          "lemma": "gängig",
+          "article": null,
+          "tr": "yaygın"
+        },
+        {
+          "form": "Verkaufsplattformen",
+          "lemma": "Verkaufsplattform",
+          "article": "die",
+          "tr": "satış platformları"
+        },
+        {
+          "form": "Rabatt",
+          "lemma": "Rabatt",
+          "article": "der",
+          "tr": "indirim"
+        },
+        {
+          "form": "Rechnung",
+          "lemma": "Rechnung",
+          "article": "die",
+          "tr": "fatura"
+        },
+        {
+          "form": "Promokarte",
+          "lemma": "Promokarte",
+          "article": "die",
+          "tr": "promosyon kartı"
+        },
+        {
+          "form": "sparte",
+          "lemma": "sparen",
+          "article": null,
+          "tr": "tasarruf etmek"
+        },
+        {
+          "form": "Sammlerstücke",
+          "lemma": "Sammlerstück",
+          "article": "das",
+          "tr": "koleksiyon parçaları"
+        },
+        {
+          "form": "ausgeben",
+          "lemma": "ausgeben",
+          "article": null,
+          "tr": "harcamak"
+        },
+        {
+          "form": "Verwandten",
+          "lemma": "Verwandte",
+          "article": "der",
+          "tr": "akrabalar"
+        },
+        {
+          "form": "verrückt",
+          "lemma": "verrückt",
+          "article": null,
+          "tr": "çılgın, deli"
+        },
+        {
+          "form": "aufgegriffen",
+          "lemma": "aufgreifen",
+          "article": null,
+          "tr": "ele almak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "mit Karten bezahlen",
+          "article": null,
+          "tr": "kartlarla ödemek",
+          "example_de": "Hier kann man nur mit Karte bezahlen."
+        },
+        {
+          "de": "einen Rabatt bekommen",
+          "article": null,
+          "tr": "indirim almak",
+          "example_de": "Als Student bekomme ich einen Rabatt."
+        },
+        {
+          "de": "Geld für etwas ausgeben",
+          "article": null,
+          "tr": "bir şeye para harcamak",
+          "example_de": "Er gibt viel Geld für Spiele aus."
+        },
+        {
+          "de": "Sammler",
+          "article": "der",
+          "tr": "koleksiyoncu",
+          "example_de": "Mein Bruder ist ein leidenschaftlicher Sammler."
+        },
+        {
+          "de": "für verrückt halten",
+          "article": null,
+          "tr": "çılgınca bulmak",
+          "example_de": "Meine Freunde halten die Idee für verrückt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viel vom Marktwert einer Karte rechnet der Arzt an?",
+          "options": [
+            "50 Prozent",
+            "80 Prozent",
+            "100 Prozent",
+            "20 Prozent"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „Sammlerstücke“?",
+          "options": [
+            "Dinge, die man sammelt",
+            "kaputte Geräte",
+            "Schulbücher",
+            "Rechnungen"
+          ],
+          "answer_index": 0
+        }
+      ]
+    }
+  ]
+}

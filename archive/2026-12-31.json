@@ -1,0 +1,1912 @@
+{
+  "date": "2026-12-31",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Der Mensch hat in fast jeder Körperzelle 46 Chromosomen, also 23 Paare, die das Erbgut enthalten.",
+      "tr": "İnsanın hemen her vücut hücresinde 46 kromozom, yani genetik bilgiyi taşıyan 23 çift vardır.",
+      "source_url": "https://de.wikipedia.org/wiki/Chromosom"
+    },
+    {
+      "de": "Die Sahara ist mit rund neun Millionen Quadratkilometern die größte heiße Wüste der Erde.",
+      "tr": "Sahra, yaklaşık dokuz milyon kilometrekarelik alanıyla dünyanın en büyük sıcak çölüdür.",
+      "source_url": "https://de.wikipedia.org/wiki/Sahara"
+    },
+    {
+      "de": "Der Bosporus verbindet das Schwarze Meer mit dem Marmarameer und teilt Istanbul in einen europäischen und einen asiatischen Teil.",
+      "tr": "Boğaziçi, Karadeniz'i Marmara Denizi'ne bağlar ve İstanbul'u Avrupa ve Asya yakası olarak ikiye böler.",
+      "source_url": "https://de.wikipedia.org/wiki/Bosporus"
+    }
+  ],
+  "idiom": {
+    "de": "Jemandem einen Bärendienst erweisen.",
+    "meaning_tr": "İyi niyetle yapılan ama sonunda karşısındakine zarar veren bir şey yapmak.",
+    "literal_tr": "Birine bir ayı hizmeti sunmak.",
+    "equivalent_tr": null,
+    "example_de": "Mit seinem ständigen Vorsagen hat er seinem Freund einen Bärendienst erwiesen, denn der lernte nichts.",
+    "example_tr": "Sürekli fısıldayarak arkadaşına iyilik yapmak isterken ona zarar verdi, çünkü o hiçbir şey öğrenmedi."
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "Viele Menschen glauben, dass sie mit Musik im Hintergrund konzentrierter arbeiten. Tatsächlich zeigen Untersuchungen, dass Lieder mit Text beim Lesen und Schreiben eher stören, weil das Gehirn die Wörter automatisch mitverarbeitet. Bei reiner Instrumentalmusik ist der Effekt deutlich kleiner, bei einfachen, eintönigen Aufgaben kann sie sogar helfen. Ob Musik nützt oder schadet, hängt also von der Aufgabe und vom Musikstück ab.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Musik beim Arbeiten ist grundsätzlich schädlich für die Konzentration.",
+        "Instrumentalmusik verbessert die Leistung bei jeder Art von Aufgabe.",
+        "Der Einfluss von Musik auf die Konzentration hängt von Aufgabe und Musikart ab.",
+        "Wer Musik hört, arbeitet konzentrierter, als er selbst glaubt."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Metin müziğin etkisinin göreve ve müzik türüne bağlı olduğunu söyler (C). A 'grundsätzlich' ile aşırı genelleme yapar; B 'jede Art von Aufgabe' ile yanlıştır, çünkü yalnızca basit görevlerde yardımcı olabileceği söylenir."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "Die Stadtbibliothek hat ihre Öffnungszeiten verlängert, nachdem eine Umfrage gezeigt hatte, dass viele Studierende abends einen ruhigen Lernplatz suchen. Zwar blieb die Zahl der ausgeliehenen Bücher gleich, doch die Zahl der Besucher stieg um fast ein Drittel. Die Leiterin vermutet, dass die Bibliothek zunehmend als Arbeitsort und weniger als reine Ausleihstelle genutzt wird. Ob sich die längeren Zeiten dauerhaft rechnen, soll erst nach einem Jahr geprüft werden.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Die Bibliothek wird heute stärker als Ort zum Lernen genutzt.",
+        "Die Verlängerung der Öffnungszeiten geht auf einen Wunsch der Nutzer zurück.",
+        "Die Ausleihe von Büchern ist durch die neuen Zeiten stark gestiegen.",
+        "Die Stadt will später entscheiden, ob sich die Änderung lohnt."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Metinde ödünç alınan kitap sayısının aynı kaldığı söylenir, bu yüzden C çıkarılamaz. B anketten, D ise bir yıl sonraki değerlendirmeden çıkarılabilir; en çekici yanlış A'dır ama o da 'Arbeitsort' ifadesiyle desteklenir."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Immer mehr Menschen tragen Fitnessarmbänder, die Schritte, Puls und Schlaf messen. Die Daten können motivieren, weil Fortschritte sichtbar werden. ___ Wer jeden Morgen seine Schlafwerte kontrolliert, schläft manchmal schlechter, weil er sich unter Druck setzt. Nützlich sind die Geräte vor allem dann, wenn man die Zahlen als Orientierung und nicht als Urteil versteht.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Deshalb sind Fitnessarmbänder für alle Menschen völlig ungeeignet.",
+        "Allerdings können dieselben Zahlen auch Stress auslösen.",
+        "Außerdem sind die Geräte inzwischen sehr günstig geworden.",
+        "Trotzdem messen die meisten Armbänder ungenau."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Boşluktan sonra gelen cümle verilerin strese yol açabileceğini örnekle gösterir; 'Allerdings' karşıt görüşü doğru açar (B). A aşırı genelleme yapar, C ve D akışla ilgisizdir."
+    },
+    {
+      "type": "anlam",
+      "text_de": "Als der Verein die Mitgliedsbeiträge erhöhen wollte, wurde auf der Versammlung lange diskutiert. Der Kassenwart betonte, dass die Kosten für die Halle stark gestiegen seien. Eine Spielerin entgegnete, man dürfe die Jugendlichen nicht „über einen Kamm scheren“, denn nicht alle könnten sich mehr leisten. Am Ende einigte man sich auf einen Beitrag, der nach Einkommen gestaffelt ist.",
+      "question_de": "Was ist mit „über einen Kamm scheren“ gemeint?",
+      "options": [
+        "Alle Jugendlichen gleich behandeln, obwohl ihre Situationen verschieden sind",
+        "Die Jugendlichen besonders streng kontrollieren",
+        "Die Beiträge vollständig streichen",
+        "Den Jugendlichen einen Rabatt für die Halle geben"
+      ],
+      "answer_index": 0,
+      "explanation_tr": "'Über einen Kamm scheren' farklı durumları aynı kefeye koymak demektir (A). B ve C kelimenin düz anlamına ya da metindeki ayrıntıya takılır; D çözüme yakındır ama deyimin anlamı değildir."
+    },
+    {
+      "type": "tutum",
+      "text_de": "Seit Jahren heißt es, das Auto der Zukunft fahre von allein. Die Hersteller versprachen autonome Fahrzeuge schon für das vergangene Jahrzehnt, doch im Alltag assistieren die Systeme bisher nur auf der Autobahn. Natürlich sind die Fortschritte beachtlich, und niemand sollte die Ingenieure geringschätzen. Wer aber behauptet, der Fahrer sei bald überflüssig, nimmt die Komplexität des Stadtverkehrs nicht ernst.",
+      "question_de": "Welche Haltung vertritt der Autor?",
+      "options": [
+        "Er lehnt autonomes Fahren grundsätzlich ab.",
+        "Er ist begeistert und erwartet den Durchbruch in Kürze.",
+        "Er würdigt die Fortschritte, bleibt aber gegenüber großen Versprechen skeptisch.",
+        "Er macht die Ingenieure für die verspäteten Ergebnisse verantwortlich."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Yazar ilerlemeyi takdir eder ('beachtlich') ama büyük vaatlere şüpheyle bakar (C). A 'grundsätzlich' ile aşırıdır; D mühendisleri küçümsemeyi açıkça reddeden metne ters düşer."
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-31-polizei-weihnachtsmann",
+      "category": "nrw",
+      "title_de": "Düsseldorfer Polizei: Der Weihnachtsmann in der Verkehrskontrolle",
+      "summary_de": "Die Düsseldorfer Polizei hat zu Weihnachten eine augenzwinkernde Verkehrsmeldung veröffentlicht, über die der Sender StreamD berichtet. Darin gerät ein älterer Herr im roten Mantel mit seinem Schlitten in eine Kontrolle. Acht Rentiere ziehen das Gefährt, das er mit Geschenken völlig überladen hat. Beim Kippen des Schlittens verteilen sich zahlreiche Päckchen auf der Fahrbahn. Die nötigen Papiere sind in seinem Geschenksack verschwunden. Wegen der vielen Liefertermine hat er seine Ladung offenbar nicht ordentlich gesichert. Die Beamten helfen ihm, den Schlitten aufzustellen, und lassen ihn trotz des Verdachts auf überschrittene Lenkzeiten weiterfahren, schließlich ist Weihnachten. Es handelt sich um keinen echten Unfall, das Bild dazu entstand mit Unterstützung von KI. Zum Schluss bedankt sich der Sender bei allen, die über die Feiertage im Einsatz sind.",
+      "source_name": "StreamD",
+      "source_url": "https://streamd.de/weihnachtsmann-rheinufertunnel-duesseldorf/",
+      "glossary": [
+        {
+          "form": "Verkehrsmeldung",
+          "lemma": "Verkehrsmeldung",
+          "article": "die",
+          "tr": "trafik anonsu"
+        },
+        {
+          "form": "augenzwinkernde",
+          "lemma": "augenzwinkernd",
+          "article": null,
+          "tr": "gülümseten, göz kırpan"
+        },
+        {
+          "form": "Kontrolle",
+          "lemma": "Kontrolle",
+          "article": "die",
+          "tr": "denetim"
+        },
+        {
+          "form": "Gefährt",
+          "lemma": "Gefährt",
+          "article": "das",
+          "tr": "araç"
+        },
+        {
+          "form": "überladen",
+          "lemma": "überladen",
+          "article": null,
+          "tr": "aşırı yüklemek"
+        },
+        {
+          "form": "Fahrbahn",
+          "lemma": "Fahrbahn",
+          "article": "die",
+          "tr": "yol, şerit"
+        },
+        {
+          "form": "Papiere",
+          "lemma": "Papier",
+          "article": "das",
+          "tr": "belgeler"
+        },
+        {
+          "form": "Liefertermine",
+          "lemma": "Liefertermin",
+          "article": "der",
+          "tr": "teslimat tarihleri"
+        },
+        {
+          "form": "gesichert",
+          "lemma": "sichern",
+          "article": null,
+          "tr": "sabitlemek, güvene almak"
+        },
+        {
+          "form": "Beamten",
+          "lemma": "Beamte",
+          "article": "der",
+          "tr": "memurlar"
+        },
+        {
+          "form": "überschrittene",
+          "lemma": "überschreiten",
+          "article": null,
+          "tr": "aşılmış"
+        },
+        {
+          "form": "Lenkzeiten",
+          "lemma": "Lenkzeit",
+          "article": "die",
+          "tr": "direksiyon süreleri"
+        },
+        {
+          "form": "Unterstützung",
+          "lemma": "Unterstützung",
+          "article": "die",
+          "tr": "destek"
+        },
+        {
+          "form": "Einsatz",
+          "lemma": "Einsatz",
+          "article": "der",
+          "tr": "görev"
+        },
+        {
+          "form": "Feiertage",
+          "lemma": "Feiertag",
+          "article": "der",
+          "tr": "tatil günleri"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Verkehrskontrolle",
+          "article": "die",
+          "tr": "trafik denetimi",
+          "example_de": "Gestern bin ich auf dem Heimweg in eine Verkehrskontrolle geraten."
+        },
+        {
+          "de": "eine Ladung sichern",
+          "article": null,
+          "tr": "yükü sabitlemek",
+          "example_de": "Wer umzieht, muss die Ladung im Transporter gut sichern."
+        },
+        {
+          "de": "im Einsatz sein",
+          "article": null,
+          "tr": "görevde olmak",
+          "example_de": "Über Silvester sind viele Rettungskräfte im Einsatz."
+        },
+        {
+          "de": "etwas augenzwinkernd sagen",
+          "article": null,
+          "tr": "gülümseyerek/şakayla söylemek",
+          "example_de": "Er sagte es augenzwinkernd, damit niemand es ernst nimmt."
+        },
+        {
+          "de": "Verdacht",
+          "article": "der",
+          "tr": "şüphe",
+          "example_de": "Es besteht der Verdacht, dass der Zug zu schnell fuhr."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist diese Meldung der Polizei?",
+          "options": [
+            "Ein echter Unfallbericht",
+            "Ein humorvoller Weihnachtsgruß",
+            "Eine Warnung vor Glatteis",
+            "Eine Stellenanzeige"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was bedeutet „überladen“?",
+          "options": [
+            "zu viel geladen",
+            "zu spät geliefert",
+            "leer gelassen",
+            "neu verpackt"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-karnevalsknaller-2027",
+      "category": "nrw",
+      "title_de": "Düsseldorfer Karnevalsknaller 2027: 32 Lieder, ein Sieger",
+      "summary_de": "Der Düsseldorfer Radiosender StreamD sucht auch für die Session 2027 wieder den besten Karnevalssong der Stadt. In diesem Jahr gehen 32 Lieder ins Rennen, die die Moderatoren Anfang Dezember in einer langen Sendung vorgestellt haben. Wer mitmachen möchte, hört sich die Beiträge an und schickt die Startnummer seines Favoriten per E-Mail an den Sender. Die Nummern geben nur die Reihenfolge des Auftritts an und sagen nichts über die Platzierung. Abgestimmt werden kann bis zum 14. Januar 2027 um 11:11 Uhr, ein Termin, der gut zur närrischen Zeit passt. Am 18. Januar werden die 15 besten Lieder vorgestellt, die aus Publikums- und Jurystimmen ermittelt wurden. Eine fünfköpfige Jury entscheidet mit, im Finale darf dann noch einmal das Publikum abstimmen. Die Siegerehrung findet am 1. Februar 2027 im Lokal GRAF statt, der Eintritt ist frei.",
+      "source_name": "StreamD",
+      "source_url": "https://streamd.de/duesseldorfer-karnevalsknaller-2027-voting/",
+      "glossary": [
+        {
+          "form": "Karnevalssong",
+          "lemma": "Karnevalssong",
+          "article": "der",
+          "tr": "karnaval şarkısı"
+        },
+        {
+          "form": "Session",
+          "lemma": "Session",
+          "article": "die",
+          "tr": "karnaval sezonu"
+        },
+        {
+          "form": "Moderatoren",
+          "lemma": "Moderator",
+          "article": "der",
+          "tr": "sunucular"
+        },
+        {
+          "form": "Beiträge",
+          "lemma": "Beitrag",
+          "article": "der",
+          "tr": "katkılar, şarkılar"
+        },
+        {
+          "form": "Startnummer",
+          "lemma": "Startnummer",
+          "article": "die",
+          "tr": "başlangıç numarası"
+        },
+        {
+          "form": "Favoriten",
+          "lemma": "Favorit",
+          "article": "der",
+          "tr": "favori"
+        },
+        {
+          "form": "Reihenfolge",
+          "lemma": "Reihenfolge",
+          "article": "die",
+          "tr": "sıra"
+        },
+        {
+          "form": "Auftritts",
+          "lemma": "Auftritt",
+          "article": "der",
+          "tr": "sahne çıkışı"
+        },
+        {
+          "form": "Platzierung",
+          "lemma": "Platzierung",
+          "article": "die",
+          "tr": "sıralama"
+        },
+        {
+          "form": "Abgestimmt",
+          "lemma": "abstimmen",
+          "article": null,
+          "tr": "oy kullanmak"
+        },
+        {
+          "form": "närrischen",
+          "lemma": "närrisch",
+          "article": null,
+          "tr": "karnavala ait, çılgın"
+        },
+        {
+          "form": "ermittelt",
+          "lemma": "ermitteln",
+          "article": null,
+          "tr": "belirlemek"
+        },
+        {
+          "form": "Jury",
+          "lemma": "Jury",
+          "article": "die",
+          "tr": "jüri"
+        },
+        {
+          "form": "Finale",
+          "lemma": "Finale",
+          "article": "das",
+          "tr": "final"
+        },
+        {
+          "form": "Siegerehrung",
+          "lemma": "Siegerehrung",
+          "article": "die",
+          "tr": "ödül töreni"
+        },
+        {
+          "form": "Eintritt",
+          "lemma": "Eintritt",
+          "article": "der",
+          "tr": "giriş (ücreti)"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "abstimmen",
+          "article": null,
+          "tr": "oy vermek",
+          "example_de": "Wir stimmen heute über den Urlaubsort ab."
+        },
+        {
+          "de": "ins Rennen gehen",
+          "article": null,
+          "tr": "yarışa girmek",
+          "example_de": "Dreißig Teams gehen ins Rennen um den Pokal."
+        },
+        {
+          "de": "Favorit",
+          "article": "der",
+          "tr": "favori",
+          "example_de": "Mein Favorit für den Sieg ist Fortuna."
+        },
+        {
+          "de": "Eintritt frei",
+          "article": null,
+          "tr": "giriş ücretsiz",
+          "example_de": "Bei dem Konzert ist der Eintritt frei."
+        },
+        {
+          "de": "Siegerehrung",
+          "article": "die",
+          "tr": "ödül töreni",
+          "example_de": "Nach dem Lauf folgt die Siegerehrung."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie wird der Gewinner bestimmt?",
+          "options": [
+            "Nur durch die Jury",
+            "Nur durch die Moderatoren",
+            "Durch Publikum und Jury",
+            "Durch das Los"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was sagen die Startnummern aus?",
+          "options": [
+            "Die Platzierung",
+            "Die Reihenfolge des Auftritts",
+            "Das Alter der Sänger",
+            "Die Länge des Liedes"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-raunaechte-waesche",
+      "category": "de",
+      "title_de": "Warum man an Silvester keine Wäsche waschen soll",
+      "summary_de": "Wer an Silvester keine Wäsche wäscht, folgt einem alten Brauch, der auf die sogenannten Raunächte zurückgeht. Gemeint sind etwa zwölf Nächte zwischen dem 25. Dezember und dem 6. Januar, deren genaue Daten je nach Zählweise variieren. Früher gab es kein elektrisches Licht, die Nächte wirkten endlos und die Tage kurz. Nach dem Volksglauben war die Grenze zwischen der sichtbaren und der unsichtbaren Welt in dieser Zeit besonders dünn. Geister sollten sich in aufgehängter Wäsche verfangen können, deshalb ließ man sie lieber liegen. Es gibt aber auch eine nüchterne Erklärung: Gewaschen und getrocknet wurde draußen, und feuchte Kleidung im Winter konnte krank machen. Ohne moderne Medizin konnte eine schwere Erkältung tödlich enden, also blieb man lieber drinnen. Zu den Bräuchen gehörten außerdem das nächtliche Läuten der Kirchenglocken und das Ausräuchern der Zimmer. Das heutige Feuerwerk wird nach dieser Deutung als Nachfahre des Lärms gegen böse Geister gesehen.",
+      "source_name": "watson.de",
+      "source_url": "https://www.watson.de/leben/ratgeber/444141762-neujahr-warum-soll-man-zu-silvester-keine-waesche-waschen",
+      "glossary": [
+        {
+          "form": "Brauch",
+          "lemma": "Brauch",
+          "article": "der",
+          "tr": "gelenek"
+        },
+        {
+          "form": "Raunächte",
+          "lemma": "Raunacht",
+          "article": "die",
+          "tr": "Raunächte (yılbaşı dönemi geceleri)"
+        },
+        {
+          "form": "zurückgeht",
+          "lemma": "zurückgehen",
+          "article": null,
+          "tr": "dayanmak, geri gitmek"
+        },
+        {
+          "form": "Zählweise",
+          "lemma": "Zählweise",
+          "article": "die",
+          "tr": "sayım biçimi"
+        },
+        {
+          "form": "variieren",
+          "lemma": "variieren",
+          "article": null,
+          "tr": "değişmek"
+        },
+        {
+          "form": "Volksglauben",
+          "lemma": "Volksglaube",
+          "article": "der",
+          "tr": "halk inanışı"
+        },
+        {
+          "form": "Grenze",
+          "lemma": "Grenze",
+          "article": "die",
+          "tr": "sınır"
+        },
+        {
+          "form": "Geister",
+          "lemma": "Geist",
+          "article": "der",
+          "tr": "hayaletler, ruhlar"
+        },
+        {
+          "form": "verfangen",
+          "lemma": "verfangen",
+          "article": null,
+          "tr": "takılıp kalmak"
+        },
+        {
+          "form": "nüchterne",
+          "lemma": "nüchtern",
+          "article": null,
+          "tr": "akılcı, ölçülü"
+        },
+        {
+          "form": "feuchte",
+          "lemma": "feucht",
+          "article": null,
+          "tr": "nemli"
+        },
+        {
+          "form": "Erkältung",
+          "lemma": "Erkältung",
+          "article": "die",
+          "tr": "soğuk algınlığı"
+        },
+        {
+          "form": "tödlich",
+          "lemma": "tödlich",
+          "article": null,
+          "tr": "ölümcül"
+        },
+        {
+          "form": "Läuten",
+          "lemma": "Läuten",
+          "article": "das",
+          "tr": "çalma (çan)"
+        },
+        {
+          "form": "Ausräuchern",
+          "lemma": "Ausräuchern",
+          "article": "das",
+          "tr": "tütsüleme"
+        },
+        {
+          "form": "Nachfahre",
+          "lemma": "Nachfahre",
+          "article": "der",
+          "tr": "torun, haleften gelen"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Brauch",
+          "article": "der",
+          "tr": "gelenek",
+          "example_de": "In unserer Familie ist das ein alter Brauch."
+        },
+        {
+          "de": "auf etwas zurückgehen",
+          "article": null,
+          "tr": "bir şeye dayanmak",
+          "example_de": "Der Name geht auf ein altes Wort zurück."
+        },
+        {
+          "de": "Wäsche waschen",
+          "article": null,
+          "tr": "çamaşır yıkamak",
+          "example_de": "Am Wochenende muss ich noch Wäsche waschen."
+        },
+        {
+          "de": "nüchterne Erklärung",
+          "article": "die",
+          "tr": "akılcı açıklama",
+          "example_de": "Für den Lärm gab es eine nüchterne Erklärung."
+        },
+        {
+          "de": "Glaube",
+          "article": "der",
+          "tr": "inanç",
+          "example_de": "Der Glaube an Glücksbringer ist weit verbreitet."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Welche praktische Erklärung nennt der Text?",
+          "options": [
+            "Waschmittel war zu teuer",
+            "Feuchte Kleidung im Winter konnte krank machen",
+            "Wäscheleinen gab es nicht",
+            "Man hatte keine Zeit"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was sind die Raunächte?",
+          "options": [
+            "Eine Sturmwarnung",
+            "Ein Fest im Sommer",
+            "Etwa zwölf Nächte um den Jahreswechsel",
+            "Ein Winterspiel"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-alltag-2027",
+      "category": "de",
+      "title_de": "Was sich 2027 im Alltag ändert: Lohn, Ticket, Strom",
+      "summary_de": "Zum Jahreswechsel ändert sich für viele Menschen in Deutschland einiges im Alltag. Der gesetzliche Mindestlohn steigt laut watson von 13,90 auf 14,60 Euro pro Stunde. Die Verdienstgrenze für Minijobs wächst im Gleichschritt von 603 auf 633 Euro im Monat. Familien erhalten acht Euro mehr Kindergeld, künftig also 267 Euro pro Kind. Wer das Deutschlandticket nutzt, zahlt statt 63 dann 66,80 Euro im Monat. Beim Strom gibt es zwei gegenläufige Effekte: Die Stromsteuer für Haushalte sinkt stark, dafür steigen die Umlagen um rund 0,8 Cent pro Kilowattstunde. Teurer wird es auch bei Medikamenten und im Krankenhaus, weil die Zuzahlungen steigen. Bei einem Klinikaufenthalt sind es künftig 15 statt 10 Euro pro Tag. Außerdem müssen mehr Privatversicherte laut Branchenverband mit höheren Beiträgen rechnen.",
+      "source_name": "watson.de",
+      "source_url": "https://politik.watson.de/leben/deutschland/348334245-mehr-lohn-hoehere-kosten-was-sich-2027-im-alltag-aendert",
+      "glossary": [
+        {
+          "form": "Jahreswechsel",
+          "lemma": "Jahreswechsel",
+          "article": "der",
+          "tr": "yılbaşı geçişi"
+        },
+        {
+          "form": "gesetzliche",
+          "lemma": "gesetzlich",
+          "article": null,
+          "tr": "yasal"
+        },
+        {
+          "form": "Mindestlohn",
+          "lemma": "Mindestlohn",
+          "article": "der",
+          "tr": "asgari ücret"
+        },
+        {
+          "form": "Verdienstgrenze",
+          "lemma": "Verdienstgrenze",
+          "article": "die",
+          "tr": "kazanç sınırı"
+        },
+        {
+          "form": "Minijobs",
+          "lemma": "Minijob",
+          "article": "der",
+          "tr": "mini iş (düşük gelirli iş)"
+        },
+        {
+          "form": "Gleichschritt",
+          "lemma": "Gleichschritt",
+          "article": "der",
+          "tr": "paralel/aynı adımda"
+        },
+        {
+          "form": "Kindergeld",
+          "lemma": "Kindergeld",
+          "article": "das",
+          "tr": "çocuk parası"
+        },
+        {
+          "form": "gegenläufige",
+          "lemma": "gegenläufig",
+          "article": null,
+          "tr": "ters yönlü"
+        },
+        {
+          "form": "Effekte",
+          "lemma": "Effekt",
+          "article": "der",
+          "tr": "etkiler"
+        },
+        {
+          "form": "Stromsteuer",
+          "lemma": "Stromsteuer",
+          "article": "die",
+          "tr": "elektrik vergisi"
+        },
+        {
+          "form": "Haushalte",
+          "lemma": "Haushalt",
+          "article": "der",
+          "tr": "haneler"
+        },
+        {
+          "form": "Umlagen",
+          "lemma": "Umlage",
+          "article": "die",
+          "tr": "ek payı, harç"
+        },
+        {
+          "form": "Zuzahlungen",
+          "lemma": "Zuzahlung",
+          "article": "die",
+          "tr": "ek ödeme"
+        },
+        {
+          "form": "Klinikaufenthalt",
+          "lemma": "Klinikaufenthalt",
+          "article": "der",
+          "tr": "hastanede kalış"
+        },
+        {
+          "form": "Privatversicherte",
+          "lemma": "Privatversicherte",
+          "article": "der",
+          "tr": "özel sigortalılar"
+        },
+        {
+          "form": "Branchenverband",
+          "lemma": "Branchenverband",
+          "article": "der",
+          "tr": "sektör birliği"
+        },
+        {
+          "form": "Beiträgen",
+          "lemma": "Beitrag",
+          "article": "der",
+          "tr": "primler, katkılar"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Mindestlohn",
+          "article": "der",
+          "tr": "asgari ücret",
+          "example_de": "Viele Studierende verdienen im Nebenjob den Mindestlohn."
+        },
+        {
+          "de": "etwas nutzen",
+          "article": null,
+          "tr": "kullanmak",
+          "example_de": "Ich nutze das Deutschlandticket jeden Tag."
+        },
+        {
+          "de": "mit etwas rechnen",
+          "article": null,
+          "tr": "bir şey beklemek",
+          "example_de": "Wir müssen mit höheren Preisen rechnen."
+        },
+        {
+          "de": "sinken",
+          "article": null,
+          "tr": "düşmek",
+          "example_de": "Die Preise für Strom sinken im Januar."
+        },
+        {
+          "de": "Zuzahlung",
+          "article": "die",
+          "tr": "ek ödeme",
+          "example_de": "Für das Rezept musste ich eine Zuzahlung leisten."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie hoch ist das Kindergeld künftig laut Text?",
+          "options": [
+            "259 Euro",
+            "263 Euro",
+            "267 Euro",
+            "275 Euro"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was passiert mit der Stromsteuer für Haushalte?",
+          "options": [
+            "Sie sinkt stark",
+            "Sie steigt stark",
+            "Sie bleibt gleich",
+            "Sie wird abgeschafft und ersetzt"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-lunarlink-spacex",
+      "category": "tech",
+      "title_de": "Lunarlink: SpaceX plant Internet für den Mond",
+      "summary_de": "SpaceX hat bei der US-Behörde FCC ein zweites Satellitennetz beantragt, diesmal für den Mond. Das System namens Lunarlink soll die Mondoberfläche und die Strecken zwischen Erde und Mond abdecken. Geplant sind 288 Satelliten im Mondorbit und 317 weitere im Raum dazwischen, die zum Beispiel Raumschiffe wie Starship unterstützen sollen. Hinzu kommen bis zu zehn Satelliten in niedriger Bahn, die Bilder der Oberfläche fast in Echtzeit zur Erde schicken könnten. Das Unternehmen spricht von einem Kommunikationsrückgrat für den Mond und will das System in den nächsten Jahren betreiben. Radioastronomen sehen das Vorhaben kritisch, weil die Mondrückseite als eine der funkruhigsten Zonen des Sonnensystems gilt. Dort lässt sich ohne Störungen von der Erde das frühe Universum untersuchen. SpaceX setzt auf Laserverbindungen zwischen den Satelliten, braucht für Steuerung und Ortung aber trotzdem Funk. Noch ist der Antrag nicht genehmigt, die Angaben stammen aus den Unterlagen des Unternehmens.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html",
+      "glossary": [
+        {
+          "form": "Satellitennetz",
+          "lemma": "Satellitennetz",
+          "article": "das",
+          "tr": "uydu ağı"
+        },
+        {
+          "form": "beantragt",
+          "lemma": "beantragen",
+          "article": null,
+          "tr": "başvurmak"
+        },
+        {
+          "form": "Mondoberfläche",
+          "lemma": "Mondoberfläche",
+          "article": "die",
+          "tr": "ay yüzeyi"
+        },
+        {
+          "form": "abdecken",
+          "lemma": "abdecken",
+          "article": null,
+          "tr": "kapsamak"
+        },
+        {
+          "form": "Mondorbit",
+          "lemma": "Mondorbit",
+          "article": "der",
+          "tr": "ay yörüngesi"
+        },
+        {
+          "form": "Raumschiffe",
+          "lemma": "Raumschiff",
+          "article": "das",
+          "tr": "uzay gemileri"
+        },
+        {
+          "form": "Echtzeit",
+          "lemma": "Echtzeit",
+          "article": "die",
+          "tr": "gerçek zaman"
+        },
+        {
+          "form": "Kommunikationsrückgrat",
+          "lemma": "Kommunikationsrückgrat",
+          "article": "das",
+          "tr": "iletişim omurgası"
+        },
+        {
+          "form": "Radioastronomen",
+          "lemma": "Radioastronom",
+          "article": "der",
+          "tr": "radyo astronomları"
+        },
+        {
+          "form": "kritisch",
+          "lemma": "kritisch",
+          "article": null,
+          "tr": "eleştirel"
+        },
+        {
+          "form": "Mondrückseite",
+          "lemma": "Mondrückseite",
+          "article": "die",
+          "tr": "ayın arka yüzü"
+        },
+        {
+          "form": "Störungen",
+          "lemma": "Störung",
+          "article": "die",
+          "tr": "parazitler, bozulmalar"
+        },
+        {
+          "form": "Laserverbindungen",
+          "lemma": "Laserverbindung",
+          "article": "die",
+          "tr": "lazer bağlantıları"
+        },
+        {
+          "form": "Steuerung",
+          "lemma": "Steuerung",
+          "article": "die",
+          "tr": "kontrol"
+        },
+        {
+          "form": "Ortung",
+          "lemma": "Ortung",
+          "article": "die",
+          "tr": "konum belirleme"
+        },
+        {
+          "form": "genehmigt",
+          "lemma": "genehmigen",
+          "article": null,
+          "tr": "onaylamak"
+        },
+        {
+          "form": "Unterlagen",
+          "lemma": "Unterlage",
+          "article": "die",
+          "tr": "belgeler"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "einen Antrag stellen",
+          "article": null,
+          "tr": "başvuru yapmak",
+          "example_de": "Ich habe beim Amt einen Antrag auf Wohngeld gestellt."
+        },
+        {
+          "de": "in Echtzeit",
+          "article": null,
+          "tr": "gerçek zamanlı",
+          "example_de": "Das Spiel zeigt die Werte in Echtzeit an."
+        },
+        {
+          "de": "Störung",
+          "article": "die",
+          "tr": "parazit, arıza",
+          "example_de": "Wegen einer Störung fiel das Internet aus."
+        },
+        {
+          "de": "genehmigt werden",
+          "article": null,
+          "tr": "onaylanmak",
+          "example_de": "Der Bauplan wurde endlich genehmigt."
+        },
+        {
+          "de": "Funk",
+          "article": "der",
+          "tr": "telsiz, radyo",
+          "example_de": "Im Tunnel ist der Funk oft schlecht."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Warum kritisieren Radioastronomen das Projekt?",
+          "options": [
+            "Es ist zu teuer",
+            "Die Mondrückseite ist besonders funkruhig",
+            "Die Satelliten sind zu klein",
+            "Der Mond gehört einem Staat"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wie viele Satelliten sollen im Mondorbit kreisen?",
+          "options": [
+            "288",
+            "317",
+            "605",
+            "10"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-byd-flash-lkw",
+      "category": "tech",
+      "title_de": "BYD: Elektro-Lkw lädt in acht Minuten von 10 auf 70 Prozent",
+      "summary_de": "BYD hat eine neue Variante seines leichten Elektro-Lkw T5 vorgestellt, die eine Blade-Batterie der zweiten Generation nutzt. Die Batterie wurde speziell für Nutzfahrzeuge ausgelegt und ist direkt ins Fahrgestell integriert. Laut Hersteller lädt sie bei Raumtemperatur in etwa acht Minuten von 10 auf 70 Prozent, bei minus 20 Grad dauert es von 20 auf 97 Prozent rund 18 Minuten. Die Spitzenleistung des Antriebs liegt bei etwa 250 Kilowatt, der Vorgänger kam auf 150. Geladen wird an den Flash-Charging-Stationen von BYD, die bis zu 1.500 Kilowatt liefern und einen Pufferspeicher besitzen, damit das Stromnetz nicht überlastet wird. Zielgruppen sind Paketdienste, Kühllogistik und der regionale Güterverkehr. Reichweite, Kapazität und Nutzlast hat BYD bisher nicht genannt. Alle Zahlen stammen vom Hersteller und sind nicht unabhängig geprüft, und ob der Lkw nach Europa kommt, ist offen.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/29/byd-flash-charging-elektro-lkw/",
+      "glossary": [
+        {
+          "form": "Variante",
+          "lemma": "Variante",
+          "article": "die",
+          "tr": "versiyon"
+        },
+        {
+          "form": "Nutzfahrzeuge",
+          "lemma": "Nutzfahrzeug",
+          "article": "das",
+          "tr": "ticari araçlar"
+        },
+        {
+          "form": "ausgelegt",
+          "lemma": "auslegen",
+          "article": null,
+          "tr": "tasarlamak"
+        },
+        {
+          "form": "Fahrgestell",
+          "lemma": "Fahrgestell",
+          "article": "das",
+          "tr": "şasi"
+        },
+        {
+          "form": "integriert",
+          "lemma": "integrieren",
+          "article": null,
+          "tr": "entegre etmek"
+        },
+        {
+          "form": "Hersteller",
+          "lemma": "Hersteller",
+          "article": "der",
+          "tr": "üretici"
+        },
+        {
+          "form": "Raumtemperatur",
+          "lemma": "Raumtemperatur",
+          "article": "die",
+          "tr": "oda sıcaklığı"
+        },
+        {
+          "form": "Spitzenleistung",
+          "lemma": "Spitzenleistung",
+          "article": "die",
+          "tr": "tepe güç"
+        },
+        {
+          "form": "Antriebs",
+          "lemma": "Antrieb",
+          "article": "der",
+          "tr": "tahrik"
+        },
+        {
+          "form": "Vorgänger",
+          "lemma": "Vorgänger",
+          "article": "der",
+          "tr": "selefi"
+        },
+        {
+          "form": "Pufferspeicher",
+          "lemma": "Pufferspeicher",
+          "article": "der",
+          "tr": "tampon depo"
+        },
+        {
+          "form": "überlastet",
+          "lemma": "überlasten",
+          "article": null,
+          "tr": "aşırı yüklemek"
+        },
+        {
+          "form": "Zielgruppen",
+          "lemma": "Zielgruppe",
+          "article": "die",
+          "tr": "hedef kitleler"
+        },
+        {
+          "form": "Kühllogistik",
+          "lemma": "Kühllogistik",
+          "article": "die",
+          "tr": "soğuk zincir lojistiği"
+        },
+        {
+          "form": "Güterverkehr",
+          "lemma": "Güterverkehr",
+          "article": "der",
+          "tr": "yük taşımacılığı"
+        },
+        {
+          "form": "Reichweite",
+          "lemma": "Reichweite",
+          "article": "die",
+          "tr": "menzil"
+        },
+        {
+          "form": "Nutzlast",
+          "lemma": "Nutzlast",
+          "article": "die",
+          "tr": "yük kapasitesi"
+        },
+        {
+          "form": "unabhängig",
+          "lemma": "unabhängig",
+          "article": null,
+          "tr": "bağımsız"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Reichweite",
+          "article": "die",
+          "tr": "menzil",
+          "example_de": "Die Reichweite des Autos reicht für den Weg zur Uni."
+        },
+        {
+          "de": "laden",
+          "article": null,
+          "tr": "şarj etmek",
+          "example_de": "Ich lade mein Handy über Nacht."
+        },
+        {
+          "de": "Hersteller",
+          "article": "der",
+          "tr": "üretici",
+          "example_de": "Der Hersteller gibt fünf Jahre Garantie."
+        },
+        {
+          "de": "nicht unabhängig geprüft",
+          "article": null,
+          "tr": "bağımsız denetlenmemiş",
+          "example_de": "Die Werte sind nicht unabhängig geprüft."
+        },
+        {
+          "de": "ausgelegt sein für",
+          "article": null,
+          "tr": "-e göre tasarlanmış olmak",
+          "example_de": "Die Brücke ist für schwere Lkw ausgelegt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Woher stammen die Leistungsdaten?",
+          "options": [
+            "Von einem Testlabor",
+            "Vom Hersteller",
+            "Von der EU",
+            "Von Kunden"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was hat BYD noch nicht verraten?",
+          "options": [
+            "Den Namen des Lkw",
+            "Die Ladezeit",
+            "Reichweite und Nutzlast",
+            "Die Zielgruppen"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-agibot-nora",
+      "category": "tech",
+      "title_de": "Agibot zeigt Nora: Ein humanoider Roboter als Bühnenstar",
+      "summary_de": "Der chinesische Hersteller Agibot hat seinen Roboter Nora vorgestellt und nennt ihn den ersten „Hyper-Humanoiden“. Anders als Maschinen, die vor allem Arbeit erledigen sollen, ist Nora selbst die Attraktion. Sie soll auf Bühnen auftreten, Veranstaltungen moderieren, für Marken werben, Kunden beraten und durch Ausstellungen führen. Mit 1,74 Metern Größe und 49 Kilogramm tanzt sie, spielt Klavier und macht Bewegungen aus den Kampfkünsten. Das Gesicht soll mehr als 30 Ausdrücke zeigen, dafür sorgen künstliche Gesichtsmuskeln. Drei KI-Modelle steuern Gespräch, Körperbewegung und Hände, außerdem sind Mikrofone, Kameras und Lidar eingebaut. Bei der Live-Präsentation wirkten Gang und Fingerspiel allerdings noch etwas steif, und die glatteren Werbevideos verraten nicht, wie viel vorprogrammiert war. Bisher ist Nora ein Konzeptmodell, eine kommerzielle Version plant Agibot für 2027. Preis, Akkulaufzeit und Wartungsaufwand sind unbekannt.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html",
+      "glossary": [
+        {
+          "form": "Hersteller",
+          "lemma": "Hersteller",
+          "article": "der",
+          "tr": "üretici"
+        },
+        {
+          "form": "vorgestellt",
+          "lemma": "vorstellen",
+          "article": null,
+          "tr": "tanıtmak"
+        },
+        {
+          "form": "Attraktion",
+          "lemma": "Attraktion",
+          "article": "die",
+          "tr": "cazibe merkezi"
+        },
+        {
+          "form": "moderieren",
+          "lemma": "moderieren",
+          "article": null,
+          "tr": "sunmak"
+        },
+        {
+          "form": "werben",
+          "lemma": "werben",
+          "article": null,
+          "tr": "reklam yapmak"
+        },
+        {
+          "form": "beraten",
+          "lemma": "beraten",
+          "article": null,
+          "tr": "danışmanlık yapmak"
+        },
+        {
+          "form": "Ausstellungen",
+          "lemma": "Ausstellung",
+          "article": "die",
+          "tr": "sergiler"
+        },
+        {
+          "form": "Kampfkünsten",
+          "lemma": "Kampfkunst",
+          "article": "die",
+          "tr": "dövüş sanatları"
+        },
+        {
+          "form": "Ausdrücke",
+          "lemma": "Ausdruck",
+          "article": "der",
+          "tr": "ifadeler"
+        },
+        {
+          "form": "Gesichtsmuskeln",
+          "lemma": "Gesichtsmuskel",
+          "article": "der",
+          "tr": "yüz kasları"
+        },
+        {
+          "form": "steuern",
+          "lemma": "steuern",
+          "article": null,
+          "tr": "kontrol etmek"
+        },
+        {
+          "form": "eingebaut",
+          "lemma": "einbauen",
+          "article": null,
+          "tr": "takmak, yerleştirmek"
+        },
+        {
+          "form": "Präsentation",
+          "lemma": "Präsentation",
+          "article": "die",
+          "tr": "sunum"
+        },
+        {
+          "form": "steif",
+          "lemma": "steif",
+          "article": null,
+          "tr": "sert, kaskatı"
+        },
+        {
+          "form": "vorprogrammiert",
+          "lemma": "vorprogrammieren",
+          "article": null,
+          "tr": "önceden programlamak"
+        },
+        {
+          "form": "Konzeptmodell",
+          "lemma": "Konzeptmodell",
+          "article": "das",
+          "tr": "konsept model"
+        },
+        {
+          "form": "Akkulaufzeit",
+          "lemma": "Akkulaufzeit",
+          "article": "die",
+          "tr": "batarya ömrü"
+        },
+        {
+          "form": "Wartungsaufwand",
+          "lemma": "Wartungsaufwand",
+          "article": "der",
+          "tr": "bakım maliyeti/emeği"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "auftreten",
+          "article": null,
+          "tr": "sahneye çıkmak",
+          "example_de": "Die Band tritt am Samstag in Düsseldorf auf."
+        },
+        {
+          "de": "jemanden beraten",
+          "article": null,
+          "tr": "birine danışmanlık yapmak",
+          "example_de": "Der Verkäufer hat mich gut beraten."
+        },
+        {
+          "de": "Konzept",
+          "article": "das",
+          "tr": "konsept",
+          "example_de": "Das Konzept des Cafés gefällt mir."
+        },
+        {
+          "de": "steif wirken",
+          "article": null,
+          "tr": "sert/yapmacık görünmek",
+          "example_de": "Im Video wirkte er etwas steif."
+        },
+        {
+          "de": "Akkulaufzeit",
+          "article": "die",
+          "tr": "batarya ömrü",
+          "example_de": "Die Akkulaufzeit meines Laptops ist kurz."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wofür ist Nora in erster Linie gedacht?",
+          "options": [
+            "Für schwere Fabrikarbeit",
+            "Für Auftritte, Beratung und Führungen",
+            "Für die Raumfahrt",
+            "Für die Pflege zu Hause"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was kritisiert der Bericht an der Präsentation?",
+          "options": [
+            "Der Preis war zu hoch",
+            "Bewegungen wirkten live noch steif",
+            "Nora sprach kein Englisch",
+            "Es gab keine Videos"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-dry-january-kritik",
+      "category": "health",
+      "title_de": "Dry January: Was bringt der alkoholfreie Monat wirklich?",
+      "summary_de": "Jedes Jahr nehmen sich viele Menschen vor, im Januar auf Alkohol zu verzichten. Eine Meinungsautorin von watson hält diesen „Dry January“ für die meisten Menschen für wenig nützlich und für manche sogar riskant. Sie verweist darauf, dass nach Einschätzung der WHO schon kleine Mengen Alkohol der Gesundheit schaden können. Ein Experte vom Universitätsklinikum Münster sieht in der freiwilligen Pause trotzdem eine Chance, die eigenen Trinkgewohnheiten zu überdenken. Wichtig sei aber, danach nicht einfach zum alten Muster zurückzukehren. Für Menschen mit einer Abhängigkeit sei der Verzicht auf Zeit problematisch. Wer einen Monat durchhält, könnte daraus schließen, kein Problem zu haben, und danach umso mehr trinken. Ein Suchttherapeut schätzt, dass nur etwa ein Drittel der Patienten langfristig abstinent bleibt. Zu beachten ist: Der Text ist ein Meinungsbeitrag, viele Zahlen sind nicht mit Quellen belegt, und Studien zum Dry January werden darin nicht ausgewertet.",
+      "source_name": "watson.de",
+      "source_url": "https://www.watson.de/leben/gesundheit-psyche/307844698-fuer-die-meisten-nutzlos-fuer-manche-sogar-gefaehrlich-der-fragwuerdige-hype-um-den-dry-january",
+      "glossary": [
+        {
+          "form": "verzichten",
+          "lemma": "verzichten",
+          "article": null,
+          "tr": "vazgeçmek"
+        },
+        {
+          "form": "Meinungsautorin",
+          "lemma": "Meinungsautorin",
+          "article": "die",
+          "tr": "köşe yazarı"
+        },
+        {
+          "form": "riskant",
+          "lemma": "riskant",
+          "article": null,
+          "tr": "riskli"
+        },
+        {
+          "form": "verweist",
+          "lemma": "verweisen",
+          "article": null,
+          "tr": "işaret etmek"
+        },
+        {
+          "form": "Einschätzung",
+          "lemma": "Einschätzung",
+          "article": "die",
+          "tr": "değerlendirme"
+        },
+        {
+          "form": "schaden",
+          "lemma": "schaden",
+          "article": null,
+          "tr": "zarar vermek"
+        },
+        {
+          "form": "Universitätsklinikum",
+          "lemma": "Universitätsklinikum",
+          "article": "das",
+          "tr": "üniversite hastanesi"
+        },
+        {
+          "form": "freiwilligen",
+          "lemma": "freiwillig",
+          "article": null,
+          "tr": "gönüllü"
+        },
+        {
+          "form": "Trinkgewohnheiten",
+          "lemma": "Trinkgewohnheit",
+          "article": "die",
+          "tr": "içme alışkanlıkları"
+        },
+        {
+          "form": "überdenken",
+          "lemma": "überdenken",
+          "article": null,
+          "tr": "yeniden düşünmek"
+        },
+        {
+          "form": "Muster",
+          "lemma": "Muster",
+          "article": "das",
+          "tr": "kalıp, düzen"
+        },
+        {
+          "form": "Abhängigkeit",
+          "lemma": "Abhängigkeit",
+          "article": "die",
+          "tr": "bağımlılık"
+        },
+        {
+          "form": "durchhält",
+          "lemma": "durchhalten",
+          "article": null,
+          "tr": "dayanmak, sürdürmek"
+        },
+        {
+          "form": "schließen",
+          "lemma": "schließen",
+          "article": null,
+          "tr": "sonuç çıkarmak"
+        },
+        {
+          "form": "Suchttherapeut",
+          "lemma": "Suchttherapeut",
+          "article": "der",
+          "tr": "bağımlılık terapisti"
+        },
+        {
+          "form": "langfristig",
+          "lemma": "langfristig",
+          "article": null,
+          "tr": "uzun vadede"
+        },
+        {
+          "form": "abstinent",
+          "lemma": "abstinent",
+          "article": null,
+          "tr": "perhizde, içmeyen"
+        },
+        {
+          "form": "Meinungsbeitrag",
+          "lemma": "Meinungsbeitrag",
+          "article": "der",
+          "tr": "görüş yazısı"
+        },
+        {
+          "form": "belegt",
+          "lemma": "belegen",
+          "article": null,
+          "tr": "belgelemek, kanıtlamak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "auf etwas verzichten",
+          "article": null,
+          "tr": "bir şeyden vazgeçmek",
+          "example_de": "Im Januar verzichte ich auf Süßigkeiten."
+        },
+        {
+          "de": "seine Gewohnheiten überdenken",
+          "article": null,
+          "tr": "alışkanlıklarını gözden geçirmek",
+          "example_de": "Nach der Prüfung will ich meine Lerngewohnheiten überdenken."
+        },
+        {
+          "de": "Abhängigkeit",
+          "article": "die",
+          "tr": "bağımlılık",
+          "example_de": "Eine Abhängigkeit entwickelt sich oft langsam."
+        },
+        {
+          "de": "langfristig",
+          "article": null,
+          "tr": "uzun vadede",
+          "example_de": "Langfristig lohnt sich regelmäßiger Sport."
+        },
+        {
+          "de": "einer Sache schaden",
+          "article": null,
+          "tr": "zarar vermek",
+          "example_de": "Zu wenig Schlaf schadet der Konzentration."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist der Text laut eigener Angabe?",
+          "options": [
+            "Eine Studie",
+            "Ein Meinungsbeitrag",
+            "Ein Gesetz",
+            "Eine Werbeanzeige"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Welche Gefahr sehen Fachleute für Abhängige beim Dry January?",
+          "options": [
+            "Sie nehmen zu",
+            "Ein Monat Verzicht kann ein falsches Sicherheitsgefühl geben",
+            "Sie schlafen schlechter",
+            "Sie verlieren Geld"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-itsuno-neues-spiel",
+      "category": "gaming",
+      "title_de": "Devil-May-Cry-Macher Itsuno will 2027 sein neues Spiel zeigen",
+      "summary_de": "Hideaki Itsuno hat mehr als 30 Jahre bei Capcom gearbeitet und war Regisseur fast aller Devil-May-Cry-Teile sowie beider Dragon's-Dogma-Spiele. Ende 2024 verließ er das Unternehmen und leitet seitdem das neue Studio LightSpeed Japan von Tencent. In einer Jahresumfrage des Magazins Famitsu, an der 182 Entwickler teilnahmen, nannte er sein Ziel für das nächste Jahr: Er möchte das neue Projekt so bald wie möglich zeigen. Sein Team sei schon vor über zwei Jahren zusammengestellt worden, und die Entwicklung laufe gut. Die Figuren würden langsam zum Leben erwachen, sagte er sinngemäß. Zum Team gehören unter anderem ein Autor aus früheren Devil-May-Cry-Projekten und ein Art Director, der die Optik mehrerer Teile der Reihe mitgeprägt hat. Ein fester Termin für die Enthüllung steht aber nicht fest, es ist zunächst nur Itsunos Wunsch. Offen sind auch der Name, die Plattformen und die Frage, ob eher Kampf wie in Devil May Cry oder ein Rollenspiel wie Dragon's Dogma im Vordergrund steht.",
+      "source_name": "PC Games",
+      "source_url": "https://www.pcgames.de/DMC-Devil-May-Cry-Spiel-21814/News/Dragons-Dogma-Macher-Neues-Spiel-1563530/",
+      "glossary": [
+        {
+          "form": "Regisseur",
+          "lemma": "Regisseur",
+          "article": "der",
+          "tr": "yönetmen"
+        },
+        {
+          "form": "verließ",
+          "lemma": "verlassen",
+          "article": null,
+          "tr": "terk etmek"
+        },
+        {
+          "form": "leitet",
+          "lemma": "leiten",
+          "article": null,
+          "tr": "yönetmek"
+        },
+        {
+          "form": "Jahresumfrage",
+          "lemma": "Jahresumfrage",
+          "article": "die",
+          "tr": "yıllık anket"
+        },
+        {
+          "form": "Entwickler",
+          "lemma": "Entwickler",
+          "article": "der",
+          "tr": "geliştiriciler"
+        },
+        {
+          "form": "zusammengestellt",
+          "lemma": "zusammenstellen",
+          "article": null,
+          "tr": "bir araya getirmek"
+        },
+        {
+          "form": "Entwicklung",
+          "lemma": "Entwicklung",
+          "article": "die",
+          "tr": "geliştirme"
+        },
+        {
+          "form": "erwachen",
+          "lemma": "erwachen",
+          "article": null,
+          "tr": "uyanmak"
+        },
+        {
+          "form": "sinngemäß",
+          "lemma": "sinngemäß",
+          "article": null,
+          "tr": "anlam olarak, özetle"
+        },
+        {
+          "form": "Optik",
+          "lemma": "Optik",
+          "article": "die",
+          "tr": "görünüm"
+        },
+        {
+          "form": "mitgeprägt",
+          "lemma": "mitprägen",
+          "article": null,
+          "tr": "şekillendirmeye katkıda bulunmak"
+        },
+        {
+          "form": "Enthüllung",
+          "lemma": "Enthüllung",
+          "article": "die",
+          "tr": "tanıtım, açıklama"
+        },
+        {
+          "form": "Plattformen",
+          "lemma": "Plattform",
+          "article": "die",
+          "tr": "platformlar"
+        },
+        {
+          "form": "Rollenspiel",
+          "lemma": "Rollenspiel",
+          "article": "das",
+          "tr": "rol yapma oyunu"
+        },
+        {
+          "form": "im Vordergrund",
+          "lemma": "Vordergrund",
+          "article": "der",
+          "tr": "ön planda"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "ein Projekt leiten",
+          "article": null,
+          "tr": "bir projeyi yönetmek",
+          "example_de": "Sie leitet ein Projekt zur Stadtbegrünung."
+        },
+        {
+          "de": "etwas enthüllen",
+          "article": null,
+          "tr": "bir şeyi açıklamak/tanıtmak",
+          "example_de": "Der Hersteller enthüllt das neue Modell im Frühling."
+        },
+        {
+          "de": "Entwickler",
+          "article": "der",
+          "tr": "geliştirici",
+          "example_de": "Viele Entwickler arbeiten im Homeoffice."
+        },
+        {
+          "de": "im Vordergrund stehen",
+          "article": null,
+          "tr": "ön planda olmak",
+          "example_de": "Bei dem Spiel steht die Story im Vordergrund."
+        },
+        {
+          "de": "sinngemäß",
+          "article": null,
+          "tr": "anlam olarak",
+          "example_de": "Er sagte sinngemäß, dass alles gut läuft."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wo arbeitet Itsuno heute?",
+          "options": [
+            "Bei Capcom",
+            "Bei LightSpeed Japan von Tencent",
+            "Bei Famitsu",
+            "Bei Nintendo"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was ist über die Enthüllung sicher?",
+          "options": [
+            "Sie findet im Januar statt",
+            "Es gibt noch keinen festen Termin",
+            "Der Name steht fest",
+            "Sie wurde abgesagt"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-steam-spielefluten",
+      "category": "gaming",
+      "title_de": "Steam: 2026 erschienen über 35.000 neue Spiele",
+      "summary_de": "Laut Daten von SteamDB sind 2026 bisher 35.874 Spiele auf Steam erschienen. Das sind rund 14.700 mehr als im Vorjahr, in dem es 21.133 waren, also ein Plus von etwa 70 Prozent. In früheren Jahren fielen die Zuwächse deutlich kleiner aus. Als Gründe nennt MeinMMO, dass die Entwicklung leichter und schneller geworden ist, und dass immer mehr Spiele mit KI entstehen. Beim Steam Next Fest fiel Spielern auf, dass viele Demos KI-Inhalte enthielten, eine Recherche sprach von etwa 20 Prozent. Valve hat außerdem eine Identitätsprüfung durch Dritte eingeführt, die Entwickler schneller verifiziert. Das hilft neuen Studios, kommt aber auch Leuten zugute, die KI-Spiele veröffentlichen wollen. Ein Community-Manager von Palworld meint, Steam solle nicht über die Veröffentlichung entscheiden, die Spieler würden schwache Titel selbst aussortieren. Für 2027 erwartet der Artikel einen noch größeren Anstieg, offen bleibt, wie Käufer KI-Spiele erkennen sollen.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/steam-spielereleases-2026-35-000-games-trend-steigend/",
+      "glossary": [
+        {
+          "form": "Daten",
+          "lemma": "Datum",
+          "article": "das",
+          "tr": "veriler"
+        },
+        {
+          "form": "Plus",
+          "lemma": "Plus",
+          "article": "das",
+          "tr": "artış"
+        },
+        {
+          "form": "Zuwächse",
+          "lemma": "Zuwachs",
+          "article": "der",
+          "tr": "artışlar"
+        },
+        {
+          "form": "deutlich",
+          "lemma": "deutlich",
+          "article": null,
+          "tr": "belirgin"
+        },
+        {
+          "form": "Entwicklung",
+          "lemma": "Entwicklung",
+          "article": "die",
+          "tr": "geliştirme"
+        },
+        {
+          "form": "entstehen",
+          "lemma": "entstehen",
+          "article": null,
+          "tr": "ortaya çıkmak"
+        },
+        {
+          "form": "Inhalte",
+          "lemma": "Inhalt",
+          "article": "der",
+          "tr": "içerikler"
+        },
+        {
+          "form": "Recherche",
+          "lemma": "Recherche",
+          "article": "die",
+          "tr": "araştırma"
+        },
+        {
+          "form": "Identitätsprüfung",
+          "lemma": "Identitätsprüfung",
+          "article": "die",
+          "tr": "kimlik doğrulama"
+        },
+        {
+          "form": "Dritte",
+          "lemma": "Dritte",
+          "article": "der",
+          "tr": "üçüncü taraflar"
+        },
+        {
+          "form": "eingeführt",
+          "lemma": "einführen",
+          "article": null,
+          "tr": "uygulamaya koymak"
+        },
+        {
+          "form": "verifiziert",
+          "lemma": "verifizieren",
+          "article": null,
+          "tr": "doğrulamak"
+        },
+        {
+          "form": "zugute",
+          "lemma": "zugutekommen",
+          "article": null,
+          "tr": "fayda sağlamak"
+        },
+        {
+          "form": "Veröffentlichung",
+          "lemma": "Veröffentlichung",
+          "article": "die",
+          "tr": "yayınlama"
+        },
+        {
+          "form": "aussortieren",
+          "lemma": "aussortieren",
+          "article": null,
+          "tr": "ayıklamak"
+        },
+        {
+          "form": "Titel",
+          "lemma": "Titel",
+          "article": "der",
+          "tr": "oyunlar, başlıklar"
+        },
+        {
+          "form": "Anstieg",
+          "lemma": "Anstieg",
+          "article": "der",
+          "tr": "yükseliş"
+        },
+        {
+          "form": "Käufer",
+          "lemma": "Käufer",
+          "article": "der",
+          "tr": "alıcılar"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Zuwachs",
+          "article": "der",
+          "tr": "artış",
+          "example_de": "Die Uni verzeichnet einen Zuwachs an Studierenden."
+        },
+        {
+          "de": "eine Prüfung einführen",
+          "article": null,
+          "tr": "bir denetim getirmek",
+          "example_de": "Die Stadt führt eine neue Regel ein."
+        },
+        {
+          "de": "aussortieren",
+          "article": null,
+          "tr": "ayıklamak",
+          "example_de": "Ich sortiere alte Spiele aus."
+        },
+        {
+          "de": "etwas veröffentlichen",
+          "article": null,
+          "tr": "yayınlamak",
+          "example_de": "Das Studio veröffentlicht im Mai ein Update."
+        },
+        {
+          "de": "zugutekommen",
+          "article": null,
+          "tr": "fayda sağlamak",
+          "example_de": "Die Spende kommt Kindern zugute."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie stark stieg die Zahl der Releases ungefähr?",
+          "options": [
+            "Um 7 Prozent",
+            "Um 70 Prozent",
+            "Um 700 Prozent",
+            "Gar nicht"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was meint der Palworld-Community-Manager?",
+          "options": [
+            "Steam soll Spiele streng prüfen",
+            "Spieler sortieren schwache Titel selbst aus",
+            "KI-Spiele sollen verboten werden",
+            "Steam soll weniger Spiele erlauben"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-mmo-friedhof",
+      "category": "gaming",
+      "title_de": "Fans pilgern zu interaktivem MMO-Friedhof",
+      "summary_de": "Ein Fan mit dem Reddit-Namen „SomeoneTookMyYogurt“ hat einen interaktiven Friedhof für eingestellte Online-Rollenspiele gebaut. Besucher schweben in einem Heißluftballon über einen nebligen Friedhof oder landen und gehen zwischen den Grabsteinen umher. Wer ein bestimmtes Spiel sucht, tippt den Namen ein und wird zu dessen Grab geführt. Dort gibt es Hintergrundwissen, außerdem kann man eine virtuelle Kerze anzünden und eine Erinnerung hinterlassen. Es gibt Bereiche für nie erschienene Spiele, Klassiker und neuere Abschaltungen, in der Mitte steht ein Mausoleum für New World, das Anfang 2027 schließen soll. Laut dem Entwickler wurden schon tausende Kerzen angezündet, am häufigsten für ArcheAge, WildStar, New World, Club Penguin, TERA und Star Wars Galaxies. Auf Wunsch der Community kamen weitere Titel dazu. Der Autor von MeinMMO findet das Projekt charmant und zugleich wehmütig und nennt Spiele, die seiner Meinung nach zu früh eingestellt wurden.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/necropolis-interaktiver-mmo-friedhof/",
+      "glossary": [
+        {
+          "form": "interaktiven",
+          "lemma": "interaktiv",
+          "article": null,
+          "tr": "etkileşimli"
+        },
+        {
+          "form": "Friedhof",
+          "lemma": "Friedhof",
+          "article": "der",
+          "tr": "mezarlık"
+        },
+        {
+          "form": "eingestellte",
+          "lemma": "einstellen",
+          "article": null,
+          "tr": "kapatılmış, durdurulmuş"
+        },
+        {
+          "form": "Heißluftballon",
+          "lemma": "Heißluftballon",
+          "article": "der",
+          "tr": "sıcak hava balonu"
+        },
+        {
+          "form": "nebligen",
+          "lemma": "neblig",
+          "article": null,
+          "tr": "sisli"
+        },
+        {
+          "form": "Grabsteinen",
+          "lemma": "Grabstein",
+          "article": "der",
+          "tr": "mezar taşları"
+        },
+        {
+          "form": "Hintergrundwissen",
+          "lemma": "Hintergrundwissen",
+          "article": "das",
+          "tr": "arka plan bilgisi"
+        },
+        {
+          "form": "virtuelle",
+          "lemma": "virtuell",
+          "article": null,
+          "tr": "sanal"
+        },
+        {
+          "form": "Kerze",
+          "lemma": "Kerze",
+          "article": "die",
+          "tr": "mum"
+        },
+        {
+          "form": "anzünden",
+          "lemma": "anzünden",
+          "article": null,
+          "tr": "yakmak"
+        },
+        {
+          "form": "Erinnerung",
+          "lemma": "Erinnerung",
+          "article": "die",
+          "tr": "anı"
+        },
+        {
+          "form": "hinterlassen",
+          "lemma": "hinterlassen",
+          "article": null,
+          "tr": "bırakmak"
+        },
+        {
+          "form": "Abschaltungen",
+          "lemma": "Abschaltung",
+          "article": "die",
+          "tr": "kapatmalar"
+        },
+        {
+          "form": "Mausoleum",
+          "lemma": "Mausoleum",
+          "article": "das",
+          "tr": "anıt mezar"
+        },
+        {
+          "form": "charmant",
+          "lemma": "charmant",
+          "article": null,
+          "tr": "çekici, sevimli"
+        },
+        {
+          "form": "wehmütig",
+          "lemma": "wehmütig",
+          "article": null,
+          "tr": "hüzünlü, nostaljik"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "ein Spiel einstellen",
+          "article": null,
+          "tr": "bir oyunu kapatmak",
+          "example_de": "Die Firma hat das Spiel nach zehn Jahren eingestellt."
+        },
+        {
+          "de": "eine Erinnerung hinterlassen",
+          "article": null,
+          "tr": "anı bırakmak",
+          "example_de": "Gäste können im Buch eine Erinnerung hinterlassen."
+        },
+        {
+          "de": "wehmütig",
+          "article": null,
+          "tr": "hüzünlü",
+          "example_de": "Alte Fotos machen mich manchmal wehmütig."
+        },
+        {
+          "de": "auf Wunsch",
+          "article": null,
+          "tr": "istek üzerine",
+          "example_de": "Auf Wunsch schicken wir Ihnen die Datei."
+        },
+        {
+          "de": "Kerze anzünden",
+          "article": null,
+          "tr": "mum yakmak",
+          "example_de": "Zu Weihnachten zünden wir viele Kerzen an."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was kann man auf dem MMO-Friedhof tun?",
+          "options": [
+            "Spiele kaufen",
+            "Kerzen anzünden und Erinnerungen schreiben",
+            "Gegner bekämpfen",
+            "Spiele neu starten"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Für welches Spiel steht ein Mausoleum in der Mitte?",
+          "options": [
+            "WildStar",
+            "TERA",
+            "New World",
+            "Club Penguin"
+          ],
+          "answer_index": 2
+        }
+      ]
+    }
+  ]
+}

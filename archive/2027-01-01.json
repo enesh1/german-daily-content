@@ -1,0 +1,1698 @@
+{
+  "date": "2027-01-01",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Honig kann bei richtiger Lagerung jahrelang haltbar bleiben, weil er sehr wenig Wasser enthält und Bakterien darin kaum wachsen können.",
+      "tr": "Bal, çok az su içerdiği ve bakteriler içinde neredeyse üreyemediği için doğru saklandığında yıllarca dayanabilir.",
+      "source_url": "https://de.wikipedia.org/wiki/Honig"
+    },
+    {
+      "de": "Der Rhein ist rund 1.230 Kilometer lang und fließt von den Schweizer Alpen bis in die Nordsee; auf seinem Weg passiert er auch Düsseldorf.",
+      "tr": "Ren Nehri yaklaşık 1.230 kilometre uzunluğundadır ve İsviçre Alpleri'nden Kuzey Denizi'ne akar; yolunda Düsseldorf'tan da geçer.",
+      "source_url": "https://de.wikipedia.org/wiki/Rhein"
+    },
+    {
+      "de": "Botanisch gesehen gehören Bananen zu den Beeren, Erdbeeren dagegen nicht.",
+      "tr": "Botanik açısından muzlar meyve tipi olarak 'berry' (yumuşak meyve) grubundadır, çilekler ise değildir.",
+      "source_url": "https://de.wikipedia.org/wiki/Beere_(Botanik)"
+    }
+  ],
+  "idiom": {
+    "de": "Ins Fettnäpfchen treten.",
+    "meaning_tr": "Farkında olmadan gaf yapmak, birini utandıracak ya da kızdıracak bir şey söylemek/yapmak.",
+    "literal_tr": "Yağ kabına basmak.",
+    "equivalent_tr": "Pot kırmak.",
+    "example_de": "Ich bin ins Fettnäpfchen getreten, als ich ihn nach seinem Gehalt gefragt habe.",
+    "example_tr": "Ona maaşını sorunca pot kırdım."
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "Viele Menschen glauben, dass sie im Home-Office automatisch produktiver sind, weil niemand sie unterbricht. Tatsächlich zeigen mehrere Untersuchungen, dass die Unterbrechungen lediglich ihre Form ändern: Statt Kollegen an der Tür sind es Chat-Nachrichten und Videocalls. Zwar können Beschäftigte ihre Zeit freier einteilen, doch wer keine klaren Regeln für Erreichbarkeit vereinbart, arbeitet oft länger und erholt sich schlechter. Produktivität hängt daher weniger vom Arbeitsort ab als von Absprachen im Team.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Im Home-Office sind Beschäftigte grundsätzlich produktiver, weil ihnen persönliche Störungen erspart bleiben.",
+        "Wer von zu Hause arbeitet, wird zwar seltener gestört, muss dafür aber länger arbeiten als im Büro.",
+        "Ob Arbeit produktiv ist, hängt vor allem von klaren Vereinbarungen im Team ab und nicht vom Arbeitsort.",
+        "Chat-Nachrichten und Videocalls sind der Hauptgrund dafür, dass Beschäftigte sich schlechter erholen."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Metin, Home-Office'in kendiliğinden verimli olmadığını; asıl belirleyicinin mekân değil ekip içi anlaşmalar olduğunu söyler (C). A aşırı genelleme yapar ('grundsätzlich') ve metinle çelişir; B ise 'daha uzun çalışma'yı kaçınılmaz bir sonuç gibi sunar, oysa metin bunu yalnızca kurallar yoksa olası görür."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "Als Forschende in einer Großstadt begannen, Straßenlaternen nachts zu dimmen, befürchteten viele Anwohner mehr Kriminalität. Die Auswertung der Polizeidaten zeigte jedoch keinen Anstieg der Einbrüche. Dafür sank der Stromverbrauch spürbar, und Fledermäuse wurden in den betroffenen Vierteln häufiger beobachtet. Ob das Dimmen auf Dauer auch das Sicherheitsgefühl der Menschen verbessert, ist bislang nicht untersucht worden.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Das gedimmte Licht hat das Sicherheitsgefühl der Anwohner nachweislich gesteigert.",
+        "Die Sorge vor mehr Kriminalität hat sich in den Polizeidaten nicht bestätigt.",
+        "Weniger Licht kann Energie sparen, ohne dass häufiger eingebrochen wird.",
+        "In den gedimmten Vierteln wurden Fledermäuse öfter gesichtet als zuvor."
+      ],
+      "answer_index": 0,
+      "explanation_tr": "Metnin son cümlesi, gece aydınlatmasının güvenlik hissine etkisinin henüz araştırılmadığını söyler; bu yüzden A çıkarılamaz. B, C ve D doğrudan metindeki verilerden (polis verileri, elektrik tüketimi, yarasa gözlemleri) çıkarılabilir."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Wer eine neue Sprache lernt, stellt oft fest, dass das Verstehen schneller wächst als das Sprechen. Das ist normal, denn beim Zuhören muss man nur erkennen, beim Sprechen aber selbst formulieren. ___ Deshalb hilft es, mutig zu sprechen, auch wenn Fehler passieren. Wer nur wartet, bis er sich sicher fühlt, verliert wertvolle Übungszeit.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Wer viel zuhört, spricht deshalb bald ebenso flüssig, wie er versteht.",
+        "Fehler sind beim Sprechen meist peinlicher als beim Schreiben.",
+        "Passives Verstehen genügt, um eine Sprache im Alltag sicher zu verwenden.",
+        "Aktive Fähigkeiten entstehen also erst durch eigenes Üben und nicht durch bloßes Aufnehmen."
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Boşluktan sonraki 'Deshalb hilft es, mutig zu sprechen' cümlesi, aktif becerinin ancak kendi konuşarak geliştiğini söyleyen bir sonuca dayanır (D). A metnin ilk fikriyle çelişir; C 'yeterli' diyerek konuşmayı gereksiz kılar ve 'Deshalb'ı anlamsızlaştırır."
+    },
+    {
+      "type": "anlam",
+      "text_de": "Der Trainer einer Amateurmannschaft wurde für seine ruhige Art gelobt. Nach einer knappen Niederlage sagte er nur: „Das war nicht das Spiel unseres Lebens.“ Er wollte damit nicht das Ergebnis schönreden, sondern den Druck von den jungen Spielern nehmen. Am nächsten Tag trainierte das Team konzentrierter als je zuvor.",
+      "question_de": "Was ist mit „Das war nicht das Spiel unseres Lebens“ gemeint?",
+      "options": [
+        "Die Mannschaft hat das wichtigste Spiel ihrer Karriere verloren.",
+        "Die Niederlage ist nicht so bedeutsam, dass sie die Spieler belasten sollte.",
+        "Die Spieler haben sich im Spiel nicht genug angestrengt.",
+        "Das Ergebnis war zwar enttäuschend, aber letztlich verdient."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Metin, Antrenör sonucu güzelleştirmek değil, genç oyuncular üzerindeki baskıyı kaldırmak istediğini söyler; yani maç hayati önemde değildi (B). A ifadenin düz anlamına takılır; C ise metinde hiç geçmeyen bir suçlama ekler."
+    },
+    {
+      "type": "tutum",
+      "text_de": "Immer mehr Städte führen Leihroller ein und preisen sie als Lösung für den Verkehr. Tatsächlich ersetzen die Roller aber selten Autofahrten; meist fahren Menschen damit kurze Strecken, die sie sonst zu Fuß gegangen wären. Dazu kommen achtlos abgestellte Geräte auf Gehwegen, über die sich besonders Rollstuhlfahrer ärgern. Ein Verbot wäre sicher übertrieben, doch ohne feste Abstellzonen bleibt der Nutzen fraglich.",
+      "question_de": "Welche Haltung vertritt der Autor gegenüber Leihrollern?",
+      "options": [
+        "Er hält sie für nutzlos und sieht in einem Verbot die einzige Lösung.",
+        "Er begrüßt sie als wirksamen Ersatz für das Auto in der Stadt.",
+        "Er sieht sie skeptisch, hält aber klare Regeln für sinnvoller als ein Verbot.",
+        "Er bewertet sie neutral, weil sich Vor- und Nachteile genau ausgleichen."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "Yazar roller konusunda şüphecidir (araç yolculuklarının yerini almıyor, kaldırımları işgal ediyor) ama yasağı 'abartılı' bulur ve park alanları gibi kuralları önerir (C). D çekici bir çeldiricidir; ancak metin dengeli değil, eleştireldir ve sonuçta 'Nutzen fraglich' der."
+    }
+  ],
+  "items": [
+    {
+      "id": "2027-01-01-feuerwerksverbot-altstadt",
+      "category": "nrw",
+      "title_de": "Düsseldorf: Feuerwerksverbot in der Altstadt an Silvester",
+      "summary_de": "Wer in der Silvesternacht durch die Düsseldorfer Altstadt zieht, darf dort keine Raketen und Böller mitführen. Die Stadt hat ein Feuerwerksverbot für Kracher der Kategorie F2 verhängt, das von Donnerstagabend um 20 Uhr bis Neujahrsmorgen um 6 Uhr gilt. Die Verbotszone wird von der Ratinger Straße im Norden, der Heinrich-Heine-Allee im Osten, dem Bereich Flinger Straße und Apolloplatz im Süden sowie dem Rhein im Westen begrenzt. Die Regelung soll Verletzungen und Gefahren durch unsachgemäßen Umgang mit Feuerwerk verringern. Erlaubt bleiben dagegen Jugendfeuerwerk wie Wunderkerzen oder Bodenwirbel sowie Artikel, die man das ganze Jahr über ab zwölf Jahren kaufen darf. An den Rändern des Gebiets hat die Stadt nach Weihnachten Hinweisschilder aufgestellt. Polizei und Ordnungsamt dürfen verbotene Feuerwerkskörper einziehen; sie werden vor Ort in wassergefüllten Behältern unschädlich gemacht. Außerdem ist zusätzliches Personal des Ordnungsamts im Einsatz, und an mehreren Stellen gibt es Verkehrssperrungen.",
+      "source_name": "Landeshauptstadt Düsseldorf",
+      "source_url": "https://www.duesseldorf.de/medienportal/pressedienst-einzelansicht/pld/feuerwerksverbot-an-silvester-und-neujahr-2026-27-mehr-sicherheit-in-der-duesseldorfer-altstadt",
+      "glossary": [
+        {
+          "form": "Böller",
+          "lemma": "Böller",
+          "article": "der",
+          "tr": "havai fişek, kurşun sesli patlayıcı"
+        },
+        {
+          "form": "Feuerwerksverbot",
+          "lemma": "Feuerwerksverbot",
+          "article": "das",
+          "tr": "havai fişek yasağı"
+        },
+        {
+          "form": "Kracher",
+          "lemma": "Kracher",
+          "article": "der",
+          "tr": "patlayıcı fişek"
+        },
+        {
+          "form": "verhängt",
+          "lemma": "verhängen",
+          "article": null,
+          "tr": "uygulamak, getirmek (yasak)"
+        },
+        {
+          "form": "Verbotszone",
+          "lemma": "Verbotszone",
+          "article": "die",
+          "tr": "yasak bölge"
+        },
+        {
+          "form": "begrenzt",
+          "lemma": "begrenzen",
+          "article": null,
+          "tr": "sınırlamak"
+        },
+        {
+          "form": "Verletzungen",
+          "lemma": "Verletzung",
+          "article": "die",
+          "tr": "yaralanmalar"
+        },
+        {
+          "form": "unsachgemäßen",
+          "lemma": "unsachgemäß",
+          "article": null,
+          "tr": "usule aykırı, özensiz"
+        },
+        {
+          "form": "Umgang",
+          "lemma": "Umgang",
+          "article": "der",
+          "tr": "kullanım, ilişki biçimi"
+        },
+        {
+          "form": "Jugendfeuerwerk",
+          "lemma": "Jugendfeuerwerk",
+          "article": "das",
+          "tr": "gençlere serbest havai fişek"
+        },
+        {
+          "form": "Wunderkerzen",
+          "lemma": "Wunderkerze",
+          "article": "die",
+          "tr": "maytap"
+        },
+        {
+          "form": "Hinweisschilder",
+          "lemma": "Hinweisschild",
+          "article": "das",
+          "tr": "uyarı tabelaları"
+        },
+        {
+          "form": "Ordnungsamt",
+          "lemma": "Ordnungsamt",
+          "article": "das",
+          "tr": "zabıta/düzen dairesi"
+        },
+        {
+          "form": "einziehen",
+          "lemma": "einziehen",
+          "article": null,
+          "tr": "el koymak"
+        },
+        {
+          "form": "wassergefüllten",
+          "lemma": "wassergefüllt",
+          "article": null,
+          "tr": "su dolu"
+        },
+        {
+          "form": "Verkehrssperrungen",
+          "lemma": "Verkehrssperrung",
+          "article": "die",
+          "tr": "trafiğe kapatmalar"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Verbot",
+          "article": "das",
+          "tr": "yasak",
+          "example_de": "Das Verbot gilt nur eine Nacht."
+        },
+        {
+          "de": "Verletzung",
+          "article": "die",
+          "tr": "yaralanma",
+          "example_de": "Bei dem Sturz zog er sich eine leichte Verletzung zu."
+        },
+        {
+          "de": "Eine Regel gilt",
+          "article": null,
+          "tr": "bir kural geçerli olmak",
+          "example_de": "Diese Regel gilt für alle Besucher."
+        },
+        {
+          "de": "etwas einziehen",
+          "article": null,
+          "tr": "bir şeye el koymak",
+          "example_de": "Der Lehrer zog das Handy während der Prüfung ein."
+        },
+        {
+          "de": "zusätzlich",
+          "article": null,
+          "tr": "ek olarak",
+          "example_de": "Zusätzlich brauchst du einen Ausweis."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wann gilt das Feuerwerksverbot in der Altstadt?",
+          "options": [
+            "Von Donnerstag 20 Uhr bis Freitag 6 Uhr",
+            "Den ganzen Januar",
+            "Nur um Mitternacht",
+            "Von Freitag 6 Uhr bis 20 Uhr"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was ist weiterhin erlaubt?",
+          "options": [
+            "Raketen der Kategorie F2",
+            "Wunderkerzen und anderes Jugendfeuerwerk",
+            "Feuerwerksbatterien",
+            "Böller für Erwachsene"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-recht-auf-reparatur",
+      "category": "de",
+      "title_de": "Recht auf Reparatur: Viele kennen es noch nicht",
+      "summary_de": "Seit dem Sommer 2026 gilt in Deutschland das Recht auf Reparatur, doch viele Menschen wissen kaum etwas darüber. Das zeigt eine Umfrage des Digitalverbands Bitkom unter gut 1.000 Personen ab 16 Jahren. Nur 45 Prozent haben schon davon gehört und wissen, was damit gemeint ist; 21 Prozent kennen den Begriff überhaupt nicht. Dabei wären die meisten bereit, ein defektes Gerät instand setzen zu lassen: 83 Prozent würden ein relativ neues Smartphone, Tablet oder Notebook lieber reparieren lassen, als ein neues zu kaufen. Bei sehr teuren Geräten sagen das 68 Prozent, und 58 Prozent würden es tun, wenn die Reparatur deutlich billiger ist als ein Neukauf. Hersteller von Waschmaschinen, Handys und Tablets müssen ihre Produkte zu einem angemessenen Preis reparieren und Ersatzteile vorhalten. Bitkom-Chef Bernhard Rohleder sieht darin eine Chance, Elektroschrott zu vermeiden, warnt aber vor neuen bürokratischen Hürden und fordert eine geringere Mehrwertsteuer auf Ersatzteile und Reparaturen.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html",
+      "glossary": [
+        {
+          "form": "Umfrage",
+          "lemma": "Umfrage",
+          "article": "die",
+          "tr": "anket"
+        },
+        {
+          "form": "Digitalverbands",
+          "lemma": "Digitalverband",
+          "article": "der",
+          "tr": "dijital sektör birliği"
+        },
+        {
+          "form": "defektes",
+          "lemma": "defekt",
+          "article": null,
+          "tr": "arızalı"
+        },
+        {
+          "form": "instand setzen",
+          "lemma": "instand setzen",
+          "article": null,
+          "tr": "onarmak, tamir ettirmek"
+        },
+        {
+          "form": "Neukauf",
+          "lemma": "Neukauf",
+          "article": "der",
+          "tr": "yeni satın alma"
+        },
+        {
+          "form": "Hersteller",
+          "lemma": "Hersteller",
+          "article": "der",
+          "tr": "üretici"
+        },
+        {
+          "form": "angemessenen",
+          "lemma": "angemessen",
+          "article": null,
+          "tr": "makul, uygun"
+        },
+        {
+          "form": "Ersatzteile",
+          "lemma": "Ersatzteil",
+          "article": "das",
+          "tr": "yedek parçalar"
+        },
+        {
+          "form": "vorhalten",
+          "lemma": "vorhalten",
+          "article": null,
+          "tr": "hazır bulundurmak"
+        },
+        {
+          "form": "Elektroschrott",
+          "lemma": "Elektroschrott",
+          "article": "der",
+          "tr": "elektronik atık"
+        },
+        {
+          "form": "Chance",
+          "lemma": "Chance",
+          "article": "die",
+          "tr": "fırsat"
+        },
+        {
+          "form": "warnt",
+          "lemma": "warnen",
+          "article": null,
+          "tr": "uyarır"
+        },
+        {
+          "form": "bürokratischen",
+          "lemma": "bürokratisch",
+          "article": null,
+          "tr": "bürokratik"
+        },
+        {
+          "form": "Hürden",
+          "lemma": "Hürde",
+          "article": "die",
+          "tr": "engeller"
+        },
+        {
+          "form": "Mehrwertsteuer",
+          "lemma": "Mehrwertsteuer",
+          "article": "die",
+          "tr": "katma değer vergisi (KDV)"
+        },
+        {
+          "form": "fordert",
+          "lemma": "fordern",
+          "article": null,
+          "tr": "talep eder"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Recht auf Reparatur",
+          "article": "das",
+          "tr": "onarım hakkı",
+          "example_de": "Das Recht auf Reparatur spart Geld und Müll."
+        },
+        {
+          "de": "etwas reparieren lassen",
+          "article": null,
+          "tr": "bir şeyi tamir ettirmek",
+          "example_de": "Ich lasse mein Notebook reparieren."
+        },
+        {
+          "de": "Ersatzteil",
+          "article": "das",
+          "tr": "yedek parça",
+          "example_de": "Für das alte Modell gibt es kaum noch Ersatzteile."
+        },
+        {
+          "de": "Elektroschrott vermeiden",
+          "article": null,
+          "tr": "elektronik atığı önlemek",
+          "example_de": "Wir wollen Elektroschrott vermeiden und kaufen gebraucht."
+        },
+        {
+          "de": "bereit sein",
+          "article": null,
+          "tr": "hazır/istekli olmak",
+          "example_de": "Ich bin bereit, etwas mehr zu bezahlen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viele Befragte wissen, was das Recht auf Reparatur bedeutet?",
+          "options": [
+            "83 Prozent",
+            "21 Prozent",
+            "45 Prozent",
+            "68 Prozent"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was bedeutet „Ersatzteile vorhalten“?",
+          "options": [
+            "Sie kostenlos verschenken",
+            "Sie bereithalten, damit man sie bekommen kann",
+            "Sie nur online verkaufen",
+            "Sie nach Gebrauch zurücknehmen"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-bahn-ki-durchsagen",
+      "category": "de",
+      "title_de": "Bahn-Chefin will Durchsage-Chaos mit KI eindämmen",
+      "summary_de": "Wer am Bahnhof auf einen Zug wartet, kennt das Problem: Ständig schallen Durchsagen über den Bahnsteig, besonders bei Störungen. Bahn-Chefin Evelyn Palla will diese Dauerbeschallung beenden. In einem Interview mit der Bild-Zeitung sagte sie, die Kundinnen und Kunden sollten nur noch die Informationen bekommen, die sie für ihre Reise wirklich brauchen. Bei größeren Störungen könnte künstliche Intelligenz künftig Tausende Fahrgäste gleichzeitig informieren, vermutlich über das Smartphone, und Alternativen vorschlagen. Dadurch würden die Lautsprecherdurchsagen am Bahnsteig seltener. Für 2027 kündigt Palla drei neue Arbeitsgruppen an: eine zur Fahrgastinformation, eine für mehr Komfort in Fernzügen und eine für Pilotprojekte mit Zugangskontrollen an ausgewählten Bahnhöfen, die Kriminalität verringern sollen. Außerdem stehen 2027 umfangreiche Bauarbeiten an, um das marode Netz zu reparieren. Das schlechte Netz will Palla allerdings nicht als Ausrede gelten lassen. Ihr Ziel sind Bahnhöfe, an denen man sich gerne aufhält.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html",
+      "glossary": [
+        {
+          "form": "schallen",
+          "lemma": "schallen",
+          "article": null,
+          "tr": "yankılanmak"
+        },
+        {
+          "form": "Durchsagen",
+          "lemma": "Durchsage",
+          "article": "die",
+          "tr": "anonslar"
+        },
+        {
+          "form": "Bahnsteig",
+          "lemma": "Bahnsteig",
+          "article": "der",
+          "tr": "peron"
+        },
+        {
+          "form": "Störungen",
+          "lemma": "Störung",
+          "article": "die",
+          "tr": "aksamalar, arızalar"
+        },
+        {
+          "form": "Dauerbeschallung",
+          "lemma": "Dauerbeschallung",
+          "article": "die",
+          "tr": "sürekli gürültü/ses yağmuru"
+        },
+        {
+          "form": "Fahrgäste",
+          "lemma": "Fahrgast",
+          "article": "der",
+          "tr": "yolcular"
+        },
+        {
+          "form": "Alternativen",
+          "lemma": "Alternative",
+          "article": "die",
+          "tr": "alternatifler"
+        },
+        {
+          "form": "Arbeitsgruppen",
+          "lemma": "Arbeitsgruppe",
+          "article": "die",
+          "tr": "çalışma grupları"
+        },
+        {
+          "form": "Fernzügen",
+          "lemma": "Fernzug",
+          "article": "der",
+          "tr": "şehirlerarası trenler"
+        },
+        {
+          "form": "Zugangskontrollen",
+          "lemma": "Zugangskontrolle",
+          "article": "die",
+          "tr": "giriş kontrolleri"
+        },
+        {
+          "form": "Kriminalität",
+          "lemma": "Kriminalität",
+          "article": "die",
+          "tr": "suç oranı"
+        },
+        {
+          "form": "Bauarbeiten",
+          "lemma": "Bauarbeit",
+          "article": "die",
+          "tr": "inşaat/yol çalışmaları"
+        },
+        {
+          "form": "marode",
+          "lemma": "marode",
+          "article": null,
+          "tr": "köhne, yıpranmış"
+        },
+        {
+          "form": "Ausrede",
+          "lemma": "Ausrede",
+          "article": "die",
+          "tr": "bahane"
+        },
+        {
+          "form": "aufhält",
+          "lemma": "sich aufhalten",
+          "article": null,
+          "tr": "vakit geçirmek, bulunmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Durchsage",
+          "article": "die",
+          "tr": "anons",
+          "example_de": "Die Durchsage war kaum zu verstehen."
+        },
+        {
+          "de": "eine Störung beheben",
+          "article": null,
+          "tr": "arızayı gidermek",
+          "example_de": "Die Bahn konnte die Störung schnell beheben."
+        },
+        {
+          "de": "Fahrgast",
+          "article": "der",
+          "tr": "yolcu",
+          "example_de": "Jeder Fahrgast braucht ein gültiges Ticket."
+        },
+        {
+          "de": "Verspätung haben",
+          "article": null,
+          "tr": "gecikmeli olmak",
+          "example_de": "Der ICE hat zehn Minuten Verspätung."
+        },
+        {
+          "de": "Komfort",
+          "article": "der",
+          "tr": "konfor",
+          "example_de": "Im neuen Zug gibt es mehr Komfort."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was will Evelyn Palla ändern?",
+          "options": [
+            "Die Fahrpreise senken",
+            "Die vielen Durchsagen am Bahnsteig reduzieren",
+            "Alle Bahnhöfe schließen",
+            "Mehr Lautsprecher aufstellen"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was sind „Fahrgäste“?",
+          "options": [
+            "Menschen, die mit dem Zug fahren",
+            "Lokführer",
+            "Bahnhofsmitarbeiter",
+            "Menschen, die Gäste im Hotel sind"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-jetta-m6-testfahrt",
+      "category": "tech",
+      "title_de": "Jetta M6: Viel Elektroauto für wenig Geld",
+      "summary_de": "Volkswagen verkauft in China unter der Marke Jetta ein Elektroauto, das in Europa wohl nie zu haben sein wird: den Jetta M6. Der Testfahrer von electrive war trotzdem beeindruckt, denn die Limousine bietet viel Auto für wenig Geld. Die Basisversion soll laut Bericht umgerechnet rund 13.900 Euro kosten und hat einen Akku mit 42,9 Kilowattstunden. Das Topmodell leistet 145 Kilowatt und fährt mit einer größeren Batterie. Nach dem chinesischen Messzyklus sind 465 bis 555 Kilometer möglich, im Alltag schätzt der Autor jedoch eher 380 bis 450 Kilometer. Mit 4,81 Metern Länge ist der M6 fast so lang wie ein Audi A5, und im Innenraum gibt es viel Platz, große Bildschirme und bequeme Sitze. Die Assistenzsysteme der Top-Version kamen im Stadtverkehr von Chengdu gut zurecht, doch der Fahrer bleibt verantwortlich. Weniger gelungen findet der Tester das etwas langweilige Design. Rund 30.000 Bestellungen zeigen, dass das Angebot in China gut ankommt; für Europa ist das Auto nicht vorgesehen.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/31/erste-testfahrt-mit-dem-jetta-m6-sehr-viel-auto-fuer-sehr-wenig-geld/",
+      "glossary": [
+        {
+          "form": "beeindruckt",
+          "lemma": "beeindrucken",
+          "article": null,
+          "tr": "etkilenmiş"
+        },
+        {
+          "form": "Limousine",
+          "lemma": "Limousine",
+          "article": "die",
+          "tr": "sedan"
+        },
+        {
+          "form": "Basisversion",
+          "lemma": "Basisversion",
+          "article": "die",
+          "tr": "temel versiyon"
+        },
+        {
+          "form": "Akku",
+          "lemma": "Akku",
+          "article": "der",
+          "tr": "akü, batarya"
+        },
+        {
+          "form": "Kilowattstunden",
+          "lemma": "Kilowattstunde",
+          "article": "die",
+          "tr": "kilovatsaat"
+        },
+        {
+          "form": "Topmodell",
+          "lemma": "Topmodell",
+          "article": "das",
+          "tr": "üst model"
+        },
+        {
+          "form": "leistet",
+          "lemma": "leisten",
+          "article": null,
+          "tr": "güç üretir"
+        },
+        {
+          "form": "Messzyklus",
+          "lemma": "Messzyklus",
+          "article": "der",
+          "tr": "ölçüm çevrimi"
+        },
+        {
+          "form": "Innenraum",
+          "lemma": "Innenraum",
+          "article": "der",
+          "tr": "iç mekân"
+        },
+        {
+          "form": "Bildschirme",
+          "lemma": "Bildschirm",
+          "article": "der",
+          "tr": "ekranlar"
+        },
+        {
+          "form": "Assistenzsysteme",
+          "lemma": "Assistenzsystem",
+          "article": "das",
+          "tr": "sürüş destek sistemleri"
+        },
+        {
+          "form": "Stadtverkehr",
+          "lemma": "Stadtverkehr",
+          "article": "der",
+          "tr": "şehir içi trafik"
+        },
+        {
+          "form": "zurecht",
+          "lemma": "zurechtkommen",
+          "article": null,
+          "tr": "idare etmek, başa çıkmak"
+        },
+        {
+          "form": "verantwortlich",
+          "lemma": "verantwortlich",
+          "article": null,
+          "tr": "sorumlu"
+        },
+        {
+          "form": "Bestellungen",
+          "lemma": "Bestellung",
+          "article": "die",
+          "tr": "siparişler"
+        },
+        {
+          "form": "vorgesehen",
+          "lemma": "vorsehen",
+          "article": null,
+          "tr": "öngörmek, planlamak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Reichweite",
+          "article": "die",
+          "tr": "menzil",
+          "example_de": "Die Reichweite reicht für den Weg zur Arbeit."
+        },
+        {
+          "de": "Akku laden",
+          "article": null,
+          "tr": "aküyü şarj etmek",
+          "example_de": "Ich lade den Akku über Nacht."
+        },
+        {
+          "de": "viel Platz bieten",
+          "article": null,
+          "tr": "çok yer sunmak",
+          "example_de": "Der Kofferraum bietet viel Platz."
+        },
+        {
+          "de": "Preis-Leistungs-Verhältnis",
+          "article": "das",
+          "tr": "fiyat-performans",
+          "example_de": "Das Preis-Leistungs-Verhältnis ist hervorragend."
+        },
+        {
+          "de": "Probefahrt machen",
+          "article": null,
+          "tr": "test sürüşü yapmak",
+          "example_de": "Am Samstag mache ich eine Probefahrt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wo wird der Jetta M6 verkauft?",
+          "options": [
+            "In Deutschland",
+            "In China",
+            "In den USA",
+            "In ganz Europa"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was schätzt der Autor für die reale Reichweite?",
+          "options": [
+            "465 bis 555 Kilometer",
+            "Etwa 100 Kilometer",
+            "380 bis 450 Kilometer",
+            "Über 600 Kilometer"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-citroen-saxo-electric-30",
+      "category": "tech",
+      "title_de": "Citroën Saxo Electric wird 30 Jahre alt",
+      "summary_de": "Vor 30 Jahren zeigte Citroën auf dem Pariser Autosalon den Saxo Electric, einen frühen Stromer für Stadt und Umland. Er basierte auf dem elektrischen AX und wurde als Drei- und Fünftürer verkauft, vor allem an Firmen, Behörden und Kommunen. Der Motor leistete nur 27 PS, die Höchstgeschwindigkeit lag bei 91 km/h. Als Energiespeicher dienten über zwanzig Nickel-Cadmium-Zellen mit zusammen 18 Kilowattstunden; der Hersteller versprach bis zu 80 Kilometer Reichweite. Beim Bremsen wurde bereits Energie zurückgewonnen. Insgesamt entstanden nur 2.242 Fahrzeuge. Der Nachfolger ë-C3 mit einem 44-Kilowattstunden-Akku schafft dagegen bis zu 325 Kilometer nach WLTP und lädt mit bis zu 100 Kilowatt. Der Vergleich zeigt, wie weit die Technik in drei Jahrzehnten gekommen ist.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/29/citroen-saxo-electric-30-jahre/",
+      "glossary": [
+        {
+          "form": "Autosalon",
+          "lemma": "Autosalon",
+          "article": "der",
+          "tr": "otomobil fuarı"
+        },
+        {
+          "form": "Stromer",
+          "lemma": "Stromer",
+          "article": "der",
+          "tr": "elektrikli araç (günlük dil)"
+        },
+        {
+          "form": "Umland",
+          "lemma": "Umland",
+          "article": "das",
+          "tr": "çevre bölge"
+        },
+        {
+          "form": "basierte",
+          "lemma": "basieren",
+          "article": null,
+          "tr": "dayanmak"
+        },
+        {
+          "form": "Behörden",
+          "lemma": "Behörde",
+          "article": "die",
+          "tr": "resmî kurumlar"
+        },
+        {
+          "form": "Kommunen",
+          "lemma": "Kommune",
+          "article": "die",
+          "tr": "belediyeler"
+        },
+        {
+          "form": "Höchstgeschwindigkeit",
+          "lemma": "Höchstgeschwindigkeit",
+          "article": "die",
+          "tr": "azami hız"
+        },
+        {
+          "form": "Energiespeicher",
+          "lemma": "Energiespeicher",
+          "article": "der",
+          "tr": "enerji depolayıcı"
+        },
+        {
+          "form": "Zellen",
+          "lemma": "Zelle",
+          "article": "die",
+          "tr": "hücreler"
+        },
+        {
+          "form": "zurückgewonnen",
+          "lemma": "zurückgewinnen",
+          "article": null,
+          "tr": "geri kazanmak"
+        },
+        {
+          "form": "entstanden",
+          "lemma": "entstehen",
+          "article": null,
+          "tr": "ortaya çıkmak, üretilmek"
+        },
+        {
+          "form": "Nachfolger",
+          "lemma": "Nachfolger",
+          "article": "der",
+          "tr": "halef, yeni model"
+        },
+        {
+          "form": "Reichweite",
+          "lemma": "Reichweite",
+          "article": "die",
+          "tr": "menzil"
+        },
+        {
+          "form": "Vergleich",
+          "lemma": "Vergleich",
+          "article": "der",
+          "tr": "karşılaştırma"
+        },
+        {
+          "form": "Jahrzehnten",
+          "lemma": "Jahrzehnt",
+          "article": "das",
+          "tr": "on yıllar"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Höchstgeschwindigkeit",
+          "article": "die",
+          "tr": "azami hız",
+          "example_de": "Die Höchstgeschwindigkeit liegt bei 130 km/h."
+        },
+        {
+          "de": "auf etwas basieren",
+          "article": null,
+          "tr": "bir şeye dayanmak",
+          "example_de": "Der Film basiert auf einer wahren Geschichte."
+        },
+        {
+          "de": "Energie zurückgewinnen",
+          "article": null,
+          "tr": "enerji geri kazanmak",
+          "example_de": "Beim Bremsen gewinnt das Auto Energie zurück."
+        },
+        {
+          "de": "Fortschritt machen",
+          "article": null,
+          "tr": "ilerleme kaydetmek",
+          "example_de": "Die Technik hat große Fortschritte gemacht."
+        },
+        {
+          "de": "Nachfolger",
+          "article": "der",
+          "tr": "halef, ardıl",
+          "example_de": "Der Nachfolger ist deutlich moderner."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie weit kam der Saxo Electric laut Hersteller?",
+          "options": [
+            "Bis zu 325 Kilometer",
+            "Bis zu 80 Kilometer",
+            "Bis zu 18 Kilometer",
+            "Bis zu 91 Kilometer"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wie viele Saxo Electric wurden gebaut?",
+          "options": [
+            "2.242",
+            "22.420",
+            "224",
+            "27"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-wasserstoff-muellwagen",
+      "category": "tech",
+      "title_de": "Wasserstoff-Müllwagen: Teurer Flop in deutschen Städten?",
+      "summary_de": "Wasserstoff-Müllwagen sollten die Abfallabfuhr klimafreundlicher machen, doch in mehreren deutschen Städten stehen sie nun still. In Berlin hat die Stadtreinigung alle 14 Fahrzeuge an den Hersteller zurückgegeben, auf den Touren fahren wieder Diesel. Der Senat spricht von technischen Problemen, nennt aber keine Details zu Einsatzzeiten oder Kosten. In Leipzig kostete ein Wasserstoff-Wagen rund 1,1 Millionen Euro und damit etwa das Dreifache eines vergleichbaren Diesels; die Auslastung lag bei nur 43,6 Prozent, während Dieselfahrzeuge auf etwa 80 Prozent kommen. In Heidelberg fiel ein Fahrzeug an bis zu 85 Prozent der Betriebstage aus. Der Bund hat zwischen 2020 und 2022 die Förderung von 165 Brennstoffzellen-Müllwagen bewilligt, im Schnitt rund 586.000 Euro pro Fahrzeug. Batterieelektrische Modelle bekamen weniger als ein Drittel davon und waren laut Daten der Organisation NOW deutlich zuverlässiger. Die Probleme stammen offenbar von einem einzigen Fahrzeugtyp, der fast den gesamten Markt abdeckt. Neue Förderung für Wasserstoff-Müllwagen plant das Verkehrsministerium nicht.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html",
+      "glossary": [
+        {
+          "form": "Abfallabfuhr",
+          "lemma": "Abfallabfuhr",
+          "article": "die",
+          "tr": "çöp toplama"
+        },
+        {
+          "form": "Stadtreinigung",
+          "lemma": "Stadtreinigung",
+          "article": "die",
+          "tr": "belediye temizlik işleri"
+        },
+        {
+          "form": "Senat",
+          "lemma": "Senat",
+          "article": "der",
+          "tr": "Berlin eyalet hükümeti"
+        },
+        {
+          "form": "Einsatzzeiten",
+          "lemma": "Einsatzzeit",
+          "article": "die",
+          "tr": "kullanım süreleri"
+        },
+        {
+          "form": "vergleichbaren",
+          "lemma": "vergleichbar",
+          "article": null,
+          "tr": "karşılaştırılabilir"
+        },
+        {
+          "form": "Dreifache",
+          "lemma": "Dreifache",
+          "article": "das",
+          "tr": "üç katı"
+        },
+        {
+          "form": "Auslastung",
+          "lemma": "Auslastung",
+          "article": "die",
+          "tr": "kullanım oranı"
+        },
+        {
+          "form": "Betriebstage",
+          "lemma": "Betriebstag",
+          "article": "der",
+          "tr": "çalışma günleri"
+        },
+        {
+          "form": "Förderung",
+          "lemma": "Förderung",
+          "article": "die",
+          "tr": "teşvik, destek"
+        },
+        {
+          "form": "bewilligt",
+          "lemma": "bewilligen",
+          "article": null,
+          "tr": "onaylamak (ödenek)"
+        },
+        {
+          "form": "Batterieelektrische",
+          "lemma": "batterieelektrisch",
+          "article": null,
+          "tr": "bataryalı elektrikli"
+        },
+        {
+          "form": "zuverlässiger",
+          "lemma": "zuverlässig",
+          "article": null,
+          "tr": "daha güvenilir"
+        },
+        {
+          "form": "stammen",
+          "lemma": "stammen",
+          "article": null,
+          "tr": "kaynaklanmak"
+        },
+        {
+          "form": "abdeckt",
+          "lemma": "abdecken",
+          "article": null,
+          "tr": "kapsamak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Förderung",
+          "article": "die",
+          "tr": "teşvik",
+          "example_de": "Die Förderung läuft Ende des Jahres aus."
+        },
+        {
+          "de": "ein Fahrzeug einsetzen",
+          "article": null,
+          "tr": "araç kullanmak/görevlendirmek",
+          "example_de": "Die Stadt setzt neue Busse ein."
+        },
+        {
+          "de": "im Schnitt",
+          "article": null,
+          "tr": "ortalama olarak",
+          "example_de": "Im Schnitt brauche ich 20 Minuten zur Uni."
+        },
+        {
+          "de": "ausfallen",
+          "article": null,
+          "tr": "devre dışı kalmak, iptal olmak",
+          "example_de": "Die Vorlesung fällt heute aus."
+        },
+        {
+          "de": "Auslastung",
+          "article": "die",
+          "tr": "kullanım oranı",
+          "example_de": "Die Auslastung der Halle ist hoch."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ist in Berlin mit den Wasserstoff-Müllwagen passiert?",
+          "options": [
+            "Sie wurden an den Hersteller zurückgegeben",
+            "Sie wurden nach Leipzig verkauft",
+            "Sie fahren jetzt doppelt so oft",
+            "Sie wurden verschenkt"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Wie hoch war die Auslastung der Wasserstoff-Wagen in Leipzig?",
+          "options": [
+            "Etwa 80 Prozent",
+            "Etwa 62 Prozent über das ganze Jahr",
+            "Nur 13 Prozent",
+            "Etwa 43,6 Prozent"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-schlaf-gehirn-studie",
+      "category": "health",
+      "title_de": "Studie: Schlafgewohnheiten und das alternde Gehirn",
+      "summary_de": "Wer häufig zu wenig schläft, könnte damit sein Gehirn schneller altern lassen – zumindest deuten das Daten einer großen Studie an. Ein Team der University of Arizona wertete Angaben von mehr als 23.000 Erwachsenen mittleren und höheren Alters aus, die zwischen 2006 und 2010 Fragen zu ihren Schlafgewohnheiten beantwortet hatten. Rund neun Jahre später wurde ihr Gehirn per Magnetresonanztomografie untersucht. Drei Gewohnheiten hingen mit altersbedingten Veränderungen zusammen: eine Schlafdauer außerhalb von sieben bis neun Stunden, häufige Nickerchen am Tag und regelmäßige Einschlafprobleme. Am deutlichsten war der Zusammenhang bei Menschen mit weniger als sieben Stunden Schlaf; sie hatten mehr Schäden in der weißen Substanz, die mit einem höheren Demenzrisiko verbunden sind. Überraschend fiel der Befund zu den Nickerchen aus, da kurze Schläfchen bisher eher als hilfreich galten. Die Forschenden betonen jedoch, dass es sich um eine Beobachtungsstudie handelt, die nur Zusammenhänge zeigt und keine Ursachen beweist. Zudem beruhten die Schlafangaben auf Selbstauskünften, und wie lange die Nickerchen dauerten, wurde nicht erfasst.",
+      "source_name": "aponet.de",
+      "source_url": "https://www.aponet.de/artikel/diese-drei-schlafgewohnheiten-koennten-das-gehirn-schneller-altern-lassen-34298",
+      "glossary": [
+        {
+          "form": "altern",
+          "lemma": "altern",
+          "article": null,
+          "tr": "yaşlanmak"
+        },
+        {
+          "form": "wertete",
+          "lemma": "auswerten",
+          "article": null,
+          "tr": "değerlendirmek, analiz etmek"
+        },
+        {
+          "form": "Schlafgewohnheiten",
+          "lemma": "Schlafgewohnheit",
+          "article": "die",
+          "tr": "uyku alışkanlıkları"
+        },
+        {
+          "form": "Magnetresonanztomografie",
+          "lemma": "Magnetresonanztomografie",
+          "article": "die",
+          "tr": "manyetik rezonans (MR) görüntüleme"
+        },
+        {
+          "form": "altersbedingten",
+          "lemma": "altersbedingt",
+          "article": null,
+          "tr": "yaşa bağlı"
+        },
+        {
+          "form": "Veränderungen",
+          "lemma": "Veränderung",
+          "article": "die",
+          "tr": "değişiklikler"
+        },
+        {
+          "form": "Nickerchen",
+          "lemma": "Nickerchen",
+          "article": "das",
+          "tr": "şekerleme"
+        },
+        {
+          "form": "Einschlafprobleme",
+          "lemma": "Einschlafproblem",
+          "article": "das",
+          "tr": "uykuya dalma sorunları"
+        },
+        {
+          "form": "Zusammenhang",
+          "lemma": "Zusammenhang",
+          "article": "der",
+          "tr": "bağlantı, ilişki"
+        },
+        {
+          "form": "Substanz",
+          "lemma": "Substanz",
+          "article": "die",
+          "tr": "madde, doku"
+        },
+        {
+          "form": "Demenzrisiko",
+          "lemma": "Demenzrisiko",
+          "article": "das",
+          "tr": "demans riski"
+        },
+        {
+          "form": "Befund",
+          "lemma": "Befund",
+          "article": "der",
+          "tr": "bulgu"
+        },
+        {
+          "form": "betonen",
+          "lemma": "betonen",
+          "article": null,
+          "tr": "vurgulamak"
+        },
+        {
+          "form": "Beobachtungsstudie",
+          "lemma": "Beobachtungsstudie",
+          "article": "die",
+          "tr": "gözlemsel çalışma"
+        },
+        {
+          "form": "Ursachen",
+          "lemma": "Ursache",
+          "article": "die",
+          "tr": "nedenler"
+        },
+        {
+          "form": "beweist",
+          "lemma": "beweisen",
+          "article": null,
+          "tr": "kanıtlar"
+        },
+        {
+          "form": "Selbstauskünften",
+          "lemma": "Selbstauskunft",
+          "article": "die",
+          "tr": "kişinin kendi beyanı"
+        },
+        {
+          "form": "erfasst",
+          "lemma": "erfassen",
+          "article": null,
+          "tr": "kaydetmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Schlafdauer",
+          "article": "die",
+          "tr": "uyku süresi",
+          "example_de": "Meine Schlafdauer liegt meist bei sieben Stunden."
+        },
+        {
+          "de": "einen Zusammenhang zeigen",
+          "article": null,
+          "tr": "bir ilişki göstermek",
+          "example_de": "Die Daten zeigen einen klaren Zusammenhang."
+        },
+        {
+          "de": "ein Nickerchen machen",
+          "article": null,
+          "tr": "şekerleme yapmak",
+          "example_de": "Nach dem Mittagessen mache ich ein Nickerchen."
+        },
+        {
+          "de": "Ursache",
+          "article": "die",
+          "tr": "neden",
+          "example_de": "Die Ursache der Kopfschmerzen ist unklar."
+        },
+        {
+          "de": "etwas beweisen",
+          "article": null,
+          "tr": "bir şeyi kanıtlamak",
+          "example_de": "Eine einzelne Studie beweist noch nichts."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was zeigt die Studie laut Text?",
+          "options": [
+            "Zu viel Schlaf verursacht Demenz",
+            "Ein Zusammenhang zwischen bestimmten Schlafgewohnheiten und Gehirnveränderungen",
+            "Nickerchen sind immer gesund",
+            "Schnarchen schadet dem Gehirn stark"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Warum ist Vorsicht bei den Ergebnissen nötig?",
+          "options": [
+            "Weil nur Kinder untersucht wurden",
+            "Weil die Studie nur Mäuse betraf",
+            "Weil es eine Beobachtungsstudie ist, die keine Ursachen beweist",
+            "Weil die Studie zu kurz war"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-poe2-einnahmen",
+      "category": "gaming",
+      "title_de": "Path of Exile 2: So viel verdient das Gratisspiel",
+      "summary_de": "Path of Exile 2 verdient als Gratisspiel offenbar sehr gut. Laut Schätzungen des Analysehauses Alinea Analytics hat das Rollenspiel auf Steam in den ersten 18 Tagen nach dem Start als Free-to-play rund 81 Millionen US-Dollar eingenommen. Der beste Tag war der 12. Dezember mit etwa 7,7 Millionen Dollar, dem ersten vollen Tag nach der Veröffentlichung der Vollversion. Vor dem Wechsel zum Gratismodell brachte der Verkauf der Bezahl-Editionen nur etwa 6.000 Dollar pro Tag. Das Geld kommt aus Mikrotransaktionen für Rüstungen, Effekte, zusätzliche Charakterplätze und Truhenfächer. Vier Fächer sind gratis, weitere kosten je nach Art vier bis 20 Euro. Über die Feiertage verschenkte das Studio zudem rund 60 Gegenstände. In der Community sind die Meinungen geteilt: Manche zahlen gern, um die Entwickler zu unterstützen, andere halten die kostenlosen Fächer im Endgame für zu knapp. In der Woche vom 22. bis 28. Dezember führte Counter-Strike 2 die Steam-Umsatzliste mit rund 61 Millionen Dollar dennoch klar an.",
+      "source_name": "MeinMMO",
+      "source_url": "https://mein-mmo.de/poe-2-einnahmen-free-to-play/",
+      "glossary": [
+        {
+          "form": "Gratisspiel",
+          "lemma": "Gratisspiel",
+          "article": "das",
+          "tr": "bedava oyun"
+        },
+        {
+          "form": "Schätzungen",
+          "lemma": "Schätzung",
+          "article": "die",
+          "tr": "tahminler"
+        },
+        {
+          "form": "Analysehauses",
+          "lemma": "Analysehaus",
+          "article": "das",
+          "tr": "analiz şirketi"
+        },
+        {
+          "form": "eingenommen",
+          "lemma": "einnehmen",
+          "article": null,
+          "tr": "gelir elde etmek"
+        },
+        {
+          "form": "Veröffentlichung",
+          "lemma": "Veröffentlichung",
+          "article": "die",
+          "tr": "yayınlanma"
+        },
+        {
+          "form": "Vollversion",
+          "lemma": "Vollversion",
+          "article": "die",
+          "tr": "tam sürüm"
+        },
+        {
+          "form": "Bezahl-Editionen",
+          "lemma": "Bezahl-Edition",
+          "article": "die",
+          "tr": "ücretli sürümler"
+        },
+        {
+          "form": "Mikrotransaktionen",
+          "lemma": "Mikrotransaktion",
+          "article": "die",
+          "tr": "mikro ödemeler"
+        },
+        {
+          "form": "Rüstungen",
+          "lemma": "Rüstung",
+          "article": "die",
+          "tr": "zırhlar"
+        },
+        {
+          "form": "Effekte",
+          "lemma": "Effekt",
+          "article": "der",
+          "tr": "efektler"
+        },
+        {
+          "form": "Truhenfächer",
+          "lemma": "Truhenfach",
+          "article": "das",
+          "tr": "sandık sekmeleri"
+        },
+        {
+          "form": "verschenkte",
+          "lemma": "verschenken",
+          "article": null,
+          "tr": "hediye etmek"
+        },
+        {
+          "form": "Gegenstände",
+          "lemma": "Gegenstand",
+          "article": "der",
+          "tr": "eşyalar"
+        },
+        {
+          "form": "geteilt",
+          "lemma": "teilen",
+          "article": null,
+          "tr": "bölünmüş"
+        },
+        {
+          "form": "unterstützen",
+          "lemma": "unterstützen",
+          "article": null,
+          "tr": "desteklemek"
+        },
+        {
+          "form": "knapp",
+          "lemma": "knapp",
+          "article": null,
+          "tr": "yetersiz, kıt"
+        },
+        {
+          "form": "Umsatzliste",
+          "lemma": "Umsatzliste",
+          "article": "die",
+          "tr": "satış geliri listesi"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Umsatz",
+          "article": "der",
+          "tr": "ciro, satış geliri",
+          "example_de": "Der Umsatz stieg im letzten Quartal."
+        },
+        {
+          "de": "Geld einnehmen",
+          "article": null,
+          "tr": "gelir elde etmek",
+          "example_de": "Das Spiel nimmt viel Geld ein."
+        },
+        {
+          "de": "die Meinungen sind geteilt",
+          "article": null,
+          "tr": "görüşler bölünmüş durumda",
+          "example_de": "Bei dem neuen Update sind die Meinungen geteilt."
+        },
+        {
+          "de": "Entwickler unterstützen",
+          "article": null,
+          "tr": "geliştiricileri desteklemek",
+          "example_de": "Ich möchte die Entwickler unterstützen."
+        },
+        {
+          "de": "kostenlos",
+          "article": null,
+          "tr": "ücretsiz",
+          "example_de": "Das Spiel ist kostenlos erhältlich."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie viel hat PoE 2 laut Schätzung in den ersten 18 Tagen auf Steam eingenommen?",
+          "options": [
+            "Etwa 6.000 US-Dollar",
+            "Etwa 7,7 Millionen US-Dollar",
+            "Etwa 81 Millionen US-Dollar",
+            "Etwa 61 Millionen US-Dollar"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Womit verdient das Spiel sein Geld?",
+          "options": [
+            "Mit Werbung",
+            "Mit Mikrotransaktionen",
+            "Mit Monatsabos",
+            "Mit Hardware-Verkäufen"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-project-zomboid-steam",
+      "category": "gaming",
+      "title_de": "Project Zomboid: Wie Valve dem Studio half",
+      "summary_de": "Project Zomboid ist ein Survival-Spiel, das seit 2013 als Early-Access-Titel auf Steam erhältlich ist und dort sehr gut bewertet wird. Seit der Version 41 im Januar 2022 erreicht es monatlich mehr als 20.000 gleichzeitige Spieler. Dieser Erfolg wurde für das kleine Studio allerdings zum Problem, weil die Serverkosten mit der Spielerzahl stiegen. Mitgründer Andy Hodgetts erzählte dem Magazin Edge, dass Valve den Entwicklern daraufhin angeboten habe, die eigenen Steam-Server zu nutzen. Er glaube, Valve habe Mitleid mit ihnen gehabt. Deshalb stört ihn die Provision von 30 Prozent nicht, die Steam bei Umsätzen bis zehn Millionen Dollar einbehält. Die Gebühr wird von manchen Entwicklern seit Langem als zu hoch kritisiert, vor allem im Vergleich zu Epic, das erst ab einer Million Dollar Umsatz kassiert. Ein Solo-Entwickler berichtete dagegen, er habe über Steam in einem Jahr rund 136.000 Dollar verdient, auf Epic nur 916 Dollar.",
+      "source_name": "MeinMMO",
+      "source_url": "https://mein-mmo.de/steam-half-project-zomboid/",
+      "glossary": [
+        {
+          "form": "erhältlich",
+          "lemma": "erhältlich",
+          "article": null,
+          "tr": "satın alınabilir"
+        },
+        {
+          "form": "bewertet",
+          "lemma": "bewerten",
+          "article": null,
+          "tr": "değerlendirmek"
+        },
+        {
+          "form": "gleichzeitige",
+          "lemma": "gleichzeitig",
+          "article": null,
+          "tr": "eşzamanlı"
+        },
+        {
+          "form": "Serverkosten",
+          "lemma": "Serverkosten",
+          "article": "die",
+          "tr": "sunucu maliyetleri"
+        },
+        {
+          "form": "Mitgründer",
+          "lemma": "Mitgründer",
+          "article": "der",
+          "tr": "kurucu ortak"
+        },
+        {
+          "form": "angeboten",
+          "lemma": "anbieten",
+          "article": null,
+          "tr": "önermek"
+        },
+        {
+          "form": "Mitleid",
+          "lemma": "Mitleid",
+          "article": "das",
+          "tr": "acıma, merhamet"
+        },
+        {
+          "form": "stört",
+          "lemma": "stören",
+          "article": null,
+          "tr": "rahatsız etmek"
+        },
+        {
+          "form": "Provision",
+          "lemma": "Provision",
+          "article": "die",
+          "tr": "komisyon"
+        },
+        {
+          "form": "Umsätzen",
+          "lemma": "Umsatz",
+          "article": "der",
+          "tr": "gelirler"
+        },
+        {
+          "form": "einbehält",
+          "lemma": "einbehalten",
+          "article": null,
+          "tr": "kesinti yapmak, alıkoymak"
+        },
+        {
+          "form": "Gebühr",
+          "lemma": "Gebühr",
+          "article": "die",
+          "tr": "ücret, harç"
+        },
+        {
+          "form": "kritisiert",
+          "lemma": "kritisieren",
+          "article": null,
+          "tr": "eleştirmek"
+        },
+        {
+          "form": "kassiert",
+          "lemma": "kassieren",
+          "article": null,
+          "tr": "tahsil etmek"
+        },
+        {
+          "form": "verdient",
+          "lemma": "verdienen",
+          "article": null,
+          "tr": "kazanmak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Mitleid haben",
+          "article": null,
+          "tr": "acımak",
+          "example_de": "Ich hatte Mitleid mit dem nassen Hund."
+        },
+        {
+          "de": "Provision",
+          "article": "die",
+          "tr": "komisyon",
+          "example_de": "Der Laden erhält zehn Prozent Provision."
+        },
+        {
+          "de": "ein Angebot machen",
+          "article": null,
+          "tr": "teklif sunmak",
+          "example_de": "Der Chef machte mir ein gutes Angebot."
+        },
+        {
+          "de": "etwas kritisieren",
+          "article": null,
+          "tr": "bir şeyi eleştirmek",
+          "example_de": "Viele kritisieren die hohen Preise."
+        },
+        {
+          "de": "Erfolg haben",
+          "article": null,
+          "tr": "başarılı olmak",
+          "example_de": "Das kleine Spiel hatte großen Erfolg."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie half Valve dem Studio?",
+          "options": [
+            "Es kaufte das Studio",
+            "Es erlaubte die Nutzung der eigenen Steam-Server",
+            "Es senkte den Spielpreis",
+            "Es entwickelte ein neues Spiel"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wie hoch ist Steams Provision bei Umsätzen bis zehn Millionen Dollar?",
+          "options": [
+            "10 Prozent",
+            "12 Prozent",
+            "30 Prozent",
+            "45 Prozent"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-pokemon-go-glueckstausch",
+      "category": "gaming",
+      "title_de": "Pokémon GO: Neujahrsevent und mehr Glückstausche",
+      "summary_de": "Pokémon-GO-Spieler können zum Jahreswechsel leichter Glücks-Pokémon bekommen. Das Neujahrsevent läuft vom 29. Dezember 2026 um 10 Uhr bis zum 4. Januar 2027 um 20 Uhr. Dabei steigt in Forschungsaufgaben die Chance auf schillernde Pokémon wie Abra, und in Raids tauchen kostümierte Pikachu und Pummeluff auf. Die wichtigste Neuerung gilt jedoch dauerhaft: Beim Tauschen mit Freunden lösen nun auch Pokémon, die bis 2021 gefangen wurden, einen garantierten Glückstausch aus. Bisher galt das nur für Monster aus der Zeit vor 2020. Außerdem steigt die Obergrenze für garantierte Glückstausche von 45 auf 55. Wer das Limit schon ausgeschöpft hat, kann also noch zehn weitere Tauschaktionen nutzen. Glücks-Pokémon brauchen weniger Sternenstaub zum Aufwerten und haben oft gute Werte. Passende Kandidaten findet man, indem man die Sammlung nach Fangdatum sortiert.",
+      "source_name": "MeinMMO",
+      "source_url": "https://mein-mmo.de/pokemon-go-neujahr-2027-glueck/",
+      "glossary": [
+        {
+          "form": "Jahreswechsel",
+          "lemma": "Jahreswechsel",
+          "article": "der",
+          "tr": "yılbaşı geçişi"
+        },
+        {
+          "form": "Forschungsaufgaben",
+          "lemma": "Forschungsaufgabe",
+          "article": "die",
+          "tr": "araştırma görevleri"
+        },
+        {
+          "form": "schillernde",
+          "lemma": "schillernd",
+          "article": null,
+          "tr": "parlak (shiny)"
+        },
+        {
+          "form": "kostümierte",
+          "lemma": "kostümiert",
+          "article": null,
+          "tr": "kostümlü"
+        },
+        {
+          "form": "Neuerung",
+          "lemma": "Neuerung",
+          "article": "die",
+          "tr": "yenilik"
+        },
+        {
+          "form": "dauerhaft",
+          "lemma": "dauerhaft",
+          "article": null,
+          "tr": "kalıcı"
+        },
+        {
+          "form": "gefangen",
+          "lemma": "fangen",
+          "article": null,
+          "tr": "yakalamak"
+        },
+        {
+          "form": "garantierten",
+          "lemma": "garantiert",
+          "article": null,
+          "tr": "garantili"
+        },
+        {
+          "form": "Glückstausch",
+          "lemma": "Glückstausch",
+          "article": "der",
+          "tr": "şanslı takas"
+        },
+        {
+          "form": "Obergrenze",
+          "lemma": "Obergrenze",
+          "article": "die",
+          "tr": "üst sınır"
+        },
+        {
+          "form": "ausgeschöpft",
+          "lemma": "ausschöpfen",
+          "article": null,
+          "tr": "tüketmek, sonuna kadar kullanmak"
+        },
+        {
+          "form": "Tauschaktionen",
+          "lemma": "Tauschaktion",
+          "article": "die",
+          "tr": "takas işlemleri"
+        },
+        {
+          "form": "Sternenstaub",
+          "lemma": "Sternenstaub",
+          "article": "der",
+          "tr": "yıldız tozu"
+        },
+        {
+          "form": "Aufwerten",
+          "lemma": "aufwerten",
+          "article": null,
+          "tr": "güçlendirmek"
+        },
+        {
+          "form": "Kandidaten",
+          "lemma": "Kandidat",
+          "article": "der",
+          "tr": "adaylar"
+        },
+        {
+          "form": "Fangdatum",
+          "lemma": "Fangdatum",
+          "article": "das",
+          "tr": "yakalanma tarihi"
+        },
+        {
+          "form": "sortiert",
+          "lemma": "sortieren",
+          "article": null,
+          "tr": "sıralamak"
+        },
+        {
+          "form": "lösen",
+          "lemma": "auslösen",
+          "article": null,
+          "tr": "tetiklemek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Jahreswechsel",
+          "article": "der",
+          "tr": "yılbaşı",
+          "example_de": "Zum Jahreswechsel fahre ich nach Hause."
+        },
+        {
+          "de": "etwas tauschen",
+          "article": null,
+          "tr": "takas etmek",
+          "example_de": "Wir tauschen Karten mit Freunden."
+        },
+        {
+          "de": "Limit ausschöpfen",
+          "article": null,
+          "tr": "limiti sonuna kadar kullanmak",
+          "example_de": "Ich habe mein Datenlimit ausgeschöpft."
+        },
+        {
+          "de": "dauerhaft",
+          "article": null,
+          "tr": "kalıcı olarak",
+          "example_de": "Die Änderung gilt dauerhaft."
+        },
+        {
+          "de": "Chance steigt",
+          "article": null,
+          "tr": "şans artar",
+          "example_de": "Mit Übung steigt die Chance auf einen Sieg."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was ändert sich bei garantierten Glückstauschen dauerhaft?",
+          "options": [
+            "Sie sind nur noch mit Pokémon von 2025 möglich",
+            "Die Obergrenze steigt von 45 auf 55",
+            "Sie werden abgeschafft",
+            "Die Obergrenze sinkt auf 10"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Bis wann läuft das Neujahrsevent?",
+          "options": [
+            "29. Dezember 2026",
+            "1. Januar 2027",
+            "4. Januar 2027",
+            "10. Januar 2027"
+          ],
+          "answer_index": 2
+        }
+      ]
+    }
+  ]
+}

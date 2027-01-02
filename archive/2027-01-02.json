@@ -1,0 +1,1851 @@
+{
+  "date": "2027-01-02",
+  "level": "original",
+  "facts": [
+    {
+      "de": "Die Zahl 2027 ist eine Primzahl, sie lässt sich also nur durch 1 und durch sich selbst teilen.",
+      "tr": "2027 bir asal sayıdır; yani yalnızca 1'e ve kendisine bölünebilir.",
+      "source_url": "https://de.wikipedia.org/wiki/Primzahl"
+    },
+    {
+      "de": "Der Eiffelturm dehnt sich bei Hitze aus und kann im Sommer um bis zu etwa 15 Zentimeter höher werden.",
+      "tr": "Eyfel Kulesi sıcakta genleşir ve yazın yaklaşık 15 santimetreye kadar daha yüksek olabilir.",
+      "source_url": "https://de.wikipedia.org/wiki/Eiffelturm"
+    },
+    {
+      "de": "Das Licht der Sonne braucht im Durchschnitt etwa acht Minuten und zwanzig Sekunden bis zur Erde.",
+      "tr": "Güneş ışığının Dünya'ya ulaşması ortalama yaklaşık sekiz dakika yirmi saniye sürer.",
+      "source_url": "https://de.wikipedia.org/wiki/Sonne"
+    }
+  ],
+  "idiom": {
+    "de": "Gut Ding will Weile haben.",
+    "meaning_tr": "Güzel ve değerli şeyler zaman ister; acele edilmemeli.",
+    "literal_tr": "İyi şey, zaman (bir süre) ister.",
+    "equivalent_tr": "Sabreden derviş muradına ermiş.",
+    "example_de": "Der Umbau dauert länger als geplant, aber gut Ding will Weile haben.",
+    "example_tr": "Tadilat planlanandan uzun sürüyor ama güzel şeyler zaman ister."
+  },
+  "reading": [
+    {
+      "type": "ana",
+      "text_de": "Viele Unternehmen werben damit, dass ihre Software „lernt“ und sich immer weiter verbessert. Tatsächlich passt sich ein Programm jedoch nur innerhalb der Grenzen an, die seine Entwickler vorher festgelegt haben. Es kann Muster in großen Datenmengen erkennen, versteht aber nicht, warum diese Muster entstehen. Wer solche Systeme einsetzt, sollte ihre Ergebnisse daher als Hinweis verstehen und nicht als endgültiges Urteil.",
+      "question_de": "Welche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+      "options": [
+        "Moderne Software verbessert sich unbegrenzt, weil sie aus großen Datenmengen selbstständig lernt.",
+        "Programme erkennen zwar Muster, doch ihre Ergebnisse sollte man als Anhaltspunkt und nicht als endgültige Wahrheit betrachten.",
+        "Unternehmen übertreiben bewusst, wenn sie behaupten, dass ihre Software überhaupt etwas lernen kann.",
+        "Entwickler legen Grenzen fest, damit Software die Ursachen von Mustern niemals verstehen kann."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "Metin, yazılımın kalıpları tanıdığını ama nedenlerini anlamadığını; bu yüzden sonuçların kesin hüküm değil ipucu sayılması gerektiğini söyler (B). C şirketlerin 'bilerek' abarttığını iddia eder, metinde böyle bir suçlama yok; D ise neden-sonuç ilişkisini tersine çevirir."
+    },
+    {
+      "type": "cikarilamaz",
+      "text_de": "Die Stadtbibliothek hat ihre Öffnungszeiten am Abend verlängert, nachdem eine Umfrage gezeigt hatte, dass viele Studierende erst nach ihren Vorlesungen Zeit zum Lernen finden. Seitdem ist die Zahl der Besucher nach 18 Uhr deutlich gestiegen. Allerdings klagen einige Anwohner über mehr Lärm vor dem Eingang. Die Leitung will deshalb prüfen, ob ein zweiter Ausgang an der Rückseite des Gebäudes das Problem lösen könnte.",
+      "question_de": "Welche Aussage lässt sich aus dem Text NICHT ableiten?",
+      "options": [
+        "Die längeren Öffnungszeiten gehen auf das Ergebnis einer Befragung zurück.",
+        "Am Abend kommen inzwischen mehr Besucher in die Bibliothek als zuvor.",
+        "Die Bibliotheksleitung nimmt die Beschwerden der Anwohner zur Kenntnis.",
+        "Die Stadt hat bereits einen zweiten Ausgang gebaut, um den Lärm zu verringern."
+      ],
+      "answer_index": 3,
+      "explanation_tr": "Metinde ikinci çıkışın yalnızca 'incelenecek' olduğu yazıyor, yapıldığı yazmıyor; bu yüzden D çıkarılamaz. C en çekici çeldirici: şikâyetler üzerine inceleme yapılacağı için yönetimin şikâyeti dikkate aldığı çıkarılabilir."
+    },
+    {
+      "type": "bosluk",
+      "text_de": "Wer regelmäßig Sport treibt, schläft oft besser und fühlt sich tagsüber ausgeglichener. Manche Menschen schließen daraus, dass sie nach einem anstrengenden Tag unbedingt noch eine Stunde trainieren müssten, um gut einzuschlafen. ___ Intensives Training kurz vor dem Schlafengehen kann den Körper nämlich so stark aktivieren, dass das Einschlafen länger dauert.",
+      "question_de": "Welcher Satz passt am besten in die Lücke (___)?",
+      "options": [
+        "Dieser Schluss ist jedoch zu einfach, denn auch der Zeitpunkt des Trainings spielt eine Rolle.",
+        "Deshalb sollte man am besten nur noch am Wochenende Sport treiben, um den Schlaf zu schützen.",
+        "Das gilt allerdings nur für Menschen, die sowieso nie Probleme mit dem Einschlafen haben.",
+        "Wer gut schläft, treibt automatisch auch mehr Sport als andere Menschen."
+      ],
+      "answer_index": 0,
+      "explanation_tr": "Boşluktan sonraki cümle ('nämlich ...') bir gerekçe verir: geç saatteki yoğun antrenman uykuyu geciktirebilir. Bu yüzden öncesi, 'bu çıkarım fazla basit, zamanlama da önemli' demelidir (A). B metindeki gerekçeyle uyuşmayan aşırı bir sonuç çıkarır; C ise metinde olmayan bir sınırlama ekler."
+    },
+    {
+      "type": "anlam",
+      "text_de": "In vielen Städten wird darüber gestritten, ob Autos aus den Innenstädten verschwinden sollten. Befürworter verweisen auf saubere Luft und mehr Platz für Fußgänger. Händler fürchten dagegen, dass Kunden wegbleiben, wenn sie nicht mehr vor dem Geschäft parken dürfen. Studien aus mehreren Städten deuten allerdings darauf hin, dass Fußgänger pro Besuch zwar weniger ausgeben, dafür aber häufiger kommen. Am Ende hängt viel davon ab, ob die Innenstadt zum Verweilen einlädt und nicht nur zum Durchfahren.",
+      "question_de": "Was ist mit „zum Verweilen einlädt“ gemeint?",
+      "options": [
+        "Sie ermöglicht es, die Stadt besonders schnell zu durchqueren.",
+        "Sie bietet genügend Parkplätze für alle Kunden direkt vor den Geschäften.",
+        "Sie ist so gestaltet, dass Menschen gern dort Zeit verbringen.",
+        "Sie lädt Besucher offiziell zu kostenlosen Veranstaltungen ein."
+      ],
+      "answer_index": 2,
+      "explanation_tr": "'Zum Verweilen einladen' mecazi olarak 'insanların orada vakit geçirmek istemesi' demektir (C); 'nicht nur zum Durchfahren' ifadesi de bunu destekler. D kelimenin düz anlamına (einladen = davet etmek) takılır; B ise metindeki tüccarların kaygısını karıştırır."
+    },
+    {
+      "type": "tutum",
+      "text_de": "Das Angebot klingt verlockend: Für nur fünf Euro im Monat verspricht ein neuer Streamingdienst „unbegrenzte“ Unterhaltung. Im Kleingedruckten steht dann, dass nur ältere Filme enthalten sind und Serien nach zwei Wochen wieder verschwinden. Man muss dem Anbieter zugutehalten, dass er wenigstens nicht lügt – er sagt die Wahrheit nur sehr leise. Wer genau liest, wird also nicht betrogen, aber dennoch enttäuscht.",
+      "question_de": "Welche Haltung vertritt der Autor gegenüber dem Anbieter?",
+      "options": [
+        "Er bewundert die ehrliche und transparente Preispolitik des Anbieters.",
+        "Er kritisiert den Anbieter mit ironischem Unterton, weil wichtige Einschränkungen kaum auffallen.",
+        "Er warnt sachlich vor rechtswidrigen Praktiken des Anbieters.",
+        "Er hält das Angebot für viel zu teuer und rät deutlich vom Kauf ab."
+      ],
+      "answer_index": 1,
+      "explanation_tr": "'Er sagt die Wahrheit nur sehr leise' ironik bir eleştiridir; yazar kullanıcıların kandırılmadığını ama hayal kırıklığına uğrayacağını söyler (B). C yanlış: yazar açıkça 'betrogen wird man nicht' der, yani yasa dışı bir uygulama iddia etmez. A ise ironiyi düz övgü sanar."
+    }
+  ],
+  "items": [
+    {
+      "id": "2027-01-02-silvester-bilanz-duesseldorf",
+      "category": "nrw",
+      "title_de": "Düsseldorf: So lief die Silvesternacht",
+      "summary_de": "Die Silvesternacht ist in Düsseldorf nach Angaben der Stadt insgesamt ruhig verlaufen. Ordnungsamt, Feuerwehr, Polizei und Hilfsorganisationen arbeiteten dabei eng zusammen. In der Altstadt galt wie im Vorjahr ein Feuerwerksverbot, und die Kontrollen zeigten Wirkung: Das Ordnungsamt traf 62 Personen mit Feuerwerk an, im Jahr davor waren es noch 114. Auch die Zahl der sichergestellten Böller sank deutlich von 7.832 auf 1.981. Die Feuerwehr zählte 118 Brandeinsätze, von denen die meisten kleine Brände in Müll- und Papiercontainern betrafen. Zwei Menschen verletzten sich durch Feuerwerk, ein Jahr zuvor gab es keinen solchen Fall. Bedauerlich war, dass Rettungskräfte in drei Fällen mit Böllern und Flaschen beworfen wurden, verletzt wurde dabei aber niemand. Bei einem Kellerbrand in einem Mehrfamilienhaus erlitten drei Menschen leichte Verletzungen.",
+      "source_name": "Landeshauptstadt Düsseldorf",
+      "source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/jahreswechsel-ordnungsamt-feuerwehr-polizei-und-hilfsorganisationen-arbeiteten-eng-zusammen",
+      "glossary": [
+        {
+          "form": "Angaben",
+          "lemma": "Angabe",
+          "article": "die",
+          "tr": "bilgiler, açıklamalar"
+        },
+        {
+          "form": "verlaufen",
+          "lemma": "verlaufen",
+          "article": null,
+          "tr": "seyretmek, geçmek"
+        },
+        {
+          "form": "Ordnungsamt",
+          "lemma": "Ordnungsamt",
+          "article": "das",
+          "tr": "düzen/zabıta dairesi"
+        },
+        {
+          "form": "Hilfsorganisationen",
+          "lemma": "Hilfsorganisation",
+          "article": "die",
+          "tr": "yardım kuruluşu"
+        },
+        {
+          "form": "Feuerwerksverbot",
+          "lemma": "Feuerwerksverbot",
+          "article": "das",
+          "tr": "havai fişek yasağı"
+        },
+        {
+          "form": "Kontrollen",
+          "lemma": "Kontrolle",
+          "article": "die",
+          "tr": "denetim"
+        },
+        {
+          "form": "Wirkung",
+          "lemma": "Wirkung",
+          "article": "die",
+          "tr": "etki"
+        },
+        {
+          "form": "sichergestellten",
+          "lemma": "sicherstellen",
+          "article": null,
+          "tr": "el koymak"
+        },
+        {
+          "form": "Böller",
+          "lemma": "Böller",
+          "article": "der",
+          "tr": "kurşun/güçlü havai fişek"
+        },
+        {
+          "form": "deutlich",
+          "lemma": "deutlich",
+          "article": null,
+          "tr": "belirgin biçimde"
+        },
+        {
+          "form": "Brandeinsätze",
+          "lemma": "Brandeinsatz",
+          "article": "der",
+          "tr": "yangın müdahalesi"
+        },
+        {
+          "form": "betrafen",
+          "lemma": "betreffen",
+          "article": null,
+          "tr": "ilgilendirmek, söz konusu olmak"
+        },
+        {
+          "form": "Bedauerlich",
+          "lemma": "bedauerlich",
+          "article": null,
+          "tr": "üzücü"
+        },
+        {
+          "form": "Rettungskräfte",
+          "lemma": "Rettungskraft",
+          "article": "die",
+          "tr": "kurtarma görevlisi"
+        },
+        {
+          "form": "beworfen",
+          "lemma": "bewerfen",
+          "article": null,
+          "tr": "(bir şey) fırlatmak"
+        },
+        {
+          "form": "Kellerbrand",
+          "lemma": "Kellerbrand",
+          "article": "der",
+          "tr": "bodrum yangını"
+        },
+        {
+          "form": "Mehrfamilienhaus",
+          "lemma": "Mehrfamilienhaus",
+          "article": "das",
+          "tr": "çok daireli bina"
+        },
+        {
+          "form": "erlitten",
+          "lemma": "erleiden",
+          "article": null,
+          "tr": "(yaralanma vb.) geçirmek, yaşamak"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Wirkung zeigen",
+          "article": null,
+          "tr": "işe yaramak, etki göstermek",
+          "example_de": "Die neuen Regeln zeigen schon nach einer Woche Wirkung."
+        },
+        {
+          "de": "eng zusammenarbeiten",
+          "article": null,
+          "tr": "yakın işbirliği yapmak",
+          "example_de": "Unsere Projektgruppe arbeitet eng mit dem Labor zusammen."
+        },
+        {
+          "de": "Kontrolle",
+          "article": "die",
+          "tr": "denetim",
+          "example_de": "Am Bahnhof gab es gestern eine Kontrolle der Tickets."
+        },
+        {
+          "de": "Vorjahr",
+          "article": "das",
+          "tr": "geçen yıl",
+          "example_de": "Im Vergleich zum Vorjahr sind die Preise gestiegen."
+        },
+        {
+          "de": "verletzt werden",
+          "article": null,
+          "tr": "yaralanmak",
+          "example_de": "Bei dem Unfall wurde zum Glück niemand verletzt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was galt in der Düsseldorfer Altstadt?",
+          "options": [
+            "Ein Feuerwerksverbot",
+            "Eine Sperrstunde",
+            "Ein Alkoholverbot"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „sichergestellt“ in diesem Text?",
+          "options": [
+            "Die Böller wurden abgesagt.",
+            "Die Böller wurden verschenkt.",
+            "Die Polizei hat die Böller beschlagnahmt.",
+            "Die Böller wurden gekauft."
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-e-bus-hub-moenchengladbach",
+      "category": "nrw",
+      "title_de": "50 Millionen Euro für neuen E-Bus-Betriebshof am Niederrhein",
+      "summary_de": "Das Land Nordrhein-Westfalen unterstützt den Bau eines gemeinsamen Busbetriebshofs für Mönchengladbach und Viersen mit 50 Millionen Euro. Das Geld stammt aus dem Förderprogramm für den Strukturwandel im Rheinischen Revier. Auf dem Gelände der ehemaligen Niederrheinkaserne sollen überdachte Abstell- und Ladeplätze für bis zu 260 Elektrobusse entstehen. Betrieben wird der Hof von den beiden Verkehrsunternehmen NEW mobil und aktiv. Geplant sind außerdem eine Werkstatt, ein Verwaltungsgebäude und ein Parkhaus. Laut einer Schätzung vom März 2026 kostet das Vorhaben insgesamt rund 285 Millionen Euro. Geladen werden soll am neuen Standort voraussichtlich ab Ende 2028, bis dahin bleiben die alten Betriebshöfe in Betrieb. Bis 2030 wollen die Unternehmen ihre gesamte Busflotte auf Batterieantrieb umstellen. Etwa ein Fünftel der Fläche soll als Lebensraum für Tiere und Pflanzen erhalten bleiben.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/29/nrw-foerdert-e-bus-betriebshof-new/",
+      "glossary": [
+        {
+          "form": "unterstützt",
+          "lemma": "unterstützen",
+          "article": null,
+          "tr": "desteklemek"
+        },
+        {
+          "form": "Busbetriebshofs",
+          "lemma": "Busbetriebshof",
+          "article": "der",
+          "tr": "(otobüs) işletme tesisi/garajı"
+        },
+        {
+          "form": "Strukturwandel",
+          "lemma": "Strukturwandel",
+          "article": "der",
+          "tr": "yapısal dönüşüm"
+        },
+        {
+          "form": "Gelände",
+          "lemma": "Gelände",
+          "article": "das",
+          "tr": "arazi, alan"
+        },
+        {
+          "form": "ehemaligen",
+          "lemma": "ehemalig",
+          "article": null,
+          "tr": "eski, önceki"
+        },
+        {
+          "form": "überdachte",
+          "lemma": "überdacht",
+          "article": null,
+          "tr": "üstü kapalı"
+        },
+        {
+          "form": "Abstell-",
+          "lemma": "Abstellplatz",
+          "article": "der",
+          "tr": "park/bırakma yeri"
+        },
+        {
+          "form": "Ladeplätze",
+          "lemma": "Ladeplatz",
+          "article": "der",
+          "tr": "şarj yeri"
+        },
+        {
+          "form": "Verkehrsunternehmen",
+          "lemma": "Verkehrsunternehmen",
+          "article": "das",
+          "tr": "ulaşım şirketi"
+        },
+        {
+          "form": "Werkstatt",
+          "lemma": "Werkstatt",
+          "article": "die",
+          "tr": "atölye, servis"
+        },
+        {
+          "form": "Verwaltungsgebäude",
+          "lemma": "Verwaltungsgebäude",
+          "article": "das",
+          "tr": "idari bina"
+        },
+        {
+          "form": "Schätzung",
+          "lemma": "Schätzung",
+          "article": "die",
+          "tr": "tahmin"
+        },
+        {
+          "form": "Vorhaben",
+          "lemma": "Vorhaben",
+          "article": "das",
+          "tr": "proje, plan"
+        },
+        {
+          "form": "voraussichtlich",
+          "lemma": "voraussichtlich",
+          "article": null,
+          "tr": "büyük olasılıkla"
+        },
+        {
+          "form": "Busflotte",
+          "lemma": "Busflotte",
+          "article": "die",
+          "tr": "otobüs filosu"
+        },
+        {
+          "form": "Batterieantrieb",
+          "lemma": "Batterieantrieb",
+          "article": "der",
+          "tr": "bataryalı tahrik"
+        },
+        {
+          "form": "umstellen",
+          "lemma": "umstellen",
+          "article": null,
+          "tr": "(sisteme) geçirmek"
+        },
+        {
+          "form": "Lebensraum",
+          "lemma": "Lebensraum",
+          "article": "der",
+          "tr": "yaşam alanı"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "Strukturwandel",
+          "article": "der",
+          "tr": "yapısal dönüşüm",
+          "example_de": "Der Strukturwandel im Rheinland betrifft viele Arbeitsplätze."
+        },
+        {
+          "de": "Ende 2028",
+          "article": null,
+          "tr": "2028 sonunda",
+          "example_de": "Ende 2028 soll die Strecke fertig sein."
+        },
+        {
+          "de": "auf Batterieantrieb umstellen",
+          "article": null,
+          "tr": "bataryalı tahrike geçmek",
+          "example_de": "Die Stadt will ihre Müllwagen auf Batterieantrieb umstellen."
+        },
+        {
+          "de": "Fläche",
+          "article": "die",
+          "tr": "alan, yüzey",
+          "example_de": "Die Fläche hinter dem Haus ist für einen Garten geplant."
+        },
+        {
+          "de": "bis zu",
+          "article": null,
+          "tr": "en fazla, kadar",
+          "example_de": "In der Halle ist Platz für bis zu 200 Fahrzeuge."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Für wie viele Elektrobusse sollen Platz und Ladetechnik entstehen?",
+          "options": [
+            "für etwa 60",
+            "für bis zu 260",
+            "für genau 105"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Wann soll am neuen Standort voraussichtlich geladen werden können?",
+          "options": [
+            "erst 2035",
+            "im Sommer 2029",
+            "schon im Frühjahr 2027",
+            "Ende 2028"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-solar-ueberholt-kohle",
+      "category": "de",
+      "title_de": "Solarstrom überholt 2026 erstmals die Kohle",
+      "summary_de": "Erstmals hat Solarstrom in Deutschland in einem Kalenderjahr mehr Energie geliefert als alle Kohlekraftwerke zusammen. Das zeigt die Jahresauswertung des Fraunhofer-Instituts ISE für 2026. Die Photovoltaik kam auf rund 102 Terawattstunden, Braun- und Steinkohle zusammen auf etwa 101,6. Der Vorsprung ist also nur knapp, und ein Teil des Solarstroms wird direkt vor Ort verbraucht, ohne ins Netz zu gehen. Die größte Einzelquelle blieb die Windenergie mit etwa 144 Terawattstunden. Erneuerbare Energien deckten rund 60,6 Prozent des gesamten Stromverbrauchs ab. Die Wasserkraft erreichte wegen geringer Niederschläge einen Negativrekord. Der Börsenstrompreis lag im Schnitt bei 126 Euro pro Megawattstunde und damit knapp 46 Prozent über dem Vorjahr, was das Institut vor allem mit dem teuren Erdgas begründet. Die Ausbauziele beim Wind wurden verfehlt, weshalb Fachleute mehr Windräder und Batteriespeicher fordern.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html",
+      "glossary": [
+        {
+          "form": "Kalenderjahr",
+          "lemma": "Kalenderjahr",
+          "article": "das",
+          "tr": "takvim yılı"
+        },
+        {
+          "form": "geliefert",
+          "lemma": "liefern",
+          "article": null,
+          "tr": "sağlamak, teslim etmek"
+        },
+        {
+          "form": "Kohlekraftwerke",
+          "lemma": "Kohlekraftwerk",
+          "article": "das",
+          "tr": "kömür santrali"
+        },
+        {
+          "form": "Jahresauswertung",
+          "lemma": "Jahresauswertung",
+          "article": "die",
+          "tr": "yıllık değerlendirme"
+        },
+        {
+          "form": "Vorsprung",
+          "lemma": "Vorsprung",
+          "article": "der",
+          "tr": "fark, öndelik"
+        },
+        {
+          "form": "knapp",
+          "lemma": "knapp",
+          "article": null,
+          "tr": "dar farkla, az"
+        },
+        {
+          "form": "verbraucht",
+          "lemma": "verbrauchen",
+          "article": null,
+          "tr": "tüketmek"
+        },
+        {
+          "form": "Einzelquelle",
+          "lemma": "Einzelquelle",
+          "article": "die",
+          "tr": "tek kaynak"
+        },
+        {
+          "form": "Erneuerbare",
+          "lemma": "erneuerbar",
+          "article": null,
+          "tr": "yenilenebilir"
+        },
+        {
+          "form": "deckten",
+          "lemma": "decken",
+          "article": null,
+          "tr": "karşılamak"
+        },
+        {
+          "form": "Stromverbrauchs",
+          "lemma": "Stromverbrauch",
+          "article": "der",
+          "tr": "elektrik tüketimi"
+        },
+        {
+          "form": "Wasserkraft",
+          "lemma": "Wasserkraft",
+          "article": "die",
+          "tr": "hidroelektrik gücü"
+        },
+        {
+          "form": "Niederschläge",
+          "lemma": "Niederschlag",
+          "article": "der",
+          "tr": "yağış"
+        },
+        {
+          "form": "Negativrekord",
+          "lemma": "Negativrekord",
+          "article": "der",
+          "tr": "olumsuz rekor"
+        },
+        {
+          "form": "Börsenstrompreis",
+          "lemma": "Börsenstrompreis",
+          "article": "der",
+          "tr": "borsa elektrik fiyatı"
+        },
+        {
+          "form": "begründet",
+          "lemma": "begründen",
+          "article": null,
+          "tr": "gerekçelendirmek"
+        },
+        {
+          "form": "Ausbauziele",
+          "lemma": "Ausbauziel",
+          "article": "das",
+          "tr": "genişletme hedefi"
+        },
+        {
+          "form": "verfehlt",
+          "lemma": "verfehlen",
+          "article": null,
+          "tr": "kaçırmak, tutturamamak"
+        },
+        {
+          "form": "Batteriespeicher",
+          "lemma": "Batteriespeicher",
+          "article": "der",
+          "tr": "batarya depolama"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "knapp vorne liegen",
+          "article": null,
+          "tr": "az farkla önde olmak",
+          "example_de": "Unser Team liegt knapp vorne."
+        },
+        {
+          "de": "Ziel verfehlen",
+          "article": null,
+          "tr": "hedefi tutturamamak",
+          "example_de": "Die Stadt hat ihr Klimaziel verfehlt."
+        },
+        {
+          "de": "erneuerbare Energie",
+          "article": "die",
+          "tr": "yenilenebilir enerji",
+          "example_de": "Erneuerbare Energie wird immer wichtiger."
+        },
+        {
+          "de": "im Schnitt",
+          "article": null,
+          "tr": "ortalama olarak",
+          "example_de": "Im Schnitt brauche ich 20 Minuten zur Uni."
+        },
+        {
+          "de": "ein Teil davon",
+          "article": null,
+          "tr": "bunun bir kısmı",
+          "example_de": "Ein Teil davon wird später bezahlt."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Welche Energiequelle blieb 2026 die größte Einzelquelle?",
+          "options": [
+            "Windenergie",
+            "Photovoltaik",
+            "Braunkohle"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „knapp“ im Satz „Der Vorsprung ist nur knapp“?",
+          "options": [
+            "sehr groß",
+            "sehr klein",
+            "nicht vorhanden",
+            "unbekannt"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-griechenland-social-media-verbot",
+      "category": "de",
+      "title_de": "Griechenland führt Social-Media-Mindestalter ein",
+      "summary_de": "Griechenland hat als erstes Land der EU ein Mindestalter für soziale Netzwerke eingeführt. Seit Jahresbeginn dürfen Kinder und Jugendliche unter 15 Jahren keine Konten bei Diensten wie Instagram, TikTok oder Facebook mehr haben. Die Regierung will damit Mobbing und Abhängigkeit bekämpfen. Umsetzen müssen die Regel die Plattformen selbst, und die bloße Angabe eines Geburtsdatums reicht dafür nicht aus, das Alter muss technisch überprüft werden. Alle 15 Tage sollen die Betreiber melden, wie viele Profile sie gelöscht haben. Bei Verstößen drohen hohe Geldstrafen, Kinder und Eltern werden jedoch nicht bestraft. Bürger können aktive Kinderkonten über ein Onlineportal melden. Schwierig könnte die Durchsetzung werden, weil viele Konzerne ihren EU-Sitz in Irland haben. Australien hatte bereits vor gut einem Jahr eine ähnliche Regel eingeführt.",
+      "source_name": "t3n",
+      "source_url": "https://t3n.de/news/social-media-verbot-griechenland-fuehrt-als-erstes-land-der-eu-ein-mindestalter-fuer-instagram-und-co-ein-1780319/",
+      "glossary": [
+        {
+          "form": "Mindestalter",
+          "lemma": "Mindestalter",
+          "article": "das",
+          "tr": "asgari yaş"
+        },
+        {
+          "form": "Jahresbeginn",
+          "lemma": "Jahresbeginn",
+          "article": "der",
+          "tr": "yılbaşı"
+        },
+        {
+          "form": "Jugendliche",
+          "lemma": "Jugendliche",
+          "article": "der",
+          "tr": "genç"
+        },
+        {
+          "form": "Konten",
+          "lemma": "Konto",
+          "article": "das",
+          "tr": "hesap"
+        },
+        {
+          "form": "Abhängigkeit",
+          "lemma": "Abhängigkeit",
+          "article": "die",
+          "tr": "bağımlılık"
+        },
+        {
+          "form": "bekämpfen",
+          "lemma": "bekämpfen",
+          "article": null,
+          "tr": "mücadele etmek"
+        },
+        {
+          "form": "Umsetzen",
+          "lemma": "umsetzen",
+          "article": null,
+          "tr": "uygulamaya koymak"
+        },
+        {
+          "form": "bloße",
+          "lemma": "bloß",
+          "article": null,
+          "tr": "salt, sadece"
+        },
+        {
+          "form": "reicht",
+          "lemma": "reichen",
+          "article": null,
+          "tr": "yetmek"
+        },
+        {
+          "form": "überprüft",
+          "lemma": "überprüfen",
+          "article": null,
+          "tr": "kontrol etmek, doğrulamak"
+        },
+        {
+          "form": "Betreiber",
+          "lemma": "Betreiber",
+          "article": "der",
+          "tr": "işletmeci"
+        },
+        {
+          "form": "gelöscht",
+          "lemma": "löschen",
+          "article": null,
+          "tr": "silmek"
+        },
+        {
+          "form": "Verstößen",
+          "lemma": "Verstoß",
+          "article": "der",
+          "tr": "ihlal"
+        },
+        {
+          "form": "drohen",
+          "lemma": "drohen",
+          "article": null,
+          "tr": "tehdit etmek, söz konusu olmak"
+        },
+        {
+          "form": "Geldstrafen",
+          "lemma": "Geldstrafe",
+          "article": "die",
+          "tr": "para cezası"
+        },
+        {
+          "form": "Durchsetzung",
+          "lemma": "Durchsetzung",
+          "article": "die",
+          "tr": "(kuralı) uygulatma"
+        },
+        {
+          "form": "Konzerne",
+          "lemma": "Konzern",
+          "article": "der",
+          "tr": "büyük şirket grubu"
+        },
+        {
+          "form": "ähnliche",
+          "lemma": "ähnlich",
+          "article": null,
+          "tr": "benzer"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "ein Mindestalter einführen",
+          "article": null,
+          "tr": "asgari yaş getirmek",
+          "example_de": "Viele Länder wollen ein Mindestalter für soziale Medien einführen."
+        },
+        {
+          "de": "Verstoß",
+          "article": "der",
+          "tr": "ihlal",
+          "example_de": "Ein Verstoß gegen die Regel kostet Geld."
+        },
+        {
+          "de": "melden",
+          "article": null,
+          "tr": "bildirmek, haber vermek",
+          "example_de": "Bitte melden Sie Schäden sofort."
+        },
+        {
+          "de": "reicht nicht aus",
+          "article": null,
+          "tr": "yetmez",
+          "example_de": "Eine Unterschrift reicht nicht aus."
+        },
+        {
+          "de": "Strafe drohen",
+          "article": null,
+          "tr": "ceza tehdidi olmak",
+          "example_de": "Bei Verspätung droht eine Strafe."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Ab welchem Alter dürfen Jugendliche in Griechenland Konten haben?",
+          "options": [
+            "ab 18",
+            "ab 13",
+            "ab 15",
+            "ab 16"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Wer muss die Regel laut Text umsetzen?",
+          "options": [
+            "die Plattformen",
+            "die Polizei",
+            "die Eltern",
+            "die Schulen"
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-demenz-juengere-generationen",
+      "category": "health",
+      "title_de": "Studie: Jüngere Generationen sind geistig fitter im Alter",
+      "summary_de": "Menschen in Industrieländern erreichen das hohe Alter heute mit besseren geistigen Fähigkeiten als frühere Generationen. Darauf deutet eine Studie hin, die in der Fachzeitschrift Nature Medicine erschienen ist und von Forschenden der Universität Oslo stammt. Außerdem lässt die Denkleistung nach dem Erreichen dieses Alters offenbar langsamer nach. Die Autoren sprechen von einer „doppelten Dividende“. Sie könnte erklären, warum in anderen Untersuchungen das Demenzrisiko pro Person gesunken ist. Eine frühere Berechnung schätzte, dass das individuelle Risiko pro Jahrzehnt um etwa 13 Prozent abnimmt. Trotzdem wird die Zahl der Erkrankten voraussichtlich steigen, weil die Bevölkerung immer älter wird. Das ist kein Widerspruch, denn ein geringeres Risiko pro Person kann durch mehr ältere Menschen überdeckt werden. Es handelt sich um statistische Zusammenhänge, die nichts über den Einzelfall aussagen.",
+      "source_name": "Deutsches Ärzteblatt",
+      "source_url": "https://www.aerzteblatt.de/news/jungere-generationen-sind-besser-vor-demenzen-geschutzt-7a07daf3-ef7e-4b41-9b5c-27840211b40d",
+      "glossary": [
+        {
+          "form": "Industrieländern",
+          "lemma": "Industrieland",
+          "article": "das",
+          "tr": "sanayileşmiş ülke"
+        },
+        {
+          "form": "Fähigkeiten",
+          "lemma": "Fähigkeit",
+          "article": "die",
+          "tr": "yetenek, beceri"
+        },
+        {
+          "form": "Generationen",
+          "lemma": "Generation",
+          "article": "die",
+          "tr": "nesil"
+        },
+        {
+          "form": "deutet",
+          "lemma": "deuten",
+          "article": null,
+          "tr": "işaret etmek"
+        },
+        {
+          "form": "Fachzeitschrift",
+          "lemma": "Fachzeitschrift",
+          "article": "die",
+          "tr": "uzman dergisi"
+        },
+        {
+          "form": "Forschenden",
+          "lemma": "Forschende",
+          "article": "der",
+          "tr": "araştırmacı"
+        },
+        {
+          "form": "Denkleistung",
+          "lemma": "Denkleistung",
+          "article": "die",
+          "tr": "bilişsel performans"
+        },
+        {
+          "form": "lässt",
+          "lemma": "nachlassen",
+          "article": null,
+          "tr": "azalmak, zayıflamak"
+        },
+        {
+          "form": "offenbar",
+          "lemma": "offenbar",
+          "article": null,
+          "tr": "anlaşılan, görünüşe göre"
+        },
+        {
+          "form": "Dividende",
+          "lemma": "Dividende",
+          "article": "die",
+          "tr": "kâr payı, (burada) çifte kazanç"
+        },
+        {
+          "form": "Demenzrisiko",
+          "lemma": "Demenzrisiko",
+          "article": "das",
+          "tr": "bunama riski"
+        },
+        {
+          "form": "individuelle",
+          "lemma": "individuell",
+          "article": null,
+          "tr": "bireysel"
+        },
+        {
+          "form": "Jahrzehnt",
+          "lemma": "Jahrzehnt",
+          "article": "das",
+          "tr": "on yıl"
+        },
+        {
+          "form": "abnimmt",
+          "lemma": "abnehmen",
+          "article": null,
+          "tr": "azalmak"
+        },
+        {
+          "form": "Erkrankten",
+          "lemma": "Erkrankte",
+          "article": "der",
+          "tr": "hasta kişi"
+        },
+        {
+          "form": "voraussichtlich",
+          "lemma": "voraussichtlich",
+          "article": null,
+          "tr": "büyük olasılıkla"
+        },
+        {
+          "form": "Bevölkerung",
+          "lemma": "Bevölkerung",
+          "article": "die",
+          "tr": "nüfus"
+        },
+        {
+          "form": "Widerspruch",
+          "lemma": "Widerspruch",
+          "article": "der",
+          "tr": "çelişki"
+        },
+        {
+          "form": "überdeckt",
+          "lemma": "überdecken",
+          "article": null,
+          "tr": "(etkisini) örtmek, bastırmak"
+        },
+        {
+          "form": "Zusammenhänge",
+          "lemma": "Zusammenhang",
+          "article": "der",
+          "tr": "ilişki, bağlantı"
+        },
+        {
+          "form": "Einzelfall",
+          "lemma": "Einzelfall",
+          "article": "der",
+          "tr": "tek tek vaka"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "nachlassen",
+          "article": null,
+          "tr": "azalmak, zayıflamak",
+          "example_de": "Mit der Zeit lässt die Konzentration nach."
+        },
+        {
+          "de": "Zusammenhang",
+          "article": "der",
+          "tr": "ilişki, bağlantı",
+          "example_de": "Es gibt einen Zusammenhang zwischen Schlaf und Stimmung."
+        },
+        {
+          "de": "auf etwas hindeuten",
+          "article": null,
+          "tr": "bir şeye işaret etmek",
+          "example_de": "Die Zahlen deuten auf einen Trend hin."
+        },
+        {
+          "de": "Risiko",
+          "article": "das",
+          "tr": "risk",
+          "example_de": "Das Risiko ist bei jungen Menschen geringer."
+        },
+        {
+          "de": "kein Widerspruch",
+          "article": null,
+          "tr": "çelişki değil",
+          "example_de": "Das ist kein Widerspruch, sondern eine Ergänzung."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was sagt die Studie über heutige ältere Menschen in Industrieländern?",
+          "options": [
+            "Sie haben bessere geistige Fähigkeiten als frühere Generationen.",
+            "Sie erkranken alle an Demenz.",
+            "Sie schlafen weniger als früher."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Warum kann die Zahl der Erkrankten steigen, obwohl das Risiko sinkt?",
+          "options": [
+            "Weil die Tests schlechter werden",
+            "Weil es mehr ältere Menschen gibt",
+            "Weil die Studie falsch ist",
+            "Weil weniger Ärzte arbeiten"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-optimus-3-fussball",
+      "category": "tech",
+      "title_de": "Tesla zeigt Optimus 3 beim Fußballspielen",
+      "summary_de": "Tesla hat neue Videos seines humanoiden Roboters Optimus der dritten Generation veröffentlicht, in denen er Fußball spielt. Zwei Roboter passen sich den Ball zu, dribbeln, gehen in Zweikämpfe und schießen aufs Tor. Laut Tesla handeln sie selbstständig und nutzen nur ihre eingebauten Kameras und Sensoren. Mehrmals treten die Maschinen auf den Ball, verlieren aber nicht das Gleichgewicht. Ein Ingenieur erklärt in einem zweiten Video, dass der Sport vor allem zeigen soll, wie schnell der Roboter laufen kann. Der Autor bei heise findet die Bewegungen deutlich flüssiger als vor einigen Jahren, bis zum Niveau von Bundesligaprofis sei es aber noch ein weiter Weg. Kritisch bleibt, dass Tesla beim Zeitplan schon früher zurückstecken musste und Roboter bei einer Präsentation ferngesteuert waren. Die Massenproduktion mit 20.000 Stück pro Woche liegt laut Tesla noch mindestens ein Jahr in der Zukunft.",
+      "source_name": "heise online",
+      "source_url": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html",
+      "glossary": [
+        {
+          "form": "humanoiden",
+          "lemma": "humanoid",
+          "article": null,
+          "tr": "insansı"
+        },
+        {
+          "form": "Generation",
+          "lemma": "Generation",
+          "article": "die",
+          "tr": "nesil"
+        },
+        {
+          "form": "veröffentlicht",
+          "lemma": "veröffentlichen",
+          "article": null,
+          "tr": "yayımlamak"
+        },
+        {
+          "form": "dribbeln",
+          "lemma": "dribbeln",
+          "article": null,
+          "tr": "dripling yapmak"
+        },
+        {
+          "form": "Zweikämpfe",
+          "lemma": "Zweikampf",
+          "article": "der",
+          "tr": "ikili mücadele"
+        },
+        {
+          "form": "selbstständig",
+          "lemma": "selbstständig",
+          "article": null,
+          "tr": "bağımsız, kendi başına"
+        },
+        {
+          "form": "eingebauten",
+          "lemma": "eingebaut",
+          "article": null,
+          "tr": "dahili"
+        },
+        {
+          "form": "Gleichgewicht",
+          "lemma": "Gleichgewicht",
+          "article": "das",
+          "tr": "denge"
+        },
+        {
+          "form": "Ingenieur",
+          "lemma": "Ingenieur",
+          "article": "der",
+          "tr": "mühendis"
+        },
+        {
+          "form": "flüssiger",
+          "lemma": "flüssig",
+          "article": null,
+          "tr": "akıcı"
+        },
+        {
+          "form": "Niveau",
+          "lemma": "Niveau",
+          "article": "das",
+          "tr": "seviye"
+        },
+        {
+          "form": "Kritisch",
+          "lemma": "kritisch",
+          "article": null,
+          "tr": "eleştirel, sorunlu"
+        },
+        {
+          "form": "Zeitplan",
+          "lemma": "Zeitplan",
+          "article": "der",
+          "tr": "zaman çizelgesi"
+        },
+        {
+          "form": "zurückstecken",
+          "lemma": "zurückstecken",
+          "article": null,
+          "tr": "geri adım atmak, taviz vermek"
+        },
+        {
+          "form": "ferngesteuert",
+          "lemma": "ferngesteuert",
+          "article": null,
+          "tr": "uzaktan kumandalı"
+        },
+        {
+          "form": "Präsentation",
+          "lemma": "Präsentation",
+          "article": "die",
+          "tr": "sunum"
+        },
+        {
+          "form": "Massenproduktion",
+          "lemma": "Massenproduktion",
+          "article": "die",
+          "tr": "seri üretim"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "das Gleichgewicht verlieren",
+          "article": null,
+          "tr": "dengeyi kaybetmek",
+          "example_de": "Auf dem glatten Boden habe ich fast das Gleichgewicht verloren."
+        },
+        {
+          "de": "ferngesteuert sein",
+          "article": null,
+          "tr": "uzaktan yönetilmek",
+          "example_de": "Die Drohne ist ferngesteuert."
+        },
+        {
+          "de": "noch ein weiter Weg",
+          "article": null,
+          "tr": "daha uzun bir yol",
+          "example_de": "Bis zum Studienabschluss ist es noch ein weiter Weg."
+        },
+        {
+          "de": "Niveau",
+          "article": "das",
+          "tr": "seviye",
+          "example_de": "Das Niveau des Kurses ist ziemlich hoch."
+        },
+        {
+          "de": "laut",
+          "article": null,
+          "tr": "…e göre",
+          "example_de": "Laut Wetterbericht regnet es morgen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wie handeln die Roboter laut Tesla in den Videos?",
+          "options": [
+            "Sie handeln selbstständig mit Kameras und Sensoren.",
+            "Sie folgen festen Bahnen am Boden.",
+            "Sie werden ferngesteuert."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was kritisiert der Autor?",
+          "options": [
+            "Die Roboter sind zu teuer.",
+            "Die Roboter sind zu langsam geworden.",
+            "Tesla musste früher schon beim Zeitplan zurückstecken.",
+            "Die Videos sind zu kurz."
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-vw-id-up-name",
+      "category": "tech",
+      "title_de": "VW bestätigt: Der E-Kleinwagen heißt ID. Up",
+      "summary_de": "Volkswagen hat bestätigt, wie sein künftiger Einstiegs-Stromer heißen wird: ID. Up. Der Name knüpft an den früheren Kleinwagen Up an, der zwischen 2010 und 2025 rund 1,2 Millionen Mal verkauft wurde. Die Serienversion der Studie ID. EVERY1 soll Anfang Januar 2027 ihre Premiere feiern und im vierten Quartal auf den Markt kommen. Gebaut wird das Auto im portugiesischen Werk Palmela. Die Studie, die VW im März 2025 zeigte, hat 70 Kilowatt Leistung, schafft bis zu 130 km/h und soll mindestens 250 Kilometer weit kommen. Der Einstiegspreis lag bei der Studie bei rund 20.000 Euro. Wie viel davon in die Serie übernommen wird, hat VW noch nicht gesagt. Mit dem Namen folgt der Konzern seiner Strategie, bekannte Modellnamen auch im elektrischen Programm zu verwenden, etwa beim ID. Polo.",
+      "source_name": "electrive.net",
+      "source_url": "https://www.electrive.net/2026/12/29/volkswagen-bestaetigt-namen-elektrischer-kleinwagen-kommt-als-id-up/",
+      "glossary": [
+        {
+          "form": "bestätigt",
+          "lemma": "bestätigen",
+          "article": null,
+          "tr": "onaylamak"
+        },
+        {
+          "form": "künftiger",
+          "lemma": "künftig",
+          "article": null,
+          "tr": "gelecekteki"
+        },
+        {
+          "form": "Einstiegs-Stromer",
+          "lemma": "Einstiegs-Stromer",
+          "article": "der",
+          "tr": "giriş seviyesi elektrikli araç"
+        },
+        {
+          "form": "knüpft",
+          "lemma": "anknüpfen",
+          "article": null,
+          "tr": "bağlantı kurmak, devam ettirmek"
+        },
+        {
+          "form": "Kleinwagen",
+          "lemma": "Kleinwagen",
+          "article": "der",
+          "tr": "küçük otomobil"
+        },
+        {
+          "form": "Serienversion",
+          "lemma": "Serienversion",
+          "article": "die",
+          "tr": "seri üretim versiyonu"
+        },
+        {
+          "form": "Studie",
+          "lemma": "Studie",
+          "article": "die",
+          "tr": "konsept araç (burada)"
+        },
+        {
+          "form": "Premiere",
+          "lemma": "Premiere",
+          "article": "die",
+          "tr": "prömiyer, ilk gösterim"
+        },
+        {
+          "form": "Quartal",
+          "lemma": "Quartal",
+          "article": "das",
+          "tr": "çeyrek yıl"
+        },
+        {
+          "form": "Gebaut",
+          "lemma": "bauen",
+          "article": null,
+          "tr": "inşa etmek, üretmek"
+        },
+        {
+          "form": "Werk",
+          "lemma": "Werk",
+          "article": "das",
+          "tr": "fabrika"
+        },
+        {
+          "form": "Leistung",
+          "lemma": "Leistung",
+          "article": "die",
+          "tr": "güç"
+        },
+        {
+          "form": "schafft",
+          "lemma": "schaffen",
+          "article": null,
+          "tr": "başarmak, ulaşmak"
+        },
+        {
+          "form": "Einstiegspreis",
+          "lemma": "Einstiegspreis",
+          "article": "der",
+          "tr": "başlangıç fiyatı"
+        },
+        {
+          "form": "übernommen",
+          "lemma": "übernehmen",
+          "article": null,
+          "tr": "devralmak, aktarmak"
+        },
+        {
+          "form": "Strategie",
+          "lemma": "Strategie",
+          "article": "die",
+          "tr": "strateji"
+        },
+        {
+          "form": "Modellnamen",
+          "lemma": "Modellname",
+          "article": "der",
+          "tr": "model adı"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "auf den Markt kommen",
+          "article": null,
+          "tr": "piyasaya çıkmak",
+          "example_de": "Das neue Modell kommt im Herbst auf den Markt."
+        },
+        {
+          "de": "an etwas anknüpfen",
+          "article": null,
+          "tr": "bir şeyin devamı olmak",
+          "example_de": "Das Projekt knüpft an frühere Ideen an."
+        },
+        {
+          "de": "Premiere feiern",
+          "article": null,
+          "tr": "prömiyer yapmak",
+          "example_de": "Der Film feiert nächste Woche Premiere."
+        },
+        {
+          "de": "Einstiegspreis",
+          "article": "der",
+          "tr": "giriş fiyatı",
+          "example_de": "Der Einstiegspreis liegt bei 500 Euro."
+        },
+        {
+          "de": "bis zu",
+          "article": null,
+          "tr": "en fazla",
+          "example_de": "Der Akku hält bis zu zwei Tage."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wo soll der ID. Up gebaut werden?",
+          "options": [
+            "in Zwickau",
+            "in Palmela in Portugal",
+            "in Wolfsburg"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question_de": "Was ist mit „Studie“ im Text gemeint?",
+          "options": [
+            "ein Uni-Fach",
+            "eine Testfahrt",
+            "eine wissenschaftliche Umfrage",
+            "ein Konzeptfahrzeug"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-steam-meistgespielt-2026",
+      "category": "gaming",
+      "title_de": "Steam-Jahresrückblick: Die meistgespielten Spiele 2026",
+      "summary_de": "Valve hat seine Jahresrückblicke für Steam veröffentlicht und nennt darin die meistgespielten Spiele des Jahres 2026. Zwölf Titel stehen in der höchsten Stufe, die Reihenfolge und konkrete Spielerzahlen gibt Valve aber nicht bekannt. Dabei sind langjährige Dauerbrenner wie Counter-Strike 2, Dota 2, Apex Legends, Terraria und Stardew Valley. Nur ein einziges Spiel ist wirklich neu: Meccha Chameleon, ein Mehrspieler-Versteckspiel, in dem die Figuren sich farblich an die Umgebung anpassen. Laut dem Entwickler wurde es im Geschäftsjahr über 22 Millionen Mal verkauft. Palworld zählt nur bedingt als Neuheit, weil es schon seit 2024 im Early Access spielbar war. Bei den umsatzstärksten Spielen tauchen dagegen mehrere neue Titel auf, etwa Forza Horizon 6, Resident Evil Requiem und Subnautica 2. Valves eigener Jahresbericht zeigt zudem, dass nur rund zehn Prozent der Spielzeit auf neue Spiele entfielen.",
+      "source_name": "PC Games",
+      "source_url": "https://www.pcgames.de/Steam-Software-69900/News/Meistgespielten-spiele-2026-1563623/",
+      "glossary": [
+        {
+          "form": "Jahresrückblicke",
+          "lemma": "Jahresrückblick",
+          "article": "der",
+          "tr": "yıllık özet/geri bakış"
+        },
+        {
+          "form": "Titel",
+          "lemma": "Titel",
+          "article": "der",
+          "tr": "oyun/eser adı"
+        },
+        {
+          "form": "Stufe",
+          "lemma": "Stufe",
+          "article": "die",
+          "tr": "kademe"
+        },
+        {
+          "form": "Reihenfolge",
+          "lemma": "Reihenfolge",
+          "article": "die",
+          "tr": "sıralama"
+        },
+        {
+          "form": "konkrete",
+          "lemma": "konkret",
+          "article": null,
+          "tr": "somut"
+        },
+        {
+          "form": "bekannt",
+          "lemma": "bekanntgeben",
+          "article": null,
+          "tr": "duyurmak, açıklamak"
+        },
+        {
+          "form": "langjährige",
+          "lemma": "langjährig",
+          "article": null,
+          "tr": "uzun yıllara dayanan"
+        },
+        {
+          "form": "Dauerbrenner",
+          "lemma": "Dauerbrenner",
+          "article": "der",
+          "tr": "sürekli popüler olan şey"
+        },
+        {
+          "form": "Mehrspieler-Versteckspiel",
+          "lemma": "Mehrspieler-Versteckspiel",
+          "article": "das",
+          "tr": "çok oyunculu saklambaç oyunu"
+        },
+        {
+          "form": "anpassen",
+          "lemma": "anpassen",
+          "article": null,
+          "tr": "uyum sağlamak"
+        },
+        {
+          "form": "Umgebung",
+          "lemma": "Umgebung",
+          "article": "die",
+          "tr": "çevre"
+        },
+        {
+          "form": "Geschäftsjahr",
+          "lemma": "Geschäftsjahr",
+          "article": "das",
+          "tr": "mali yıl"
+        },
+        {
+          "form": "bedingt",
+          "lemma": "bedingt",
+          "article": null,
+          "tr": "kısmen, şartlı"
+        },
+        {
+          "form": "Neuheit",
+          "lemma": "Neuheit",
+          "article": "die",
+          "tr": "yenilik"
+        },
+        {
+          "form": "umsatzstärksten",
+          "lemma": "umsatzstark",
+          "article": null,
+          "tr": "en yüksek cirolu"
+        },
+        {
+          "form": "tauchen",
+          "lemma": "auftauchen",
+          "article": null,
+          "tr": "ortaya çıkmak"
+        },
+        {
+          "form": "Jahresbericht",
+          "lemma": "Jahresbericht",
+          "article": "der",
+          "tr": "yıllık rapor"
+        },
+        {
+          "form": "zudem",
+          "lemma": "zudem",
+          "article": null,
+          "tr": "ayrıca"
+        },
+        {
+          "form": "entfielen",
+          "lemma": "entfallen",
+          "article": null,
+          "tr": "(bir paya) düşmek"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "bedingt",
+          "article": null,
+          "tr": "kısmen",
+          "example_de": "Das Spiel ist nur bedingt für Anfänger geeignet."
+        },
+        {
+          "de": "Dauerbrenner",
+          "article": "der",
+          "tr": "uzun süre popüler kalan şey",
+          "example_de": "Dieses Lied ist ein Dauerbrenner auf Partys."
+        },
+        {
+          "de": "sich anpassen",
+          "article": null,
+          "tr": "uyum sağlamak",
+          "example_de": "Man muss sich schnell an neue Situationen anpassen."
+        },
+        {
+          "de": "auf etwas entfallen",
+          "article": null,
+          "tr": "bir şeye düşmek (pay)",
+          "example_de": "Ein Drittel der Kosten entfällt auf die Miete."
+        },
+        {
+          "de": "zählt als",
+          "article": null,
+          "tr": "… sayılır",
+          "example_de": "Das zählt als Hausaufgabe."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Welches Spiel ist laut Text die einzige echte Neuerscheinung in der Liste?",
+          "options": [
+            "Meccha Chameleon",
+            "Palworld",
+            "Terraria"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was bedeutet „Dauerbrenner“?",
+          "options": [
+            "ein Spiel mit kurzer Lebensdauer",
+            "ein sehr lange beliebtes Spiel",
+            "ein teures Spiel",
+            "ein Spiel ohne Story"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-antopolis-kopierschutz",
+      "category": "gaming",
+      "title_de": "Antopolis: Kopierschutz verwandelt Ameisenspiel in Horror",
+      "summary_de": "Das Ameisen-Aufbauspiel Antopolis ist Mitte Dezember auf Steam erschienen und sorgt vor allem wegen seines Kopierschutzes für Gesprächsstoff. Wer eine illegale Kopie spielt, erlebt zunächst ein normales Spiel. Nach einiger Zeit läuft jedoch alles aus dem Ruder: Ameisen ohne Kopf irren umher, Befehle werden von allein ausgeführt, und Späher finden exakte Kopien des eigenen Nests im Garten. Nutzer auf Reddit haben die Spieldateien untersucht und bestätigt, dass es sich nicht um ein Gerücht handelt. Im Code steckt eine Prüfung, die gezielt nach Steam-Emulatoren sucht, und bei einem Treffer lädt das Spiel eine Datei nach, die den Horrormodus startet. Die Redaktion erinnert an weitere kreative Ideen, etwa bei Die Siedler 3, wo ein Fehler Schweine statt Eisenbarren produzierte. Auch die Code-Drehscheibe bei Monkey Island gehört zu den Klassikern.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/spiel-kopierschutz-verwandelt-horrorspiel-steam/",
+      "glossary": [
+        {
+          "form": "Ameisen-Aufbauspiel",
+          "lemma": "Ameisen-Aufbauspiel",
+          "article": "das",
+          "tr": "karınca kolonisi kurma oyunu"
+        },
+        {
+          "form": "Kopierschutzes",
+          "lemma": "Kopierschutz",
+          "article": "der",
+          "tr": "kopya koruması"
+        },
+        {
+          "form": "Gesprächsstoff",
+          "lemma": "Gesprächsstoff",
+          "article": "der",
+          "tr": "konuşma konusu"
+        },
+        {
+          "form": "illegale",
+          "lemma": "illegal",
+          "article": null,
+          "tr": "yasa dışı"
+        },
+        {
+          "form": "Kopie",
+          "lemma": "Kopie",
+          "article": "die",
+          "tr": "kopya"
+        },
+        {
+          "form": "aus dem Ruder",
+          "lemma": "aus dem Ruder laufen",
+          "article": null,
+          "tr": "kontrolden çıkmak"
+        },
+        {
+          "form": "irren",
+          "lemma": "irren",
+          "article": null,
+          "tr": "şaşkın dolaşmak"
+        },
+        {
+          "form": "Befehle",
+          "lemma": "Befehl",
+          "article": "der",
+          "tr": "komut, emir"
+        },
+        {
+          "form": "ausgeführt",
+          "lemma": "ausführen",
+          "article": null,
+          "tr": "yürütmek, çalıştırmak"
+        },
+        {
+          "form": "Späher",
+          "lemma": "Späher",
+          "article": "der",
+          "tr": "gözcü, keşif birimi"
+        },
+        {
+          "form": "Nests",
+          "lemma": "Nest",
+          "article": "das",
+          "tr": "yuva"
+        },
+        {
+          "form": "untersucht",
+          "lemma": "untersuchen",
+          "article": null,
+          "tr": "incelemek"
+        },
+        {
+          "form": "bestätigt",
+          "lemma": "bestätigen",
+          "article": null,
+          "tr": "doğrulamak"
+        },
+        {
+          "form": "Gerücht",
+          "lemma": "Gerücht",
+          "article": "das",
+          "tr": "söylenti"
+        },
+        {
+          "form": "Prüfung",
+          "lemma": "Prüfung",
+          "article": "die",
+          "tr": "kontrol, sınav"
+        },
+        {
+          "form": "gezielt",
+          "lemma": "gezielt",
+          "article": null,
+          "tr": "hedefli biçimde"
+        },
+        {
+          "form": "Treffer",
+          "lemma": "Treffer",
+          "article": "der",
+          "tr": "eşleşme, isabet"
+        },
+        {
+          "form": "Redaktion",
+          "lemma": "Redaktion",
+          "article": "die",
+          "tr": "yazı işleri ekibi"
+        },
+        {
+          "form": "Fehler",
+          "lemma": "Fehler",
+          "article": "der",
+          "tr": "hata"
+        },
+        {
+          "form": "Klassikern",
+          "lemma": "Klassiker",
+          "article": "der",
+          "tr": "klasik"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "aus dem Ruder laufen",
+          "article": null,
+          "tr": "kontrolden çıkmak",
+          "example_de": "Die Party ist völlig aus dem Ruder gelaufen."
+        },
+        {
+          "de": "für Gesprächsstoff sorgen",
+          "article": null,
+          "tr": "konuşma konusu olmak",
+          "example_de": "Der Trailer sorgt für Gesprächsstoff."
+        },
+        {
+          "de": "gezielt suchen",
+          "article": null,
+          "tr": "hedefli aramak",
+          "example_de": "Ich suche gezielt nach einem günstigen Laptop."
+        },
+        {
+          "de": "Gerücht",
+          "article": "das",
+          "tr": "söylenti",
+          "example_de": "Das ist nur ein Gerücht."
+        },
+        {
+          "de": "bei einem Treffer",
+          "article": null,
+          "tr": "bir eşleşmede",
+          "example_de": "Bei einem Treffer erscheint eine Meldung."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Wann wird der Horrormodus in Antopolis aktiviert?",
+          "options": [
+            "Wenn man alle Level geschafft hat",
+            "Wenn man das Spiel zum ersten Mal startet",
+            "Wenn eine illegale Kopie erkannt wird"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question_de": "Was passierte bei Die Siedler 3 laut Text?",
+          "options": [
+            "Ein Fehler ließ Schweine statt Eisenbarren entstehen.",
+            "Das Spiel startete nicht.",
+            "Die Spielfiguren verschwanden.",
+            "Es gab keine Gegner."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-poe2-malware-tool",
+      "category": "gaming",
+      "title_de": "Path of Exile 2: Nützliches Tool entpuppt sich als Malware",
+      "summary_de": "Ein angebliches Hilfsprogramm für Path of Exile 2 hat sich als Schadsoftware entpuppt. Das Tool namens „PoE2 Companion Suite“ wurde auf GitHub angeboten, das Repository ist inzwischen offline. Ein Spieler hatte es heruntergeladen, weil es auf den ersten Blick professionell wirkte. Nach dem Start versuchte die Software, mehrere seiner Konten zu übernehmen und die Zwei-Faktor-Authentifizierung von Google abzuschalten. Schlimmeres verhinderte der Betroffene, indem er alle Passwörter änderte und Windows neu installierte. Die Schadsoftware kann Sitzungscookies aus dem Browser kopieren, wodurch Angreifer sich ohne zweiten Faktor anmelden können. Warnzeichen waren, dass kein Quellcode veröffentlicht wurde und die Datei in einem passwortgeschützten Archiv steckte, das viele Virenscanner nicht prüfen können. Die Redaktion rät deshalb zur Vorsicht bei GitHub-Projekten ohne offenen Code.",
+      "source_name": "Mein-MMO",
+      "source_url": "https://mein-mmo.de/nutzliches-tool-path-of-exile-2-malware-klaut-zugangsdaten/",
+      "glossary": [
+        {
+          "form": "angebliches",
+          "lemma": "angeblich",
+          "article": null,
+          "tr": "sözde, iddia edilen"
+        },
+        {
+          "form": "Hilfsprogramm",
+          "lemma": "Hilfsprogramm",
+          "article": "das",
+          "tr": "yardımcı program"
+        },
+        {
+          "form": "Schadsoftware",
+          "lemma": "Schadsoftware",
+          "article": "die",
+          "tr": "zararlı yazılım"
+        },
+        {
+          "form": "entpuppt",
+          "lemma": "sich entpuppen",
+          "article": null,
+          "tr": "gerçek yüzü ortaya çıkmak"
+        },
+        {
+          "form": "angeboten",
+          "lemma": "anbieten",
+          "article": null,
+          "tr": "sunmak"
+        },
+        {
+          "form": "inzwischen",
+          "lemma": "inzwischen",
+          "article": null,
+          "tr": "bu arada, şimdilik"
+        },
+        {
+          "form": "heruntergeladen",
+          "lemma": "herunterladen",
+          "article": null,
+          "tr": "indirmek"
+        },
+        {
+          "form": "wirkte",
+          "lemma": "wirken",
+          "article": null,
+          "tr": "…gibi görünmek"
+        },
+        {
+          "form": "Konten",
+          "lemma": "Konto",
+          "article": "das",
+          "tr": "hesap"
+        },
+        {
+          "form": "übernehmen",
+          "lemma": "übernehmen",
+          "article": null,
+          "tr": "ele geçirmek, devralmak"
+        },
+        {
+          "form": "abzuschalten",
+          "lemma": "abschalten",
+          "article": null,
+          "tr": "kapatmak"
+        },
+        {
+          "form": "Betroffene",
+          "lemma": "Betroffene",
+          "article": "der",
+          "tr": "mağdur, etkilenen kişi"
+        },
+        {
+          "form": "verhinderte",
+          "lemma": "verhindern",
+          "article": null,
+          "tr": "engellemek"
+        },
+        {
+          "form": "Sitzungscookies",
+          "lemma": "Sitzungscookie",
+          "article": "das",
+          "tr": "oturum çerezi"
+        },
+        {
+          "form": "Angreifer",
+          "lemma": "Angreifer",
+          "article": "der",
+          "tr": "saldırgan"
+        },
+        {
+          "form": "Warnzeichen",
+          "lemma": "Warnzeichen",
+          "article": "das",
+          "tr": "uyarı işareti"
+        },
+        {
+          "form": "Quellcode",
+          "lemma": "Quellcode",
+          "article": "der",
+          "tr": "kaynak kodu"
+        },
+        {
+          "form": "passwortgeschützten",
+          "lemma": "passwortgeschützt",
+          "article": null,
+          "tr": "şifre korumalı"
+        },
+        {
+          "form": "Archiv",
+          "lemma": "Archiv",
+          "article": "das",
+          "tr": "arşiv (zip vb.)"
+        },
+        {
+          "form": "Virenscanner",
+          "lemma": "Virenscanner",
+          "article": "der",
+          "tr": "virüs tarayıcı"
+        }
+      ],
+      "vocabulary": [
+        {
+          "de": "auf den ersten Blick",
+          "article": null,
+          "tr": "ilk bakışta",
+          "example_de": "Auf den ersten Blick sieht die Seite seriös aus."
+        },
+        {
+          "de": "sich als … entpuppen",
+          "article": null,
+          "tr": "… çıkmak, ortaya çıkmak",
+          "example_de": "Der Gewinn entpuppte sich als Betrug."
+        },
+        {
+          "de": "Schlimmeres verhindern",
+          "article": null,
+          "tr": "daha kötüsünü önlemek",
+          "example_de": "Schnelles Handeln konnte Schlimmeres verhindern."
+        },
+        {
+          "de": "Passwort ändern",
+          "article": null,
+          "tr": "şifre değiştirmek",
+          "example_de": "Du solltest dein Passwort regelmäßig ändern."
+        },
+        {
+          "de": "Vorsicht walten lassen",
+          "article": null,
+          "tr": "dikkatli olmak",
+          "example_de": "Bei Downloads sollte man Vorsicht walten lassen."
+        }
+      ],
+      "exercises": [
+        {
+          "question_de": "Was war ein Warnzeichen bei dem Tool?",
+          "options": [
+            "Es gab keinen veröffentlichten Quellcode.",
+            "Es hatte zu viele Downloads.",
+            "Es war kostenlos."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question_de": "Was können Angreifer mit Sitzungscookies tun?",
+          "options": [
+            "Passwörter automatisch ändern",
+            "Sich ohne zweiten Faktor anmelden",
+            "Das Spiel schneller machen",
+            "Den Browser verbessern"
+          ],
+          "answer_index": 1
+        }
+      ]
+    }
+  ]
+}
